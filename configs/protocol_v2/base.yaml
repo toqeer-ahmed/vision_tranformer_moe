@@ -15,7 +15,8 @@ training:
   num_epochs: 50
   early_stopping_patience: 10
   min_epochs: 0
-  selection_metric: img_dice_all       # per-image Dice over all validation images, native res
+  selection_metric: img_dice_lesion    # v2.1: per-image Dice over validation images WITH a lesion, native res
+                                       # (v2.0 used img_dice_all; see protocol_v2/AMENDMENT_v2.1_selection_metric.md)
   loss: focal_tversky                  # CE + FocalTversky(0.3,0.7,1.33) + 0.5*Sobel, as before
   amp: true
   deterministic: true

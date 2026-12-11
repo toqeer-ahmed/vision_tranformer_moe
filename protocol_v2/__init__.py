@@ -14,4 +14,4 @@ The legacy pipeline (datasets/medical_dataset.py, training/train_*.py) is left u
 that Phase 9B-12 results remain reproducible with the code that produced them.
 """
 
-PROTOCOL_VERSION = "2.0.0"
+PROTOCOL_VERSION = "2.1.0"   # 2.1: checkpoint selection on lesion-image Dice

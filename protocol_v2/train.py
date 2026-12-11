@@ -7,8 +7,10 @@ What it does
   1. Loads the frozen split file and checks the dataset on disk against it.
   2. Trains a 2-class model with the same optimiser / schedule / augmentation / loss as
      Phases 9B-12 (so differences come from the protocol, not from new tuning).
-  3. Selects the checkpoint on a binary validation metric (default: per-image Dice over all
-     validation images, native resolution). No empty class can move this metric.
+  3. Selects the checkpoint on a binary validation metric (default since v2.1: per-image Dice
+     over validation images that contain a lesion, native resolution). No empty class can move
+     this metric, and neither can the all-or-nothing score of normal images (see
+     protocol_v2/AMENDMENT_v2.1_selection_metric.md).
   4. Evaluates the selected checkpoint on the BUSI test fold and on each external dataset
      listed under ``external`` - all at native resolution, with per-image CSVs.
   5. Writes run_metadata.json (git commit + dirty flag, split hash, env, timings).
@@ -149,7 +151,7 @@ def run(cfg: Dict, fold: int, seed: int, out_root: str, overwrite: bool = False,
     scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
     has_aux = hasattr(model, "get_aux_loss") and arch == "swin_standard_moe"
 
-    sel_metric = train_cfg.get("selection_metric", "img_dice_all")
+    sel_metric = train_cfg.get("selection_metric", "img_dice_lesion")
     if sel_metric not in SELECTION_METRICS:
         raise ValueError(f"selection_metric must be one of {SELECTION_METRICS}")
     patience = int(train_cfg["early_stopping_patience"])

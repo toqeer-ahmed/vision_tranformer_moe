@@ -1,6 +1,7 @@
 # Protocol amendment v2.1: checkpoint selection metric
 
-**Status:** proposed. Not yet applied to `configs/protocol_v2/base.yaml`.
+**Status:** applied on 2026-12-12 in `configs/protocol_v2/base.yaml`, with `PROTOCOL_VERSION` 2.1.0. The amendment
+itself was committed in `88627a7` before any test-fold or BUS-BRA result was opened.
 **Decided:** 2026-12-12, from **validation histories only**. This was written and committed
 **before** any BUSI test-fold or BUS-BRA result of the first v2.0 sweep was opened.
 

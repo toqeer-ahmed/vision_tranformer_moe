@@ -244,7 +244,7 @@ class TestConfigs(unittest.TestCase):
                      "resnet50_unet", "resnet50_unet_scratch"):
             cfg = load_config(os.path.join(self.CFG_DIR, f"{name}.yaml"))
             self.assertEqual(cfg["training"]["learning_rate"], 1e-4)
-            self.assertEqual(cfg["training"]["selection_metric"], "img_dice_all")
+            self.assertEqual(cfg["training"]["selection_metric"], "img_dice_lesion")   # v2.1
             self.assertNotIn("num_classes", cfg["model"])
             self.assertEqual(cfg["experiment"], name)
 

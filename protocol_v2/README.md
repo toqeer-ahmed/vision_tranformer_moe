@@ -13,7 +13,7 @@ from the old code and changes nothing else about them.
 | # | Problem found in the audit | Fix | File |
 |---|---|---|---|
 | 1 | Splits were rebuilt with `random_split` in every session, so the same seed gave different test sets for Swin/MoE, U-Net, Attention U-Net and ResNet-50 U-Net. | One frozen 5-fold split file, stratified by class, with near-duplicate images kept together. Every run checks the dataset on disk against the file's hash. | `splits.py` |
-| 2 | 3-class heads on binary masks. The empty class moved validation mIoU by ±0.33, which drove early stopping and checkpoint choice. | 2-class heads. The checkpoint is chosen on per-image validation Dice (all images, native resolution). | `models.py`, `train.py` |
+| 2 | 3-class heads on binary masks. The empty class moved validation mIoU by ±0.33, which drove early stopping and checkpoint choice. | 2-class heads. The checkpoint is chosen on per-image validation Dice over lesion images, at native resolution (v2.1; v2.0 used all images, see `AMENDMENT_v2.1_selection_metric.md`). | `models.py`, `train.py` |
 | 3 | `glob(stem*)` took only the first mask, and `benign (1)*` also matched `benign (10)_mask.png`. | Exact name matching; all masks of an image are merged with a logical OR. Missing or orphan masks raise an error. | `files.py`, `data.py` |
 | 4 | Metrics were pooled over all pixels at 224 px only. | Per-image Dice/IoU/precision/recall, HD95, detection rate and empty-image false-positive rate, plus the pooled metrics. All at native resolution, with a per-image CSV. | `metrics.py`, `evaluate.py` |
 | 5 | No record of which code or data a run used. | `run_metadata.json`: git commit and dirty flag, split hash, parameter count, best epoch, environment, wall time. | `provenance.py`, `train.py` |
@@ -75,6 +75,13 @@ python tests/protocol_v2/test_protocol_v2.py -v
 - The training loop (`protocol_v2/train.py`, `run()`) has not been run end to end. Its first real execution will be on Kaggle.
 - Split creation has only been tested on synthetic images. On real BUSI, the near-duplicate threshold (dHash Hamming distance ≤ 2) may group too few or too many images. The script stops if any group is larger than 2% of the data. Check the printed groups by eye.
 - Run time per model on a T4 is unknown; `run_metadata.json` records the wall time.
+
+## Amendments
+- **v2.1 (2026-12-12):** checkpoint selection changed from `img_dice_all` to `img_dice_lesion`.
+  - Reason: normal images score 0 or 1, and that flip drove selection.
+  - The decision was based on validation data only.
+  - Details: [AMENDMENT_v2.1_selection_metric.md](AMENDMENT_v2.1_selection_metric.md).
+  - The v2.0 sweep (`e4448cd`) is kept as a sensitivity analysis.
 
 ## Reporting rules for results from this protocol
 - The unit of replication is the **fold** (5 per model); add seeds within folds to measure seed variance.
