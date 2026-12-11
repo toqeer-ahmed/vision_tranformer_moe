@@ -1,0 +1,6 @@
+base: base.yaml
+experiment: swin_vanilla
+model:
+  architecture: swin_vanilla
+  backbone: microsoft/swin-tiny-patch4-window7-224
+  pretrained: true

@@ -1,0 +1,6 @@
+base: base.yaml
+experiment: unet
+model:
+  architecture: unet
+  base_channels: 64
+  bilinear: false

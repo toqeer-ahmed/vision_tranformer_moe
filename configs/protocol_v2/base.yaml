@@ -1,0 +1,22 @@
+# Protocol v2 shared settings. Optimiser, schedule, augmentation and loss are kept
+# identical to Phases 9B-12 so that changes in results come from the protocol fixes
+# (frozen splits, 2-class heads, merged masks, binary selection), not from new tuning.
+data:
+  busi_dir: data/busi_raw              # original Dataset_BUSI_with_GT tree, or images/ + masks/
+  split_file: splits/busi_5fold_v1.json # create once: python -m protocol_v2.splits ...
+  img_size: 224
+external:                              # scored ONLY after training, by the selected checkpoint
+  - name: busbra
+    data_dir: data/busbra              # images/bus_*.png + masks/mask_*.png
+training:
+  batch_size: 16
+  learning_rate: 0.0001
+  weight_decay: 0.05
+  num_epochs: 50
+  early_stopping_patience: 10
+  min_epochs: 0
+  selection_metric: img_dice_all       # per-image Dice over all validation images, native res
+  loss: focal_tversky                  # CE + FocalTversky(0.3,0.7,1.33) + 0.5*Sobel, as before
+  amp: true
+  deterministic: true
+  num_workers: 2

@@ -1,0 +1,6 @@
+base: base.yaml
+experiment: attention_unet
+model:
+  architecture: attention_unet
+  base_channels: 64
+  bilinear: false

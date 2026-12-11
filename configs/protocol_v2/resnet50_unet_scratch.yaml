@@ -1,0 +1,9 @@
+# Control for "does ImageNet pretraining help the CNN?" (roadmap A-2). Same network, random init.
+base: base.yaml
+experiment: resnet50_unet_scratch
+model:
+  architecture: resnet50_unet
+  pretrained: false
+  freeze_encoder: false
+  freeze_bn: false
+  use_transpose_conv: false

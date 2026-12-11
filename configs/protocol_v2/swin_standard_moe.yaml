@@ -1,0 +1,12 @@
+base: base.yaml
+experiment: swin_standard_moe
+model:
+  architecture: swin_standard_moe
+  backbone: microsoft/swin-tiny-patch4-window7-224
+  pretrained: true
+moe:                                   # as Phase 9B (capacity_factor was never used by the layer)
+  num_experts: 4
+  top_k: 2
+  noisy_gating: true
+  balance_loss_coef: 0.01
+  warm_init: true

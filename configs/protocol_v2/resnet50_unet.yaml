@@ -1,0 +1,9 @@
+base: base.yaml
+experiment: resnet50_unet
+model:
+  architecture: resnet50_unet
+  pretrained: true
+  weights: IMAGENET1K_V1
+  freeze_encoder: false
+  freeze_bn: false
+  use_transpose_conv: false
