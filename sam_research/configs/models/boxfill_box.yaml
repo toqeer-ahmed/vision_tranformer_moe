@@ -1,0 +1,4 @@
+# Non-learned reference (no weights): prediction = the prompt box. CPU-only.
+name: boxfill_box
+family: boxfill
+shape: box

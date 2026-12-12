@@ -1,0 +1,7 @@
+# Original SAM (Kirillov et al., 2023). Apache-2.0. Checkpoint URL from the official README.
+name: sam_vit_b
+family: sam
+variant: vit_b
+checkpoint: /kaggle/working/checkpoints/sam_vit_b_01ec64.pth
+checkpoint_url: https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth
+amg: {}          # official SamAutomaticMaskGenerator defaults, untuned (pre-declared)

@@ -1,0 +1,4 @@
+# Non-learned reference (no weights): prediction = ellipse inscribed in the prompt box. CPU-only.
+name: boxfill_ellipse
+family: boxfill
+shape: ellipse

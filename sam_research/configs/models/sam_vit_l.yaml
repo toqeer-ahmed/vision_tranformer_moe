@@ -1,0 +1,6 @@
+name: sam_vit_l
+family: sam
+variant: vit_l
+checkpoint: /kaggle/working/checkpoints/sam_vit_l_0b3195.pth
+checkpoint_url: https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth
+amg: {}

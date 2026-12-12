@@ -1,0 +1,17 @@
+model,condition,dataset,variant,good,over_segmentation,normal_correct_reject,boundary_error
+boxfill_box,oracle,busbra,margin00,1325,550,,
+boxfill_box,oracle,busbra,margin05,23,1852,,
+boxfill_box,oracle,busbra,margin10,2,1873,,
+boxfill_box,oracle,busbra,margin20,,1875,,
+boxfill_box,oracle,busi,margin00,491,156,133,
+boxfill_box,oracle,busi,margin05,63,584,133,
+boxfill_box,oracle,busi,margin10,,647,133,
+boxfill_box,oracle,busi,margin20,,647,133,
+boxfill_ellipse,oracle,busbra,margin00,1768,26,,81
+boxfill_ellipse,oracle,busbra,margin05,1477,317,,81
+boxfill_ellipse,oracle,busbra,margin10,440,1425,,10
+boxfill_ellipse,oracle,busbra,margin20,15,1858,,2
+boxfill_ellipse,oracle,busi,margin00,581,15,133,51
+boxfill_ellipse,oracle,busi,margin05,505,100,133,42
+boxfill_ellipse,oracle,busi,margin10,303,328,133,16
+boxfill_ellipse,oracle,busi,margin20,3,641,133,3

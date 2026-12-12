@@ -1,0 +1,10 @@
+# SAM 3 (Carion et al., 2025) image model. SAM License (not Apache). Gated on Hugging Face
+# (facebook/sam3): request access with your own account and add HF_TOKEN as a Kaggle
+# Secret yourself. checkpoint: null -> official builder downloads sam3.pt from the HF hub.
+# SAM 3.1 (facebook/sam3.1) is a video multiplex model; the repository has no 3.1 image API.
+name: sam3
+family: sam3
+variant: sam3_image
+checkpoint: null
+checkpoint_url: hf://facebook/sam3/sam3.pt
+record_threshold: 0.05   # all instances above 0.05 are recorded; reported masks use 0.5 (native)

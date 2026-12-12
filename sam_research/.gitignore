@@ -1,0 +1,9 @@
+# Predictions, figures and model files stay local: BUSI pixels may not be redistributed
+# (protocol_v3_plan/LICENCE_REVIEW.md); checkpoints are large and licensed separately.
+results/**/masks/
+results/**/*.png
+reports/figures/
+*.png
+*.jpg
+*.pth
+*.pt

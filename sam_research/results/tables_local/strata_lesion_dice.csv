@@ -1,0 +1,153 @@
+model,condition,dataset,variant,stratum,value,n,dice_mean,dice_median
+boxfill_box,oracle,busbra,margin00,birads,2,562,0.846654367749504,0.8527970640849707
+boxfill_box,oracle,busbra,margin00,birads,3,463,0.832723067018753,0.835253008929727
+boxfill_box,oracle,busbra,margin00,birads,4,693,0.7999725372005148,0.8032672018578206
+boxfill_box,oracle,busbra,margin00,birads,5,157,0.7814449580383483,0.7796133567662565
+boxfill_box,oracle,busbra,margin00,class,lesion,1875,0.8205004594116699,0.8287401574803149
+boxfill_box,oracle,busbra,margin00,device,GE Logiq 5,809,0.8298598615376492,0.8383309589605397
+boxfill_box,oracle,busbra,margin00,device,GE Logiq 7,902,0.8158580932246224,0.8237958562276722
+boxfill_box,oracle,busbra,margin00,device,Toshiba Aplio 300,139,0.7921409093611119,0.7941111843550868
+boxfill_box,oracle,busbra,margin00,device,U-Systems,25,0.8428058769247652,0.8560179109086699
+boxfill_box,oracle,busbra,margin00,pathology,benign,1268,0.833833382540995,0.840920252971735
+boxfill_box,oracle,busbra,margin00,pathology,malignant,607,0.7926484881958809,0.7973795903303192
+boxfill_box,oracle,busbra,margin00,size,large,625,0.8211917336594379,0.8283100526083914
+boxfill_box,oracle,busbra,margin00,size,medium,625,0.8142962368515686,0.8236224207447229
+boxfill_box,oracle,busbra,margin00,size,small,625,0.8260134077240038,0.8346972176759411
+boxfill_box,oracle,busbra,margin05,birads,2,562,0.7455906012059966,0.7516061017989951
+boxfill_box,oracle,busbra,margin05,birads,3,463,0.7320820378075927,0.7344110854503464
+boxfill_box,oracle,busbra,margin05,birads,4,693,0.7034336144075264,0.7045498773985133
+boxfill_box,oracle,busbra,margin05,birads,5,157,0.6902231610313341,0.6879794867553093
+boxfill_box,oracle,busbra,margin05,class,lesion,1875,0.722037563972811,0.7289586305278174
+boxfill_box,oracle,busbra,margin05,device,GE Logiq 5,809,0.7320509807289438,0.7384627267227064
+boxfill_box,oracle,busbra,margin05,device,GE Logiq 7,902,0.7170947118658941,0.7239049829284643
+boxfill_box,oracle,busbra,margin05,device,Toshiba Aplio 300,139,0.6916839949433694,0.6980108499095841
+boxfill_box,oracle,busbra,margin05,device,U-Systems,25,0.7451073455656154,0.753932770326213
+boxfill_box,oracle,busbra,margin05,pathology,benign,1268,0.7334806237727433,0.738857143133794
+boxfill_box,oracle,busbra,margin05,pathology,malignant,607,0.6981334456428047,0.7018242122719734
+boxfill_box,oracle,busbra,margin05,size,large,625,0.7277233566812848,0.7327045266190457
+boxfill_box,oracle,busbra,margin05,size,medium,625,0.7162844099617494,0.7243392554460418
+boxfill_box,oracle,busbra,margin05,size,small,625,0.722104925275399,0.7289695892324297
+boxfill_box,oracle,busbra,margin10,birads,2,562,0.6684092845232462,0.6733877612163883
+boxfill_box,oracle,busbra,margin10,birads,3,463,0.655921915144498,0.6584030575353785
+boxfill_box,oracle,busbra,margin10,birads,4,693,0.6293017164261985,0.6300411162627941
+boxfill_box,oracle,busbra,margin10,birads,5,157,0.6202390262610543,0.6145337057116259
+boxfill_box,oracle,busbra,margin10,class,lesion,1875,0.6468381233174977,0.6521101293029921
+boxfill_box,oracle,busbra,margin10,device,GE Logiq 5,809,0.6555592969363694,0.6601711261684554
+boxfill_box,oracle,busbra,margin10,device,GE Logiq 7,902,0.6427466406202254,0.6475722534150314
+boxfill_box,oracle,busbra,margin10,device,Toshiba Aplio 300,139,0.6182961917077815,0.6212927756653992
+boxfill_box,oracle,busbra,margin10,device,U-Systems,25,0.670934780478412,0.6763636363636364
+boxfill_box,oracle,busbra,margin10,pathology,benign,1268,0.6572594325849137,0.6618045839990795
+boxfill_box,oracle,busbra,margin10,pathology,malignant,607,0.6250684031344936,0.6268212074663687
+boxfill_box,oracle,busbra,margin10,size,large,625,0.6551914575284363,0.6577523827365759
+boxfill_box,oracle,busbra,margin10,size,medium,625,0.639604732313562,0.646690408940194
+boxfill_box,oracle,busbra,margin10,size,small,625,0.6457181801104949,0.6524822695035462
+boxfill_box,oracle,busbra,margin20,birads,2,562,0.5457497498951196,0.5462445234504058
+boxfill_box,oracle,busbra,margin20,birads,3,463,0.5341470881402973,0.5316091954022989
+boxfill_box,oracle,busbra,margin20,birads,4,693,0.5136753737436199,0.5106738621710684
+boxfill_box,oracle,busbra,margin20,birads,5,157,0.5148681282351949,0.5001698023500645
+boxfill_box,oracle,busbra,margin20,class,lesion,1875,0.5284441554065434,0.5294423096894797
+boxfill_box,oracle,busbra,margin20,device,GE Logiq 5,809,0.5343780006998394,0.5362694865365747
+boxfill_box,oracle,busbra,margin20,device,GE Logiq 7,902,0.5266050747217491,0.5253260049621568
+boxfill_box,oracle,busbra,margin20,device,Toshiba Aplio 300,139,0.5009221369252824,0.5014249287535624
+boxfill_box,oracle,busbra,margin20,device,U-Systems,25,0.5558013755786818,0.5515111405250386
+boxfill_box,oracle,busbra,margin20,pathology,benign,1268,0.5360735550884603,0.536510684237957
+boxfill_box,oracle,busbra,margin20,pathology,malignant,607,0.5125066285586513,0.5098132508623766
+boxfill_box,oracle,busbra,margin20,size,large,625,0.547819222275062,0.541463584458989
+boxfill_box,oracle,busbra,margin20,size,medium,625,0.5159112049062214,0.5224185708445009
+boxfill_box,oracle,busbra,margin20,size,small,625,0.5216020390383471,0.528423310690025
+boxfill_box,oracle,busi,margin00,class,benign,437,0.8678954379778309,0.8726870474658085
+boxfill_box,oracle,busi,margin00,class,malignant,210,0.7770437648909335,0.7807819420764175
+boxfill_box,oracle,busi,margin00,size,large,216,0.8240671459600465,0.8374844731978567
+boxfill_box,oracle,busi,margin00,size,medium,215,0.8198507685340116,0.8438561555581586
+boxfill_box,oracle,busi,margin00,size,small,216,0.8712179549130811,0.8810314946509255
+boxfill_box,oracle,busi,margin05,class,benign,437,0.7683751196602131,0.773978315262719
+boxfill_box,oracle,busi,margin05,class,malignant,210,0.6875248891679214,0.6928341590270749
+boxfill_box,oracle,busi,margin05,size,large,216,0.7346825166398387,0.7468117642597845
+boxfill_box,oracle,busi,margin05,size,medium,215,0.7248770180048982,0.7457205299536761
+boxfill_box,oracle,busi,margin05,size,small,216,0.7667600534792514,0.7754251936820271
+boxfill_box,oracle,busi,margin10,class,benign,437,0.6908061137463671,0.6955616514411574
+boxfill_box,oracle,busi,margin10,class,malignant,210,0.6178017277957106,0.6208525086622434
+boxfill_box,oracle,busi,margin10,size,large,216,0.6645062825305705,0.6751670208601512
+boxfill_box,oracle,busi,margin10,size,medium,215,0.6486152085982525,0.668026706231454
+boxfill_box,oracle,busi,margin10,size,small,216,0.6881250355047878,0.6955748062878779
+boxfill_box,oracle,busi,margin20,class,benign,437,0.5667721967834839,0.5668759053597296
+boxfill_box,oracle,busi,margin20,class,malignant,210,0.5127303320748313,0.5045543970582587
+boxfill_box,oracle,busi,margin20,size,large,216,0.5623638404224243,0.5636427826850864
+boxfill_box,oracle,busi,margin20,size,medium,215,0.5263450634387734,0.5428473971452561
+boxfill_box,oracle,busi,margin20,size,small,216,0.5588798220348016,0.5653496827591741
+boxfill_ellipse,oracle,busbra,margin00,birads,2,562,0.9203921938584241,0.9295172855660576
+boxfill_ellipse,oracle,busbra,margin00,birads,3,463,0.9047452627414171,0.9113924050632911
+boxfill_ellipse,oracle,busbra,margin00,birads,4,693,0.8753969712643953,0.8825708813463531
+boxfill_ellipse,oracle,busbra,margin00,birads,5,157,0.8575631263448994,0.8593420690919087
+boxfill_ellipse,oracle,busbra,margin00,class,lesion,1875,0.894637323477379,0.9042084304749587
+boxfill_ellipse,oracle,busbra,margin00,device,GE Logiq 5,809,0.9058518943802055,0.9164378187524519
+boxfill_ellipse,oracle,busbra,margin00,device,GE Logiq 7,902,0.8886737193224241,0.8989629994713643
+boxfill_ellipse,oracle,busbra,margin00,device,Toshiba Aplio 300,139,0.8645972829934643,0.873968352466646
+boxfill_ellipse,oracle,busbra,margin00,device,U-Systems,25,0.9139232720632451,0.9028588357280403
+boxfill_ellipse,oracle,busbra,margin00,pathology,benign,1268,0.906380035638351,0.9152952894796822
+boxfill_ellipse,oracle,busbra,margin00,pathology,malignant,607,0.8701072427193682,0.878364844149208
+boxfill_ellipse,oracle,busbra,margin00,size,large,625,0.8946833384226326,0.9015686274509804
+boxfill_ellipse,oracle,busbra,margin00,size,medium,625,0.8892493850335653,0.8999721370855391
+boxfill_ellipse,oracle,busbra,margin00,size,small,625,0.8999792469759391,0.912232204561161
+boxfill_ellipse,oracle,busbra,margin05,birads,2,562,0.8648377332246426,0.8720263597532489
+boxfill_ellipse,oracle,busbra,margin05,birads,3,463,0.8496089228549276,0.8536118875974694
+boxfill_ellipse,oracle,busbra,margin05,birads,4,693,0.8157919846949623,0.8208741269405557
+boxfill_ellipse,oracle,busbra,margin05,birads,5,157,0.7981483847099569,0.7990294959867966
+boxfill_ellipse,oracle,busbra,margin05,class,lesion,1875,0.8373658022118148,0.8459189904335437
+boxfill_ellipse,oracle,busbra,margin05,device,GE Logiq 5,809,0.8480892066011154,0.8575265492198682
+boxfill_ellipse,oracle,busbra,margin05,device,GE Logiq 7,902,0.8318948281559075,0.8401749187953241
+boxfill_ellipse,oracle,busbra,margin05,device,Toshiba Aplio 300,139,0.8063487843328694,0.8095385568287395
+boxfill_ellipse,oracle,busbra,margin05,device,U-Systems,25,0.8602037995181159,0.8694162674303455
+boxfill_ellipse,oracle,busbra,margin05,pathology,benign,1268,0.8508238372810113,0.8595337612139933
+boxfill_ellipse,oracle,busbra,margin05,pathology,malignant,607,0.809252476894284,0.8138619650527358
+boxfill_ellipse,oracle,busbra,margin05,size,large,625,0.8387004813622585,0.8466886990857977
+boxfill_ellipse,oracle,busbra,margin05,size,medium,625,0.8303611378504402,0.8401838141434772
+boxfill_ellipse,oracle,busbra,margin05,size,small,625,0.8430357874227455,0.8532110091743119
+boxfill_ellipse,oracle,busbra,margin10,birads,2,562,0.7879521420482697,0.7938364025355343
+boxfill_ellipse,oracle,busbra,margin10,birads,3,463,0.7741814122215106,0.7759804756229071
+boxfill_ellipse,oracle,busbra,margin10,birads,4,693,0.7428122013857368,0.7446804560139626
+boxfill_ellipse,oracle,busbra,margin10,birads,5,157,0.7297285422262139,0.725328947368421
+boxfill_ellipse,oracle,busbra,margin10,class,lesion,1875,0.7629927116690763,0.7701219227355538
+boxfill_ellipse,oracle,busbra,margin10,device,GE Logiq 5,809,0.7719371068894026,0.7790165398663413
+boxfill_ellipse,oracle,busbra,margin10,device,GE Logiq 7,902,0.7588441987622795,0.7650668442535034
+boxfill_ellipse,oracle,busbra,margin10,device,Toshiba Aplio 300,139,0.7336625615266252,0.7366948737673963
+boxfill_ellipse,oracle,busbra,margin10,device,U-Systems,25,0.7863060628085822,0.7952687423899809
+boxfill_ellipse,oracle,busbra,margin10,pathology,benign,1268,0.7754636796143256,0.7820076097361333
+boxfill_ellipse,oracle,busbra,margin10,pathology,malignant,607,0.736941332172246,0.7385289370532626
+boxfill_ellipse,oracle,busbra,margin10,size,large,625,0.7677650085717811,0.7718990703851262
+boxfill_ellipse,oracle,busbra,margin10,size,medium,625,0.7547934025409851,0.7631457106951518
+boxfill_ellipse,oracle,busbra,margin10,size,small,625,0.7664197238944628,0.77431906614786
+boxfill_ellipse,oracle,busbra,margin20,birads,2,562,0.6522529605643886,0.6528075791734069
+boxfill_ellipse,oracle,busbra,margin20,birads,3,463,0.6396302878821836,0.6376428141912207
+boxfill_ellipse,oracle,busbra,margin20,birads,4,693,0.6149941381860113,0.6118331053351573
+boxfill_ellipse,oracle,busbra,margin20,birads,5,157,0.6143042200396737,0.5990224059311747
+boxfill_ellipse,oracle,busbra,margin20,class,lesion,1875,0.6321875666324117,0.6338554389998563
+boxfill_ellipse,oracle,busbra,margin20,device,GE Logiq 5,809,0.6383347777292445,0.6414746543778802
+boxfill_ellipse,oracle,busbra,margin20,device,GE Logiq 7,902,0.6303612350444302,0.6299563281139245
+boxfill_ellipse,oracle,busbra,margin20,device,Toshiba Aplio 300,139,0.6029892592488585,0.6059652529039601
+boxfill_ellipse,oracle,busbra,margin20,device,U-Systems,25,0.6615004482858337,0.6584795755574518
+boxfill_ellipse,oracle,busbra,margin20,pathology,benign,1268,0.6414185787598631,0.6426011230863065
+boxfill_ellipse,oracle,busbra,margin20,pathology,malignant,607,0.6129043320729252,0.6099432349822219
+boxfill_ellipse,oracle,busbra,margin20,size,large,625,0.6504950320276115,0.6454539478009336
+boxfill_ellipse,oracle,busbra,margin20,size,medium,625,0.618269949423666,0.6260103493991361
+boxfill_ellipse,oracle,busbra,margin20,size,small,625,0.6277977184459577,0.6351531291611185
+boxfill_ellipse,oracle,busi,margin00,class,benign,437,0.9192287163765227,0.9330783938814532
+boxfill_ellipse,oracle,busi,margin00,class,malignant,210,0.8415515306519131,0.8476195827177828
+boxfill_ellipse,oracle,busi,margin00,size,large,216,0.8850150091473091,0.899499657368239
+boxfill_ellipse,oracle,busi,margin00,size,medium,215,0.8797854381066375,0.9018971446234689
+boxfill_ellipse,oracle,busi,margin00,size,small,216,0.9171836079847054,0.9358036560870324
+boxfill_ellipse,oracle,busi,margin05,class,benign,437,0.8788754354798549,0.8870372781321877
+boxfill_ellipse,oracle,busi,margin05,class,malignant,210,0.7889881633825429,0.7941697224926602
+boxfill_ellipse,oracle,busi,margin05,size,large,216,0.8378816802598616,0.8512467857320523
+boxfill_ellipse,oracle,busi,margin05,size,medium,215,0.831010241125622,0.8575239133240596
+boxfill_ellipse,oracle,busi,margin05,size,small,216,0.8801223835041283,0.8946678358320413
+boxfill_ellipse,oracle,busi,margin10,class,benign,437,0.8080114997163792,0.8150151105455702
+boxfill_ellipse,oracle,busi,margin10,class,malignant,210,0.7238894706415274,0.7289943747215968
+boxfill_ellipse,oracle,busi,margin10,size,large,216,0.7731463136851174,0.7877595295483695
+boxfill_ellipse,oracle,busi,margin10,size,medium,215,0.7601081896514631,0.7855498849194437
+boxfill_ellipse,oracle,busi,margin10,size,small,216,0.8087729151839282,0.819168558101372
+boxfill_ellipse,oracle,busi,margin20,class,benign,437,0.6742358941606245,0.676565400019537
+boxfill_ellipse,oracle,busi,margin20,class,malignant,210,0.6102061608200454,0.6029536127799868
+boxfill_ellipse,oracle,busi,margin20,size,large,216,0.6637926066738855,0.6670414066548305
+boxfill_ellipse,oracle,busi,margin20,size,medium,215,0.6279227992668989,0.644837705114385
+boxfill_ellipse,oracle,busi,margin20,size,small,216,0.6685267344280552,0.6769282135700543

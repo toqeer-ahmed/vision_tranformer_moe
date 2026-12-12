@@ -1,0 +1,8 @@
+# SAM 2.1 (Ravi et al., 2024), image predictor only. Apache-2.0 code and checkpoints.
+name: sam2.1_hiera_large
+family: sam2.1
+variant: hiera_large
+model_cfg: configs/sam2.1/sam2.1_hiera_l.yaml
+checkpoint: /kaggle/working/checkpoints/sam2.1_hiera_large.pt
+checkpoint_url: https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_large.pt
+amg: {}          # official SAM2AutomaticMaskGenerator defaults, untuned
