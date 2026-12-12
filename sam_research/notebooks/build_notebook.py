@@ -82,6 +82,7 @@ for m in [m for m in sys.modules if m == "datasets" or m.startswith("datasets.")
     del sys.modules[m]
 def pip(*a): subprocess.run([sys.executable, "-m", "pip", "install", "-q", *a], check=True)
 pip("-r", "requirements.txt"); pip("scikit-image", "pycocotools", "huggingface_hub")
+pip("numpy>=2")   # Kaggle OpenCV 4.13 needs numpy 2; also repairs a session where an earlier run downgraded it
 import torch
 assert torch.cuda.is_available(), "No GPU: Settings -> Accelerator -> GPU T4"
 print(sys.version.split()[0], torch.__version__, torch.version.cuda, torch.cuda.get_device_name(0),
@@ -109,9 +110,30 @@ if "sam2.1" in FAMILIES:
     env = dict(os.environ, SAM2_BUILD_CUDA="0")          # official option: skip CUDA extension (post-proc only)
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-e", d], check=True, env=env)
     THIRD_PARTY["sam2"] = c
+HF_OK = False
 if "sam3" in FAMILIES:
+    try:                                                   # gated checkpoint: only install SAM 3 if access works
+        from kaggle_secrets import UserSecretsClient
+        from huggingface_hub import login
+        login(token=UserSecretsClient().get_secret("HF_TOKEN"))   # value never printed
+        HF_OK = True
+    except Exception as e:
+        print(f"SAM 3 unavailable ({type(e).__name__}): add the HF_TOKEN secret after access is granted."
+              " SAM 3 rows will be reported as NOT RUN; SAM 3 code not installed.")
+if HF_OK:
     d, c = clone("https://github.com/facebookresearch/sam3.git", "sam3")
-    pip("-e", d); THIRD_PARTY["sam3"] = c
+    # sam3 pins numpy<2, which breaks Kaggle's OpenCV 4.13 (needs numpy>=2). Install the package
+    # without its dependency pins and add the remaining declared dependencies explicitly.
+    pip("--no-deps", "-e", d)
+    pip("timm>=1.0.17", "tqdm", "ftfy==6.1.1", "regex", "iopath>=0.1.10", "typing_extensions", "huggingface_hub")
+    THIRD_PARTY["sam3"] = c
+    THIRD_PARTY["sam3_install_note"] = "installed --no-deps; declared numpy<2 pin not applied (deviation logged)"
+# environment guard: a fresh subprocess must import numpy + cv2 (run.py runs in subprocesses)
+chk = subprocess.run([sys.executable, "-c", "import numpy, cv2, albumentations; print(numpy.__version__, cv2.__version__)"],
+                     capture_output=True, text=True)
+assert chk.returncode == 0, "numpy/OpenCV broken: Session -> Restart session, then run all again\n" + chk.stderr[-1500:]
+print("numpy / cv2:", chk.stdout.strip())
+THIRD_PARTY["numpy_cv2"] = chk.stdout.strip()
 print(json.dumps(THIRD_PARTY, indent=1))
 json.dump({"repo": COMMIT, "third_party": THIRD_PARTY}, open("/kaggle/working/code_versions.json", "w"), indent=1)
 ''')
@@ -131,14 +153,10 @@ for m in list(MODELS):
     if cfg["family"] == "boxfill":
         continue
     if cfg["family"] == "sam3":
-        try:
-            from kaggle_secrets import UserSecretsClient
-            from huggingface_hub import login
-            login(token=UserSecretsClient().get_secret("HF_TOKEN"))   # value never printed
+        if HF_OK:
             CKPT_INFO[m] = {"source": url, "note": "downloaded by official builder from HF"}
-        except Exception as e:
-            print(f"SAM 3 unavailable ({type(e).__name__}): add the HF_TOKEN secret after access is granted."
-                  " SAM 3 rows will be reported as NOT RUN."); MODELS = [x for x in MODELS if x != m]
+        else:
+            MODELS = [x for x in MODELS if x != m]
         continue
     if cfg["family"] == "medsam":
         if not os.path.exists(path):
@@ -158,17 +176,31 @@ from collections import Counter
 from protocol_v2.files import discover_samples, summarize_samples
 IMG_EXT = (".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff")
 def _norm(n): return n.lower().replace("-", "").replace("_", "").replace(" ", "")
+def _skip(root):
+    # never treat code / result / checkpoint folders (e.g. an attached code dataset) as data
+    low = root.lower()
+    return ("checkpoint" in low or "sam_research" in low or "protocol_v2" in low
+            or os.path.exists(os.path.join(root, "requirements.txt")))
+def _has_busbra_content(d):
+    for r, ds, fs in os.walk(d, followlinks=True):
+        if "bus_data.csv" in fs or any(f.lower().startswith("bus_") and f.lower().endswith(IMG_EXT) for f in fs):
+            return True
+    return False
 def find_busi_root():
     if BUSI_ROOT: return BUSI_ROOT
     for root, dirs, _ in os.walk("/kaggle/input", followlinks=True):
-        if "checkpoint" in root.lower() or "busbra" in _norm(root): dirs[:] = []; continue
+        if _skip(root) or "busbra" in _norm(root): dirs[:] = []; continue
         if {"benign", "malignant", "normal"} <= set(dirs): return root
     raise SystemExit("BUSI not found")
 def find_busbra_root():
     if BUSBRA_ROOT: return BUSBRA_ROOT
-    hits = [os.path.join(r, d) for r, ds, _ in os.walk("/kaggle/input") for d in ds if "busbra" in _norm(d)]
+    hits = []
+    for r, ds, _ in os.walk("/kaggle/input", followlinks=True):
+        if _skip(r): ds[:] = []; continue
+        hits += [os.path.join(r, d) for d in ds if "busbra" in _norm(d)]
     hits = [h for h in hits if not any(h.startswith(o + os.sep) for o in hits)]
-    if len(hits) != 1: raise SystemExit(f"need one BUS-BRA folder, found {hits}")
+    hits = [h for h in hits if _has_busbra_content(h)]
+    if len(hits) != 1: raise SystemExit(f"need one BUS-BRA folder, found {hits}: set BUSBRA_ROOT")
     return hits[0]
 def build_busbra_flat(src, dst="/kaggle/working/data/busbra"):
     shutil.rmtree(dst, ignore_errors=True); os.makedirs(f"{dst}/images"); os.makedirs(f"{dst}/masks")

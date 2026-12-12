@@ -125,4 +125,5 @@ Note on SD columns: the v2.1 BUS-BRA SD is **between fold models**. A zero-shot 
 
 | Date | Change | Reason | Results affected |
 |---|---|---|---|
-| — | none yet | | |
+| 2026-12-12 | Notebook only: SAM 3 package installed with `--no-deps` (its declared `numpy>=1.26,<2` pin not applied; other declared dependencies installed explicitly). SAM 3 is installed only when the gated HF checkpoint is accessible. | Installing SAM 3 normally downgraded numpy to 1.26.4, which is incompatible with Kaggle's OpenCV 4.13 (needs numpy ≥ 2) used by the shared data pipeline. | None yet (no SAM 3 run). SAM 3 results, if obtained, are produced under numpy 2; recorded in `code_versions.json`. |
+| 2026-12-12 | Notebook only: dataset auto-discovery ignores code/result/checkpoint folders and requires BUS-BRA content (`bus_data.csv` or `bus_*` images). | An attached code dataset containing `results/.../busbra` folders was mistaken for data in the first pilot attempt. | None (pilot stopped before any run). |
