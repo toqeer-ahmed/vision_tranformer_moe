@@ -1,0 +1,132 @@
+{
+ "swin_vanilla (existing)": {
+  "params": 29290108,
+  "parts": {
+   "backbone": 27519354,
+   "decode_head": 1770754
+  },
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 2.03
+ },
+ "swin_standard_moe (existing)": {
+  "params": 81148732,
+  "parts": {
+   "backbone": 79377978,
+   "decode_head": 1770754
+  },
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 5.55
+ },
+ "resnet50_unet (existing)": {
+  "params": 32520994,
+  "parts": {},
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 2.47
+ },
+ "unet (existing)": {
+  "params": 31037698,
+  "parts": {},
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 4.38
+ },
+ "attention_unet (existing)": {
+  "params": 31389230,
+  "parts": {},
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 5.29
+ },
+ "A: resnet50_single_scale": {
+  "params": 28227906,
+  "parts": {
+   "encoder": 23508032,
+   "decode_head": 4719874
+  },
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 1.7
+ },
+ "A-proj768: resnet50_single_scale + 1x1 proj": {
+  "params": 26853186,
+  "parts": {
+   "encoder": 23508032,
+   "decode_head": 1770754,
+   "proj": 1574400
+  },
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 1.69
+ },
+ "B: swin_skip_unet": {
+  "params": 31630748,
+  "parts": {
+   "backbone": 27519354
+  },
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 2.68
+ },
+ "A': convnext_t_single_scale": {
+  "params": 29589346,
+  "parts": {
+   "encoder": 27818592,
+   "decode_head": 1770754
+  },
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 2.07
+ },
+ "B': convnext_t_skip_unet": {
+  "params": 31928642,
+  "parts": {
+   "f": 27818592
+  },
+  "out": [
+   4,
+   2,
+   224,
+   224
+  ],
+  "saved_fp32_GB_bs16": 2.69
+ }
+}

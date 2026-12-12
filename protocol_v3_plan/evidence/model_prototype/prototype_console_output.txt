@@ -1,0 +1,16 @@
+swin_vanilla (existing)                         29,290,108  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 2.03 GB  {'backbone': 27519354, 'decode_head': 1770754}
+swin_standard_moe (existing)                    81,148,732  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 5.55 GB  {'backbone': 79377978, 'decode_head': 1770754}
+resnet50_unet (existing)                        32,520,994  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 2.47 GB  {}
+unet (existing)                                 31,037,698  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 4.38 GB  {}
+attention_unet (existing)                       31,389,230  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 5.29 GB  {}
+A: resnet50_single_scale                        28,227,906  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 1.70 GB  {'encoder': 23508032, 'decode_head': 4719874}
+A-proj768: resnet50_single_scale + 1x1 proj     26,853,186  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 1.69 GB  {'encoder': 23508032, 'decode_head': 1770754, 'proj': 1574400}
+B: swin_skip_unet                               31,630,748  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 2.68 GB  {'backbone': 27519354}
+A': convnext_t_single_scale                     29,589,346  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 2.07 GB  {'encoder': 27818592, 'decode_head': 1770754}
+B': convnext_t_skip_unet                        31,928,642  out(bs4) (4, 2, 224, 224)  saved-acts fp32 bs16 2.69 GB  {'f': 27818592}
+B stage shapes: [(2, 96, 56, 56), (2, 192, 28, 28), (2, 384, 14, 14), (2, 768, 7, 7)]
+B stage-4 feature == SwinModel last_hidden_state (max abs diff): 0.0
+ResNet50 stage shapes: [(2, 64, 112, 112), (2, 256, 56, 56), (2, 512, 28, 28), (2, 1024, 14, 14), (2, 2048, 7, 7)]
+A: resnet50_single_scale 224x224 -> (1, 2, 224, 224)
+B: swin_skip_unet 224x224 -> (1, 2, 224, 224)
+decode_head params swin(768): 1770754  resnet(2048): 4719874

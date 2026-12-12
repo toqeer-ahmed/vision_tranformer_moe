@@ -1,0 +1,21 @@
+images 780 {'benign': np.int64(437), 'malignant': np.int64(210), 'normal': np.int64(133)}
+groups(size>1) 143  images in them 322  largest 7  size histogram {2: np.int64(117), 3: np.int64(19), 4: np.int64(6), 7: np.int64(1)}  total units 601
+edges 214 | admitted by ham only 21 | corr only 11 | both 182 | edges already inside a v1 group 148
+mixed-class groups 8 | groups with max pairwise ham > 10 (chaining check): 1 | min within-group corr <0.9: 1
+ group  size                                   members          classes  max_ham  min_corr
+    32     3 benign (131); benign (42); malignant (51) benign/malignant        3    0.9964
+    64     3 benign (164); benign (85); malignant (52) benign/malignant        0    0.9865
+   154     2                  benign (269); normal (1)    benign/normal        2    0.9962
+   181     2              benign (333); malignant (77) benign/malignant        2    0.9803
+   250     2              benign (399); malignant (93) benign/malignant        2    0.9987
+   258     2              benign (406); malignant (94) benign/malignant        2    0.9773
+   276     2             benign (433); malignant (145) benign/malignant        0    1.0000
+   280     2                 benign (437); normal (34)    benign/normal        0    0.9977
+grouped pairs 214 | same native size 1 | both annotated 156 | mask IoU median 0.837, <0.5: 23 | one empty one not: 2
+contact sheets 24
+ fold  n_train  n_val  n_test                                   train_classes                                   val_classes                                  test_classes  test_leak_under_rule  val_leak_under_rule
+    0      545     79     156 {'benign': 310, 'malignant': 144, 'normal': 91} {'benign': 42, 'malignant': 20, 'normal': 17} {'benign': 85, 'malignant': 46, 'normal': 25}                     0                    0
+    1      535     90     155 {'benign': 301, 'malignant': 145, 'normal': 89} {'benign': 43, 'malignant': 28, 'normal': 19} {'benign': 93, 'malignant': 37, 'normal': 25}                     0                    0
+    2      540     78     162 {'benign': 299, 'malignant': 147, 'normal': 94} {'benign': 46, 'malignant': 21, 'normal': 11} {'benign': 92, 'malignant': 42, 'normal': 28}                     0                    0
+    3      541     80     159 {'benign': 307, 'malignant': 145, 'normal': 89} {'benign': 42, 'malignant': 22, 'normal': 16} {'benign': 88, 'malignant': 43, 'normal': 28}                     0                    0
+    4      559     73     148 {'benign': 318, 'malignant': 144, 'normal': 97}  {'benign': 40, 'malignant': 24, 'normal': 9} {'benign': 79, 'malignant': 42, 'normal': 27}                     0                    0

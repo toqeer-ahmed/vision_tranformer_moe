@@ -1,0 +1,7 @@
+run A epoch1: [(4, 0, '2d947dc4'), (6, 1, '2d947dc4'), (2, 0, '7328df3c'), (3, 1, '7328df3c'), (0, 0, '43e197e3'), (7, 1, '43e197e3'), (1, 0, '238392d9'), (5, 1, '238392d9')]
+run B epoch1: [(4, 0, '5906ea21'), (6, 1, '5906ea21'), (2, 0, 'd37b6472'), (3, 1, 'd37b6472'), (0, 0, 'dcb6ca35'), (7, 1, 'dcb6ca35'), (1, 0, '9d35eb3a'), (5, 1, '9d35eb3a')]
+same seed, two runs -> identical augmentation hashes: False
+same image order in both runs: True
+run A: worker0 hash sequence == worker1 hash sequence: True
+run A: epoch1 hash multiset == epoch2 hash multiset: True
+epoch2 A: [(7, 0, '2d947dc4'), (4, 1, '2d947dc4'), (3, 0, '7328df3c'), (1, 1, '7328df3c'), (5, 0, '43e197e3'), (0, 1, '43e197e3'), (2, 0, '238392d9'), (6, 1, '238392d9')]

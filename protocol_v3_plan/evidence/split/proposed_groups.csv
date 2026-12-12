@@ -1,0 +1,144 @@
+group,size,members,classes,mixed,max_ham,min_corr,v1_groups_spanned,new_vs_v1
+32,3,benign (131); benign (42); malignant (51),benign/malignant,True,3,0.9964,1,False
+64,3,benign (164); benign (85); malignant (52),benign/malignant,True,0,0.9865,1,False
+154,2,benign (269); normal (1),benign/normal,True,2,0.9962,1,False
+181,2,benign (333); malignant (77),benign/malignant,True,2,0.9803,1,False
+250,2,benign (399); malignant (93),benign/malignant,True,2,0.9987,1,False
+258,2,benign (406); malignant (94),benign/malignant,True,2,0.9773,1,False
+276,2,benign (433); malignant (145),benign/malignant,True,0,1.0,1,False
+280,2,benign (437); normal (34),benign/normal,True,0,0.9977,1,False
+10,7,benign (108); benign (114); benign (116); benign (119); benign (122); benign (61); benign (94),benign,False,17,0.857,7,True
+40,4,benign (139); benign (157); benign (65); benign (99),benign,False,3,0.9893,2,True
+475,4,malignant (6); malignant (7); malignant (8); malignant (9),malignant,False,9,0.98,3,True
+558,4,normal (38); normal (43); normal (50); normal (53),normal,False,10,0.9749,3,True
+562,4,normal (41); normal (44); normal (47); normal (61),normal,False,3,0.9935,1,False
+563,4,normal (42); normal (45); normal (49); normal (62),normal,False,4,0.9882,2,True
+565,4,normal (55); normal (57); normal (67); normal (68),normal,False,4,0.9968,1,False
+103,3,benign (200); benign (274); benign (290),benign,False,1,0.9821,1,False
+106,3,benign (203); benign (273); benign (289),benign,False,2,0.9992,1,False
+107,3,benign (204); benign (249); benign (282),benign,False,4,0.9969,2,True
+112,3,benign (209); benign (275); benign (297),benign,False,2,0.9957,1,False
+117,3,benign (214); benign (260); benign (281),benign,False,3,0.9628,1,False
+129,3,benign (225); benign (292); benign (293),benign,False,1,0.9956,1,False
+130,3,benign (226); benign (263); benign (278),benign,False,3,0.9965,1,False
+133,3,benign (229); benign (259); benign (280),benign,False,5,0.9941,3,True
+137,3,benign (232); benign (276); benign (287),benign,False,1,0.9968,1,False
+146,3,benign (240); benign (255); benign (277),benign,False,5,0.9906,3,True
+147,3,benign (241); benign (266); benign (279),benign,False,2,0.9882,1,False
+339,3,malignant (114); malignant (123); malignant (14),malignant,False,6,0.9537,3,True
+553,3,normal (21); normal (63); normal (64),normal,False,3,0.9984,1,False
+559,3,normal (39); normal (48); normal (56),normal,False,4,0.9865,1,False
+561,3,normal (40); normal (46); normal (59),normal,False,2,0.9788,1,False
+564,3,normal (51); normal (52); normal (54),normal,False,2,0.9976,1,False
+566,3,normal (58); normal (60); normal (69),normal,False,1,0.9964,1,False
+0,2,benign (1); benign (318),benign,False,2,0.9962,1,False
+1,2,benign (10); benign (327),benign,False,2,0.997,1,False
+7,2,benign (105); benign (156),benign,False,0,0.9982,1,False
+12,2,benign (11); benign (328),benign,False,1,0.9678,1,False
+13,2,benign (110); benign (158),benign,False,3,0.9877,2,True
+20,2,benign (12); benign (329),benign,False,4,0.9957,2,True
+27,2,benign (127); benign (37),benign,False,2,0.9971,1,False
+28,2,benign (128); benign (30),benign,False,3,0.9958,2,True
+29,2,benign (129); benign (44),benign,False,1,0.9979,1,False
+30,2,benign (13); benign (330),benign,False,2,0.9981,1,False
+31,2,benign (130); benign (33),benign,False,1,0.9917,1,False
+33,2,benign (132); benign (38),benign,False,4,0.993,2,True
+34,2,benign (133); benign (51),benign,False,6,0.9976,2,True
+35,2,benign (134); benign (52),benign,False,3,0.9941,2,True
+36,2,benign (135); benign (58),benign,False,3,0.9971,2,True
+37,2,benign (136); benign (50),benign,False,2,0.9914,1,False
+39,2,benign (138); benign (60),benign,False,1,0.9962,1,False
+41,2,benign (14); benign (331),benign,False,5,0.9789,2,True
+52,2,benign (15); benign (332),benign,False,1,0.9914,1,False
+53,2,benign (150); benign (19),benign,False,7,0.9902,2,True
+54,2,benign (151); benign (16),benign,False,1,0.9916,1,False
+55,2,benign (152); benign (18),benign,False,2,0.9993,1,False
+56,2,benign (153); benign (25),benign,False,1,0.9912,1,False
+57,2,benign (154); benign (21),benign,False,4,0.9442,2,True
+58,2,benign (155); benign (96),benign,False,2,0.9903,1,False
+63,2,benign (163); benign (86),benign,False,2,0.9976,1,False
+70,2,benign (17); benign (425),benign,False,2,0.9967,1,False
+78,2,benign (177); benign (35),benign,False,1,0.9959,1,False
+98,2,benign (197); benign (81),benign,False,3,0.9943,2,True
+100,2,benign (199); benign (248),benign,False,1,0.9904,1,False
+101,2,benign (2); benign (319),benign,False,2,0.9804,1,False
+104,2,benign (201); benign (302),benign,False,3,0.9882,2,True
+105,2,benign (202); benign (301),benign,False,1,0.9981,1,False
+108,2,benign (205); benign (262),benign,False,1,0.9861,1,False
+109,2,benign (206); benign (303),benign,False,1,0.9967,1,False
+110,2,benign (207); benign (256),benign,False,2,0.983,1,False
+111,2,benign (208); benign (291),benign,False,7,0.9918,2,True
+113,2,benign (210); benign (298),benign,False,0,0.9986,1,False
+114,2,benign (211); benign (254),benign,False,3,0.998,2,True
+116,2,benign (213); benign (253),benign,False,2,0.9303,1,False
+118,2,benign (215); benign (270),benign,False,1,0.9893,1,False
+119,2,benign (216); benign (265),benign,False,2,0.9887,1,False
+120,2,benign (217); benign (268),benign,False,0,0.9944,1,False
+121,2,benign (218); benign (296),benign,False,2,0.9987,1,False
+122,2,benign (219); benign (272),benign,False,4,0.9933,2,True
+124,2,benign (220); benign (271),benign,False,0,0.9775,1,False
+125,2,benign (221); benign (246),benign,False,3,0.9236,2,True
+126,2,benign (222); benign (267),benign,False,2,0.992,1,False
+127,2,benign (223); benign (257),benign,False,4,0.9916,2,True
+128,2,benign (224); benign (304),benign,False,4,0.9923,2,True
+131,2,benign (227); benign (250),benign,False,1,0.9854,1,False
+132,2,benign (228); benign (306),benign,False,3,0.999,2,True
+135,2,benign (230); benign (252),benign,False,3,0.9768,2,True
+136,2,benign (231); benign (295),benign,False,2,0.9889,1,False
+138,2,benign (233); benign (299),benign,False,1,0.9999,1,False
+139,2,benign (234); benign (261),benign,False,1,0.9977,1,False
+140,2,benign (235); benign (294),benign,False,3,0.9991,2,True
+141,2,benign (236); benign (247),benign,False,3,0.989,2,True
+143,2,benign (238); benign (300),benign,False,0,0.9982,1,False
+144,2,benign (239); benign (258),benign,False,0,0.9929,1,False
+148,2,benign (242); benign (288),benign,False,1,0.9869,1,False
+150,2,benign (244); benign (251),benign,False,1,0.9729,1,False
+151,2,benign (245); benign (305),benign,False,1,0.9929,1,False
+158,2,benign (284); benign (285),benign,False,3,0.9995,2,True
+161,2,benign (3); benign (320),benign,False,0,0.9995,1,False
+162,2,benign (307); benign (419),benign,False,2,0.9897,1,False
+163,2,benign (308); benign (424),benign,False,3,0.9932,2,True
+164,2,benign (309); benign (422),benign,False,2,0.9982,1,False
+166,2,benign (310); benign (423),benign,False,2,0.9954,1,False
+168,2,benign (312); benign (421),benign,False,1,0.9988,1,False
+172,2,benign (316); benign (426),benign,False,2,0.9985,1,False
+175,2,benign (321); benign (4),benign,False,2,0.9976,1,False
+176,2,benign (322); benign (5),benign,False,1,0.9973,1,False
+177,2,benign (323); benign (6),benign,False,1,0.9912,1,False
+178,2,benign (324); benign (7),benign,False,2,0.9948,1,False
+179,2,benign (325); benign (8),benign,False,1,0.9946,1,False
+180,2,benign (326); benign (9),benign,False,1,0.9797,1,False
+246,2,benign (395); benign (411),benign,False,1,0.9967,1,False
+247,2,benign (396); benign (413),benign,False,7,0.9965,2,True
+252,2,benign (400); benign (412),benign,False,1,0.9982,1,False
+256,2,benign (404); benign (415),benign,False,2,0.9852,1,False
+324,2,malignant (10); malignant (112),malignant,False,2,0.9802,1,False
+334,2,malignant (109); malignant (13),malignant,False,2,0.9881,1,False
+336,2,malignant (110); malignant (12),malignant,False,4,0.9852,2,True
+337,2,malignant (111); malignant (15),malignant,False,1,0.9898,1,False
+341,2,malignant (116); malignant (18),malignant,False,1,0.9997,1,False
+343,2,malignant (118); malignant (119),malignant,False,1,0.9965,1,False
+393,2,malignant (17); malignant (88),malignant,False,4,0.9966,2,True
+444,2,malignant (27); malignant (28),malignant,False,5,0.9675,2,True
+451,2,malignant (34); malignant (92),malignant,False,7,0.9941,2,True
+456,2,malignant (39); malignant (42),malignant,False,1,0.9902,1,False
+457,2,malignant (4); malignant (5),malignant,False,4,0.9996,2,True
+507,2,malignant (96); malignant (97),malignant,False,2,0.9956,1,False
+515,2,normal (104); normal (107),normal,False,2,0.9962,1,False
+530,2,normal (119); normal (30),normal,False,0,0.9968,1,False
+532,2,normal (120); normal (33),normal,False,8,0.9823,2,True
+533,2,normal (121); normal (31),normal,False,4,0.9966,2,True
+534,2,normal (122); normal (25),normal,False,2,0.9887,1,False
+535,2,normal (123); normal (29),normal,False,1,0.9829,1,False
+536,2,normal (124); normal (27),normal,False,0,0.9976,1,False
+537,2,normal (125); normal (22),normal,False,0,0.9974,1,False
+538,2,normal (126); normal (28),normal,False,0,0.9935,1,False
+539,2,normal (127); normal (32),normal,False,1,0.9839,1,False
+540,2,normal (128); normal (24),normal,False,1,0.9843,1,False
+541,2,normal (129); normal (35),normal,False,4,0.9884,2,True
+542,2,normal (13); normal (5),normal,False,1,0.9967,1,False
+543,2,normal (130); normal (26),normal,False,0,0.9893,1,False
+544,2,normal (131); normal (19),normal,False,2,0.9932,1,False
+545,2,normal (132); normal (20),normal,False,3,0.9172,2,True
+554,2,normal (23); normal (81),normal,False,5,0.9904,2,True
+599,2,normal (97); normal (98),normal,False,0,0.9995,1,False
