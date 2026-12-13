@@ -351,6 +351,24 @@ class TestRunner(unittest.TestCase):
             # the normal image gets the R1 candidate -> counted as a false positive, not dropped
             self.assertEqual(meta["summaries"]["amg_rule_r1"]["normal_fp_any"], 1.0)
 
+    def test_upper_bound_keeps_images_without_candidates(self):
+        # a model that proposes nothing must score 0 on every lesion image, not drop them
+        from sam_research.run import run
+        import sam_research.models as sm
+        class NoCands(FakeBoxModel):
+            def candidates(self): return []
+        orig = sm.build
+        sm.build = lambda cfg, device="cuda": NoCands()
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                busi = os.path.join(d, "busi"); _write_busi(busi)
+                meta = run(self._args(d, "auto", "busi", busi))
+                ub = meta["summaries"]["ORACLE_SELECTION::amg_best_by_gt"]
+                self.assertEqual(ub["n_lesion"], meta["summaries"]["amg_rule_r1"]["n_lesion"])
+                self.assertEqual(ub["dice_mean"], 0.0)
+        finally:
+            sm.build = orig
+
     def test_predicted_busbra_uses_all_generators(self):
         from sam_research.run import run
         with tempfile.TemporaryDirectory() as d:

@@ -1,0 +1,117 @@
+{
+  "sam_research_version": "0.1.0",
+  "model": {
+    "name": "sam",
+    "variant": "vit_l",
+    "checkpoint": "/kaggle/working/checkpoints/sam_vit_l_0b3195.pth",
+    "checkpoint_source": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth",
+    "supports": [
+      "auto",
+      "box"
+    ]
+  },
+  "model_cfg": {
+    "name": "sam_vit_l",
+    "family": "sam",
+    "variant": "vit_l",
+    "checkpoint": "/kaggle/working/checkpoints/sam_vit_l_0b3195.pth",
+    "checkpoint_url": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth",
+    "amg": {}
+  },
+  "condition": "auto",
+  "dataset": "busi",
+  "data_dir": "/kaggle/input/datasets/toqeeerr/busi-dataset/Dataset_BUSI_with_GT",
+  "n_images": 20,
+  "image_ids_sha_hint": "20 ids, first=['benign (1)'], last=['normal (101)']",
+  "split_file": "splits/busi_5fold_v1.json",
+  "pred_mask_dir": null,
+  "oracle_margins": null,
+  "primary_margin": 0.05,
+  "min_component_area": 16,
+  "text_prompts": [
+    "breast lesion",
+    "breast tumor",
+    "mass"
+  ],
+  "limit": 0,
+  "device": "cuda",
+  "timing_s": {
+    "total": 154.17,
+    "embed_per_image": 1.150616180896759,
+    "prompting_per_image": 6.542922580242157,
+    "n_prompts": 0
+  },
+  "peak_gpu_mem_mb": 4406.54150390625,
+  "git": {
+    "commit": "5422ad75dfc2aa40167a62f0e6a369af411dba48",
+    "branch": "main",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.35",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "transformers": "4.57.6",
+    "albumentations": "2.0.8",
+    "numpy": "2.0.2",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "PIL": "11.3.0",
+    "cuda_available": true,
+    "gpu": "Tesla T4",
+    "cudnn_deterministic": false
+  },
+  "finished_utc": "2026-12-13T13:42:52+00:00",
+  "summaries": {
+    "amg_rule_r1": {
+      "n_lesion": 16,
+      "n_normal": 4,
+      "dice_mean": 0.3698951259728269,
+      "dice_sd": 0.4131162012204062,
+      "dice_median": 0.1858569470628524,
+      "dice_ci_lo": 0.18641437977283742,
+      "dice_ci_hi": 0.5610884767437254,
+      "iou_mean": 0.3184323858723156,
+      "precision_mean": 0.6280861333047073,
+      "precision_n_undefined": 0,
+      "recall_mean": 0.3790681684224169,
+      "specificity_mean": 0.9806833956848622,
+      "pixel_acc_mean": 0.9049185108410684,
+      "hd95_median": 133.3374327962057,
+      "hd95_n_undefined": 0,
+      "det_any": 0.75,
+      "det_iou50": 0.3125,
+      "empty_pred_rate": 0.0,
+      "patient_dice_mean": 0.3698951259728269,
+      "normal_fp_any": 1.0,
+      "normal_fp_gt1pct": 0.25,
+      "pooled_lesion_dice": 0.22699573792065064
+    },
+    "ORACLE_SELECTION::amg_best_by_gt": {
+      "n_lesion": 16,
+      "n_normal": 0,
+      "dice_mean": 0.628471705967492,
+      "dice_sd": 0.35374558272179707,
+      "dice_median": 0.7460961408632201,
+      "dice_ci_lo": 0.45413121862072603,
+      "dice_ci_hi": 0.7855304771349202,
+      "iou_mean": 0.5411487026857,
+      "precision_mean": 0.8775041817777701,
+      "precision_n_undefined": 0,
+      "recall_mean": 0.657265350361858,
+      "specificity_mean": 0.8761688437147114,
+      "pixel_acc_mean": 0.861844650460567,
+      "hd95_median": 56.22556402979004,
+      "hd95_n_undefined": 0,
+      "det_any": 1.0,
+      "det_iou50": 0.625,
+      "empty_pred_rate": 0.0,
+      "patient_dice_mean": 0.628471705967492,
+      "normal_fp_any": NaN,
+      "normal_fp_gt1pct": NaN,
+      "pooled_lesion_dice": 0.49391890271484795
+    }
+  }
+}

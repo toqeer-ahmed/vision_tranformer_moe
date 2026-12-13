@@ -1,0 +1,268 @@
+[
+ {
+  "model": "boxfill_box",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 0.18,
+  "stderr_tail": ""
+ },
+ {
+  "model": "boxfill_box",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 0.17,
+  "stderr_tail": ""
+ },
+ {
+  "model": "boxfill_box",
+  "condition": "auto",
+  "status": "UNSUPPORTED"
+ },
+ {
+  "model": "boxfill_ellipse",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 0.17,
+  "stderr_tail": ""
+ },
+ {
+  "model": "boxfill_ellipse",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 0.14,
+  "stderr_tail": ""
+ },
+ {
+  "model": "boxfill_ellipse",
+  "condition": "auto",
+  "status": "UNSUPPORTED"
+ },
+ {
+  "model": "sam_vit_b",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 0.33,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_b",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 0.3,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_b",
+  "condition": "auto",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 2.0,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_b",
+  "condition": "auto",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 2.03,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_small",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 0.25,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_small",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 0.23,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_small",
+  "condition": "auto",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 1.71,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_small",
+  "condition": "auto",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 1.7,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_h",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 1.06,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_h",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 1.03,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_h",
+  "condition": "auto",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 3.57,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_h",
+  "condition": "auto",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 3.43,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_large",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 0.46,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_large",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 0.45,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_large",
+  "condition": "auto",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 2.14,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_large",
+  "condition": "auto",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 2.13,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_l",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 0.63,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_l",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 0.62,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_l",
+  "condition": "auto",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 2.74,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam_vit_l",
+  "condition": "auto",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 2.63,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_tiny",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 0.24,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_tiny",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 0.22,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_tiny",
+  "condition": "auto",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 1.69,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_tiny",
+  "condition": "auto",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 1.69,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_base_plus",
+  "condition": "oracle",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 0.3,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_base_plus",
+  "condition": "oracle",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 0.28,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_base_plus",
+  "condition": "auto",
+  "dataset": "busi",
+  "status": "ok",
+  "minutes": 1.83,
+  "stderr_tail": ""
+ },
+ {
+  "model": "sam2.1_hiera_base_plus",
+  "condition": "auto",
+  "dataset": "busbra",
+  "status": "ok",
+  "minutes": 1.79,
+  "stderr_tail": ""
+ }
+]

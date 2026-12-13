@@ -1,0 +1,44 @@
+{
+ "sam_vit_b": {
+  "path": "/kaggle/working/checkpoints/sam_vit_b_01ec64.pth",
+  "source": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth",
+  "sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+  "bytes": 375042383
+ },
+ "sam2.1_hiera_small": {
+  "path": "/kaggle/working/checkpoints/sam2.1_hiera_small.pt",
+  "source": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_small.pt",
+  "sha256": "6d1aa6f30de5c92224f8172114de081d104bbd23dd9dc5c58996f0cad5dc4d38",
+  "bytes": 184416285
+ },
+ "sam_vit_h": {
+  "path": "/kaggle/working/checkpoints/sam_vit_h_4b8939.pth",
+  "source": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth",
+  "sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+  "bytes": 2564550879
+ },
+ "sam2.1_hiera_large": {
+  "path": "/kaggle/working/checkpoints/sam2.1_hiera_large.pt",
+  "source": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_large.pt",
+  "sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318",
+  "bytes": 898083611
+ },
+ "sam_vit_l": {
+  "path": "/kaggle/working/checkpoints/sam_vit_l_0b3195.pth",
+  "source": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth",
+  "sha256": "3adcc4315b642a4d2101128f611684e8734c41232a17c648ed1693702a49a622",
+  "bytes": 1249524607
+ },
+ "sam2.1_hiera_tiny": {
+  "path": "/kaggle/working/checkpoints/sam2.1_hiera_tiny.pt",
+  "source": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_tiny.pt",
+  "sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "bytes": 156008466
+ },
+ "sam2.1_hiera_base_plus": {
+  "path": "/kaggle/working/checkpoints/sam2.1_hiera_base_plus.pt",
+  "source": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_base_plus.pt",
+  "sha256": "a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5",
+  "bytes": 323606802
+ }
+}

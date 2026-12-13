@@ -1,0 +1,135 @@
+{
+  "n": 1875,
+  "n_within_1px_all_edges": 1874,
+  "median_iou": 0.9802989130434783,
+  "median_iou_if_xy_swapped": 0.25089815968912677,
+  "n_csv_size_mismatch": 4,
+  "n_cases": 1064,
+  "exceptions": [
+    {
+      "id": "bus_0845-s",
+      "image_wh": [
+        566,
+        467
+      ],
+      "csv_wh": [
+        566,
+        467
+      ],
+      "gt_mask_box_xyxy": [
+        291.0,
+        107.0,
+        378.0,
+        177.0
+      ],
+      "csv_box_xyxy": [
+        214,
+        77,
+        378,
+        177
+      ],
+      "max_edge_diff_px": 77.0,
+      "n_components_ge16": 1
+    },
+    {
+      "id": "bus_0856-l",
+      "image_wh": [
+        387,
+        353
+      ],
+      "csv_wh": [
+        387,
+        405
+      ],
+      "gt_mask_box_xyxy": [
+        45.0,
+        28.0,
+        358.0,
+        205.0
+      ],
+      "csv_box_xyxy": [
+        46,
+        29,
+        358,
+        205
+      ],
+      "max_edge_diff_px": 1.0,
+      "n_components_ge16": 1
+    },
+    {
+      "id": "bus_0857-r",
+      "image_wh": [
+        384,
+        393
+      ],
+      "csv_wh": [
+        384,
+        409
+      ],
+      "gt_mask_box_xyxy": [
+        27.0,
+        2.0,
+        324.0,
+        220.0
+      ],
+      "csv_box_xyxy": [
+        28,
+        3,
+        324,
+        220
+      ],
+      "max_edge_diff_px": 1.0,
+      "n_components_ge16": 1
+    },
+    {
+      "id": "bus_0912-l",
+      "image_wh": [
+        360,
+        352
+      ],
+      "csv_wh": [
+        360,
+        354
+      ],
+      "gt_mask_box_xyxy": [
+        46.0,
+        95.0,
+        348.0,
+        273.0
+      ],
+      "csv_box_xyxy": [
+        47,
+        96,
+        348,
+        273
+      ],
+      "max_edge_diff_px": 1.0,
+      "n_components_ge16": 1
+    },
+    {
+      "id": "bus_0990-l",
+      "image_wh": [
+        540,
+        352
+      ],
+      "csv_wh": [
+        540,
+        354
+      ],
+      "gt_mask_box_xyxy": [
+        118.0,
+        53.0,
+        417.0,
+        230.0
+      ],
+      "csv_box_xyxy": [
+        119,
+        54,
+        417,
+        230
+      ],
+      "max_edge_diff_px": 1.0,
+      "n_components_ge16": 1
+    }
+  ]
+}

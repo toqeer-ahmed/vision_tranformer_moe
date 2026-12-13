@@ -70,7 +70,39 @@ Specificity and pixel accuracy are in `exp1_oracle_*.csv`. Examples for the 5 % 
 3. **Margin dominates.** Going from 0 to 20 % margin costs about 0.29 Dice for the box and about 0.26 for the ellipse. Oracle results must always state the box margin or jitter.
 4. **Dice varies little across BUS-BRA devices and lesion sizes for these references** (5 % ellipse: GE Logiq 5 0.848, GE Logiq 7 0.832, Toshiba 0.806, U-Systems 0.860; benign 0.851 vs malignant 0.809). Malignant lesions are less elliptical. This gives a shape-only baseline per stratum for the SAM failure analysis.
 
-## 4. To be filled from the Kaggle runs (empty until then)
+## 4. Kaggle T4 pilot, 2026-12-13 (feasibility and bug check only)
+
+**Status: pilot, not a result.** 20 BUS-BRA images (`[::94][:20]`) and 20 BUSI images (8 benign, 8 malignant, 4 normal), fixed before any run. The protocol forbids choosing any rule, threshold, prompt or margin from these numbers, and none was chosen. Raw files: `results/kaggle_pilot_2026-12-13/` (CSV/JSON only; the mask zip stays private).
+
+**Provenance.** Repo `5422ad7`; segment-anything `dca509f`; sam2 `2b90b9f`; numpy 2.0.2, OpenCV 4.13.0; checkpoint sha256 values in `checkpoints.json`. 32 runs OK, 2 UNSUPPORTED (box-fill in Exp 2, as declared), 0 failed. Wall time 38 min. MedSAM: NOT RUN (checkpoint not attached). SAM 3: NOT RUN (no Hugging Face access). Exp 3: NOT RUN (v2.1 checkpoints not attached).
+
+**Consistency check.** The box-fill references on Kaggle match the local CPU runs image by image (BUSI and BUS-BRA, 4 margins). The data loading, prompts and metrics are therefore identical on both machines.
+
+### Runtime and memory (T4, per image, including I/O and metrics)
+
+| Model | Exp | s/img BUS-BRA | s/img BUSI | peak GPU (GiB) | projected full (h) |
+|---|---|---|---|---|---|
+| sam_vit_b | oracle | 0.50 | 0.58 | 2.7 | 0.4 |
+| sam_vit_l | oracle | 1.35 | 1.37 | 4.3 | 1.0 |
+| sam_vit_h | oracle | 2.39 | 2.45 | 5.6 | 1.8 |
+| sam2.1 tiny / small / base+ / large | oracle | 0.27 / 0.29 / 0.42 / 0.86 | 0.33 / 0.35 / 0.47 / 0.87 | ≤ 1.4 | 0.2 / 0.2 / 0.3 / 0.6 |
+| sam_vit_b / l / h | auto | 5.68 / 7.35 / 9.58 | 5.59 / 7.71 / 9.99 | ≤ 5.6 | 4.2 / 5.5 / 7.2 |
+| sam2.1 tiny / small / base+ / large | auto | 4.67 / 4.70 / 4.95 / 5.88 | 4.68 / 4.72 / 5.07 / 5.90 | ≤ 3.2 | 3.4 / 3.5 / 3.7 / 4.3 |
+
+Full matrix as declared: Exp 1 ≈ 4.6 h, Exp 2 ≈ 31.8 h. The automatic mask generator (1,024 point prompts per image) costs 5–10 s per image. Exp 2 for every model size would exceed one week of Kaggle GPU quota (30 h). All models fit in T4 memory (16 GiB).
+
+### What the pilot shows (descriptive, n = 20 + 16 lesion images; no claims)
+
+- **Exp 1 (oracle box, 5 % margin).** Every SAM-family model is above the ellipse reference on most of the same images. On BUS-BRA it wins on 15–19 of 20 images; on BUSI, on 11–14 of 16. Pilot means on BUS-BRA: 0.85–0.90 against the ellipse's 0.82. The large SDs of SAM 2.1 and ViT-B come from one image, `bus_0698-s`. There, 5 of 7 models segment a tiny region inside the box (0.2 % of the image, Dice ≈ 0.03).
+- **Exp 2 (automatic, official defaults + rule R1).** Near zero on BUS-BRA: SAM 0.11–0.12 and SAM 2.1 0.00. On BUSI: SAM 0.37–0.51 and SAM 2.1 0.17–0.29. On BUSI normal images, SAM + R1 marks something on all 4 of 4 images. The **oracle-selection upper bound** (best candidate chosen with the ground truth) is also low on BUS-BRA: SAM 0.28–0.51, SAM 2.1 ≤ 0.06. The candidates rarely contain the lesion, so a better selection rule cannot fix this.
+- **SAM 2.1 automatic mode proposes very few masks with its official defaults.** It gives a median of 0–4 candidates per image (none for 1–11 of 20 images), against 24–39 for SAM. Meta's example notebook uses a denser, non-default setting (64×64 points, crop layer, m2m, looser thresholds). The protocol pre-declares the defaults, so that setting is not run. It would cost several times the default's GPU time.
+
+### Bugs found by the pilot and fixed before the full run
+
+1. **Oracle-selection upper bound skipped images with no candidates.** It averaged over fewer images (e.g. 9 of 16 instead of 16 of 16), which inflated it. Fixed: such an image now gets an empty mask (Dice 0). A unit test was added. The pilot's `oracle_selection_*.csv` predate the fix: they are kept unchanged as raw files and must not be quoted.
+2. **The feasibility table labelled rows by family ("sam") instead of the model name.** Fixed. The table above was rebuilt from `run_metadata.json`.
+
+## 5. To be filled from the Kaggle runs (empty until then)
 
 | Table | Source file | Status |
 |---|---|---|

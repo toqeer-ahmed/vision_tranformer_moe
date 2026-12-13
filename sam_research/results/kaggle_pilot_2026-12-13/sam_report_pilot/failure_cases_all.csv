@@ -1,0 +1,1944 @@
+model,condition,dataset,variant,id,label,dice,gt_area,pred_area,category
+boxfill_box,oracle,busbra,margin00,bus_0001-l,lesion,0.8100686498855835,5664,8320,good
+boxfill_box,oracle,busbra,margin00,bus_0055-l,lesion,0.7310784006681282,7003,12155,over_segmentation
+boxfill_box,oracle,busbra,margin00,bus_0109-s,lesion,0.7941214428599084,24613,37375,over_segmentation
+boxfill_box,oracle,busbra,margin00,bus_0160-r,lesion,0.8113353181166612,11037,16170,good
+boxfill_box,oracle,busbra,margin00,bus_0209-l,lesion,0.7367375886524823,2597,4453,over_segmentation
+boxfill_box,oracle,busbra,margin00,bus_0256-r,lesion,0.7156348373557188,7502,13464,over_segmentation
+boxfill_box,oracle,busbra,margin00,bus_0305-r,lesion,0.8540245566166439,939,1260,good
+boxfill_box,oracle,busbra,margin00,bus_0358-l,lesion,0.8057266130613846,10271,15224,good
+boxfill_box,oracle,busbra,margin00,bus_0405-l,lesion,0.8036638315589127,6756,10057,good
+boxfill_box,oracle,busbra,margin00,bus_0452-l,lesion,0.8296685954760652,3943,5562,good
+boxfill_box,oracle,busbra,margin00,bus_0499-l,lesion,0.7933972310969116,3725,5665,over_segmentation
+boxfill_box,oracle,busbra,margin00,bus_0546-l,lesion,0.8848448388228807,26475,33366,good
+boxfill_box,oracle,busbra,margin00,bus_0593-l,lesion,0.8076146524372656,22400,33072,good
+boxfill_box,oracle,busbra,margin00,bus_0640-l,lesion,0.7775268720079487,17216,27068,over_segmentation
+boxfill_box,oracle,busbra,margin00,bus_0698-s,lesion,0.8116710875331565,6426,9408,good
+boxfill_box,oracle,busbra,margin00,bus_0791-s,lesion,0.8312408283058862,7647,10752,good
+boxfill_box,oracle,busbra,margin00,bus_0868-l,lesion,0.8767441860465116,1508,1932,good
+boxfill_box,oracle,busbra,margin00,bus_0918-r,lesion,0.8294586246138839,2551,3600,good
+boxfill_box,oracle,busbra,margin00,bus_0969-l,lesion,0.8335066092380811,11224,15708,good
+boxfill_box,oracle,busbra,margin00,bus_1019-r,lesion,0.7632396778080802,6017,9750,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0001-l,lesion,0.7137096774193549,5664,10208,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0055-l,lesion,0.6335263253121042,7003,15105,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0109-s,lesion,0.7011651425804062,24613,45593,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0160-r,lesion,0.7137452711223203,11037,19890,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0209-l,lesion,0.6344979232836551,2597,5589,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0256-r,lesion,0.6290457823243334,7502,16350,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0305-r,lesion,0.7304550758459744,939,1632,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0358-l,lesion,0.7086136120597468,10271,18718,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0405-l,lesion,0.7062882233024933,6756,12375,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0452-l,lesion,0.7272894955270681,3943,6900,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0499-l,lesion,0.6936685288640596,3725,7015,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0546-l,lesion,0.7917283452204728,26475,40404,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0593-l,lesion,0.7150837988826816,22400,40250,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0640-l,lesion,0.6836086404066074,17216,33152,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0698-s,lesion,0.707631318136769,6426,11736,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0791-s,lesion,0.728459156942129,7647,13348,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0868-l,lesion,0.7532467532467533,1508,2496,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0918-r,lesion,0.7256435784383445,2551,4480,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_0969-l,lesion,0.7334988890341132,11224,19380,over_segmentation
+boxfill_box,oracle,busbra,margin05,bus_1019-r,lesion,0.6635787151916184,6017,12118,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0001-l,lesion,0.6378378378378379,5664,12096,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0055-l,lesion,0.5642575134960922,7003,17819,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0109-s,lesion,0.6256163896090692,24613,54071,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0160-r,lesion,0.6368908508612482,11037,23622,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0209-l,lesion,0.5601811906816221,2597,6675,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0256-r,lesion,0.5553334813827818,7502,19516,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0305-r,lesion,0.6680896478121665,939,1872,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0358-l,lesion,0.6335235158057054,10271,22154,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0405-l,lesion,0.630959607751576,6756,14659,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0452-l,lesion,0.6467645370294431,3943,8250,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0499-l,lesion,0.6157024793388429,3725,8375,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0546-l,lesion,0.7288870534792484,26475,46170,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0593-l,lesion,0.6386315039201711,22400,47750,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0640-l,lesion,0.6067954321161708,17216,39528,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0698-s,lesion,0.6352313167259787,6426,13806,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0791-s,lesion,0.6548490687219011,7647,15708,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0868-l,lesion,0.6823529411764706,1508,2912,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0918-r,lesion,0.6515132167028477,2551,5280,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_0969-l,lesion,0.6546896873541764,11224,23064,over_segmentation
+boxfill_box,oracle,busbra,margin10,bus_1019-r,lesion,0.5946533577111232,6017,14220,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0001-l,lesion,0.5145348837209303,5664,16352,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0055-l,lesion,0.4529461225017787,7003,23919,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0109-s,lesion,0.5480638624774544,24613,65205,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0160-r,lesion,0.515880249596859,11037,31752,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0209-l,lesion,0.44938570686970064,2597,8961,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0256-r,lesion,0.4388417665984206,7502,26688,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0305-r,lesion,0.5429314830875975,939,2520,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0358-l,lesion,0.5084275920104943,10271,30132,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0405-l,lesion,0.5073786189027825,6756,19875,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0452-l,lesion,0.5270333489273541,3943,11020,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0499-l,lesion,0.5003357958361316,3725,11165,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0546-l,lesion,0.6247419031325585,26475,58280,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0593-l,lesion,0.5119063942593355,22400,65116,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0640-l,lesion,0.48765012463176977,17216,53392,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0698-s,lesion,0.5129310344827587,6426,18630,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0791-s,lesion,0.5294423096894797,7647,21240,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0868-l,lesion,0.5515727871250914,1508,3960,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0918-r,lesion,0.5264678567743267,2551,7140,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_0969-l,lesion,0.5413852980899093,11224,30240,over_segmentation
+boxfill_box,oracle,busbra,margin20,bus_1019-r,lesion,0.47892705058303814,6017,19110,over_segmentation
+boxfill_box,oracle,busi,margin00,benign (1),benign,0.8519480519480519,984,1326,good
+boxfill_box,oracle,busi,margin00,benign (10),benign,0.8885829587939156,32918,41173,good
+boxfill_box,oracle,busi,margin00,benign (100),benign,0.8582818930041153,10011,13317,good
+boxfill_box,oracle,busi,margin00,benign (101),benign,0.904296875,4167,5049,good
+boxfill_box,oracle,busi,margin00,benign (102),benign,0.8956705535896644,18857,23250,good
+boxfill_box,oracle,busi,margin00,benign (103),benign,0.8708411264192197,49587,64296,good
+boxfill_box,oracle,busi,margin00,benign (104),benign,0.8997252747252747,3930,4806,good
+boxfill_box,oracle,busi,margin00,benign (105),benign,0.8630465651471381,8813,11610,good
+boxfill_box,oracle,busi,margin00,malignant (1),malignant,0.8746701783560104,90995,117072,good
+boxfill_box,oracle,busi,margin00,malignant (10),malignant,0.8243273796066019,5469,7800,good
+boxfill_box,oracle,busi,margin00,malignant (100),malignant,0.7193922539510276,15909,28320,over_segmentation
+boxfill_box,oracle,busi,margin00,malignant (101),malignant,0.7562166546204903,68531,112716,over_segmentation
+boxfill_box,oracle,busi,margin00,malignant (102),malignant,0.7222914072229141,63800,112860,over_segmentation
+boxfill_box,oracle,busi,margin00,malignant (103),malignant,0.8346456692913385,53424,74592,good
+boxfill_box,oracle,busi,margin00,malignant (104),malignant,0.7568373309100764,47473,77978,over_segmentation
+boxfill_box,oracle,busi,margin00,malignant (105),malignant,0.7855787476280834,7245,11200,over_segmentation
+boxfill_box,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin05,benign (1),benign,0.7305122494432071,984,1710,over_segmentation
+boxfill_box,oracle,busi,margin05,benign (10),benign,0.792775001505208,32918,50127,over_segmentation
+boxfill_box,oracle,busi,margin05,benign (100),benign,0.7557753284010267,10011,16481,over_segmentation
+boxfill_box,oracle,busi,margin05,benign (101),benign,0.8028901734104046,4167,6213,good
+boxfill_box,oracle,busi,margin05,benign (102),benign,0.7941294139942305,18857,28634,over_segmentation
+boxfill_box,oracle,busi,margin05,benign (103),benign,0.7735217727028102,49587,78624,over_segmentation
+boxfill_box,oracle,busi,margin05,benign (104),benign,0.7963525835866262,3930,5940,over_segmentation
+boxfill_box,oracle,busi,margin05,benign (105),benign,0.7626011335611993,8813,14300,over_segmentation
+boxfill_box,oracle,busi,margin05,malignant (1),malignant,0.8079610736705646,90995,134251,good
+boxfill_box,oracle,busi,margin05,malignant (10),malignant,0.7326679616853105,5469,9460,over_segmentation
+boxfill_box,oracle,busi,margin05,malignant (100),malignant,0.6334587588843099,15909,34320,over_segmentation
+boxfill_box,oracle,busi,margin05,malignant (101),malignant,0.6671209473699581,68531,136922,over_segmentation
+boxfill_box,oracle,busi,margin05,malignant (102),malignant,0.6343840111365219,63800,137340,over_segmentation
+boxfill_box,oracle,busi,margin05,malignant (103),malignant,0.7417218543046358,53424,90630,over_segmentation
+boxfill_box,oracle,busi,margin05,malignant (104),malignant,0.6667883954969697,47473,94920,over_segmentation
+boxfill_box,oracle,busi,margin05,malignant (105),malignant,0.7164400494437577,7245,12980,over_segmentation
+boxfill_box,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin10,benign (1),benign,0.656,984,2016,over_segmentation
+boxfill_box,oracle,busi,margin10,benign (10),benign,0.7124722688166225,32918,59487,over_segmentation
+boxfill_box,oracle,busi,margin10,benign (100),benign,0.6727822580645161,10011,19749,over_segmentation
+boxfill_box,oracle,busi,margin10,benign (101),benign,0.7145061728395061,4167,7497,over_segmentation
+boxfill_box,oracle,busi,margin10,benign (102),benign,0.7158937757445758,18857,33824,over_segmentation
+boxfill_box,oracle,busi,margin10,benign (103),benign,0.7039058563002605,49587,91304,over_segmentation
+boxfill_box,oracle,busi,margin10,benign (104),benign,0.7150655021834061,3930,7062,over_segmentation
+boxfill_box,oracle,busi,margin10,benign (105),benign,0.6897820216804289,8813,16740,over_segmentation
+boxfill_box,oracle,busi,margin10,malignant (1),malignant,0.7652490560008074,90995,146823,over_segmentation
+boxfill_box,oracle,busi,margin10,malignant (10),malignant,0.6530539136664876,5469,11280,over_segmentation
+boxfill_box,oracle,busi,margin10,malignant (100),malignant,0.5601267494058622,15909,40896,over_segmentation
+boxfill_box,oracle,busi,margin10,malignant (101),malignant,0.5924673966136569,68531,162810,over_segmentation
+boxfill_box,oracle,busi,margin10,malignant (102),malignant,0.5619462011379851,63800,163268,over_segmentation
+boxfill_box,oracle,busi,margin10,malignant (103),malignant,0.6635285350555797,53424,107606,over_segmentation
+boxfill_box,oracle,busi,margin10,malignant (104),malignant,0.5919806468105271,47473,112914,over_segmentation
+boxfill_box,oracle,busi,margin10,malignant (105),malignant,0.6549152542372881,7245,14880,over_segmentation
+boxfill_box,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin20,benign (1),benign,0.523682810005322,984,2774,over_segmentation
+boxfill_box,oracle,busi,margin20,benign (10),benign,0.6034850998689192,32918,76175,over_segmentation
+boxfill_box,oracle,busi,margin20,benign (100),benign,0.5436033883579496,10011,26821,over_segmentation
+boxfill_box,oracle,busi,margin20,benign (101),benign,0.5822271901634763,4167,10147,over_segmentation
+boxfill_box,oracle,busi,margin20,benign (102),benign,0.5828426599904184,18857,45850,over_segmentation
+boxfill_box,oracle,busi,margin20,benign (103),benign,0.6002578395947198,49587,115632,over_segmentation
+boxfill_box,oracle,busi,margin20,benign (104),benign,0.5852568875651526,3930,9500,over_segmentation
+boxfill_box,oracle,busi,margin20,benign (105),benign,0.5574496347133053,8813,22806,over_segmentation
+boxfill_box,oracle,busi,margin20,malignant (1),malignant,0.6944486842908603,90995,171069,over_segmentation
+boxfill_box,oracle,busi,margin20,malignant (10),malignant,0.5241266950979923,5469,15400,over_segmentation
+boxfill_box,oracle,busi,margin20,malignant (100),malignant,0.44385854781335005,15909,55776,over_segmentation
+boxfill_box,oracle,busi,margin20,malignant (101),malignant,0.4728933849025487,68531,221306,over_segmentation
+boxfill_box,oracle,busi,margin20,malignant (102),malignant,0.44670989063309574,63800,221844,over_segmentation
+boxfill_box,oracle,busi,margin20,malignant (103),malignant,0.5340370659149524,53424,146652,over_segmentation
+boxfill_box,oracle,busi,margin20,malignant (104),malignant,0.47258211429054947,47473,153436,over_segmentation
+boxfill_box,oracle,busi,margin20,malignant (105),malignant,0.5542168674698795,7245,18900,over_segmentation
+boxfill_box,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+boxfill_box,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busbra,margin00,bus_0001-l,lesion,0.9089865529681863,5664,6532,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0055-l,lesion,0.8150428588675601,7003,9563,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0109-s,lesion,0.855935971542908,24613,29363,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0160-r,lesion,0.8674333375458106,11037,12702,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0209-l,lesion,0.7620452310717798,2597,3505,boundary_error
+boxfill_ellipse,oracle,busbra,margin00,bus_0256-r,lesion,0.8014600154850127,7502,10580,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0305-r,lesion,0.9403217436429684,939,988,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0358-l,lesion,0.8833340826327384,10271,11972,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0405-l,lesion,0.8605746263563775,6756,7897,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0452-l,lesion,0.9130277878022375,3943,4370,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0499-l,lesion,0.8745414526779164,3725,4453,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0546-l,lesion,0.9571474681501453,26475,26194,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0593-l,lesion,0.9134496156071753,22400,25988,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0640-l,lesion,0.8196133458060493,17216,21268,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0698-s,lesion,0.8779852366478507,6426,7392,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0791-s,lesion,0.8850524746941564,7647,8456,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0868-l,lesion,0.9498680738786279,1508,1524,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0918-r,lesion,0.9061163785090165,2551,2828,good
+boxfill_ellipse,oracle,busbra,margin00,bus_0969-l,lesion,0.8990841248303935,11224,12360,good
+boxfill_ellipse,oracle,busbra,margin00,bus_1019-r,lesion,0.8682691605172792,6017,7670,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0001-l,lesion,0.833922261484099,5664,7920,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0055-l,lesion,0.7522639068564037,7003,11549,over_segmentation
+boxfill_ellipse,oracle,busbra,margin05,bus_0109-s,lesion,0.8020819475854729,24613,35523,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0160-r,lesion,0.8266979809841282,11037,15362,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0209-l,lesion,0.7270333528379169,2597,4239,over_segmentation
+boxfill_ellipse,oracle,busbra,margin05,bus_0256-r,lesion,0.7387192118226601,7502,12798,over_segmentation
+boxfill_ellipse,oracle,busbra,margin05,bus_0305-r,lesion,0.8796252927400469,939,1196,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0358-l,lesion,0.8304557033682423,10271,14460,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0405-l,lesion,0.8044637929977313,6756,9553,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0452-l,lesion,0.8529953417831221,3943,5288,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0499-l,lesion,0.8124588725597719,3725,5393,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0546-l,lesion,0.9096644087077925,26475,31542,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0593-l,lesion,0.8319586862832516,22400,31432,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0640-l,lesion,0.7770326906957251,17216,25732,boundary_error
+boxfill_ellipse,oracle,busbra,margin05,bus_0698-s,lesion,0.8143377569607078,6426,8946,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0791-s,lesion,0.84140401948161,7647,10216,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0868-l,lesion,0.8974970202622169,1508,1848,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0918-r,lesion,0.8414001004856808,2551,3420,good
+boxfill_ellipse,oracle,busbra,margin05,bus_0969-l,lesion,0.8513534179538156,11224,14932,good
+boxfill_ellipse,oracle,busbra,margin05,bus_1019-r,lesion,0.7878232405891981,6017,9258,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0001-l,lesion,0.7521912350597609,5664,9396,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0055-l,lesion,0.675573991896585,7003,13729,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0109-s,lesion,0.7345928924876294,24613,42077,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0160-r,lesion,0.7532502985838594,11037,18268,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0209-l,lesion,0.6769795490298899,2597,5031,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0256-r,lesion,0.6598645439352625,7502,15236,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0305-r,lesion,0.7961000423908435,939,1420,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0358-l,lesion,0.7471720074200706,10271,17222,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0405-l,lesion,0.7365054860230468,6756,11381,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0452-l,lesion,0.7707946437298406,3943,6288,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0499-l,lesion,0.7360205492985576,3725,6397,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0546-l,lesion,0.8478403613010682,26475,35966,good
+boxfill_ellipse,oracle,busbra,margin10,bus_0593-l,lesion,0.7490386223039626,22400,37410,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0640-l,lesion,0.7152597674224044,17216,30596,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0698-s,lesion,0.7500293255131965,6426,10624,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0791-s,lesion,0.7721602101116218,7647,12152,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0868-l,lesion,0.8169014084507042,1508,2184,good
+boxfill_ellipse,oracle,busbra,margin10,bus_0918-r,lesion,0.7682319190699078,2551,4072,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_0969-l,lesion,0.7746031746031746,11224,17756,over_segmentation
+boxfill_ellipse,oracle,busbra,margin10,bus_1019-r,lesion,0.7063450137935082,6017,11020,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0001-l,lesion,0.6131197228837411,5664,12812,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0055-l,lesion,0.544429759776102,7003,18723,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0109-s,lesion,0.6492310938777663,24613,51209,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0160-r,lesion,0.6143783573158174,11037,24892,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0209-l,lesion,0.549513330512061,2597,6855,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0256-r,lesion,0.5313031161473087,7502,20738,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0305-r,lesion,0.6532173913043479,939,1936,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0358-l,lesion,0.6092837016164911,10271,23444,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0405-l,lesion,0.6074720136672211,6756,15487,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0452-l,lesion,0.6305269049332374,3943,8564,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0499-l,lesion,0.5982013810823832,3725,8729,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0546-l,lesion,0.73416247244291,26475,45648,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0593-l,lesion,0.6111202051617831,22400,50908,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0640-l,lesion,0.5847428843149243,17216,41668,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0698-s,lesion,0.6146929405012436,6426,14482,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0791-s,lesion,0.6315919884369192,7647,16568,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0868-l,lesion,0.6738159070598749,1508,2968,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0918-r,lesion,0.6299543153475737,2551,5548,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_0969-l,lesion,0.6445018662072926,11224,23606,over_segmentation
+boxfill_ellipse,oracle,busbra,margin20,bus_1019-r,lesion,0.5722029385193286,6017,15014,over_segmentation
+boxfill_ellipse,oracle,busi,margin00,benign (1),benign,0.9065880039331367,984,1050,good
+boxfill_ellipse,oracle,busi,margin00,benign (10),benign,0.9377403882989319,32918,32341,good
+boxfill_ellipse,oracle,busi,margin00,benign (100),benign,0.8843451102869413,10011,10481,good
+boxfill_ellipse,oracle,busi,margin00,benign (101),benign,0.9582514734774067,4167,3977,good
+boxfill_ellipse,oracle,busi,margin00,benign (102),benign,0.9755191080229458,18857,18274,good
+boxfill_ellipse,oracle,busi,margin00,benign (103),benign,0.9514741585157507,49587,50504,good
+boxfill_ellipse,oracle,busi,margin00,benign (104),benign,0.9467532467532468,3930,3770,good
+boxfill_ellipse,oracle,busi,margin00,benign (105),benign,0.9486822310135399,8813,9134,good
+boxfill_ellipse,oracle,busi,margin00,malignant (1),malignant,0.9254248591091214,90995,91948,good
+boxfill_ellipse,oracle,busi,margin00,malignant (10),malignant,0.8947867298578199,5469,6136,good
+boxfill_ellipse,oracle,busi,margin00,malignant (100),malignant,0.8198276087924755,15909,22260,good
+boxfill_ellipse,oracle,busi,margin00,malignant (101),malignant,0.7784421224219501,68531,88516,boundary_error
+boxfill_ellipse,oracle,busi,margin00,malignant (102),malignant,0.7888909296040721,63800,88652,boundary_error
+boxfill_ellipse,oracle,busi,margin00,malignant (103),malignant,0.8736966147693187,53424,58592,good
+boxfill_ellipse,oracle,busi,margin00,malignant (104),malignant,0.8035210036884077,47473,61246,good
+boxfill_ellipse,oracle,busi,margin00,malignant (105),malignant,0.8201932066064195,7245,8800,good
+boxfill_ellipse,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin05,benign (1),benign,0.8667262969588551,984,1252,good
+boxfill_ellipse,oracle,busi,margin05,benign (10),benign,0.9035661239051069,32918,39121,good
+boxfill_ellipse,oracle,busi,margin05,benign (100),benign,0.8540049400141143,10011,12661,good
+boxfill_ellipse,oracle,busi,margin05,benign (101),benign,0.9271390374331551,4167,4809,good
+boxfill_ellipse,oracle,busi,margin05,benign (102),benign,0.9213592944567952,18857,22076,good
+boxfill_ellipse,oracle,busi,margin05,benign (103),benign,0.8898988895013147,49587,61084,good
+boxfill_ellipse,oracle,busi,margin05,benign (104),benign,0.9140164899882215,3930,4560,good
+boxfill_ellipse,oracle,busi,margin05,benign (105),benign,0.8894383610031791,8813,11004,good
+boxfill_ellipse,oracle,busi,margin05,malignant (1),malignant,0.9072164948453608,90995,105139,good
+boxfill_ellipse,oracle,busi,margin05,malignant (10),malignant,0.8349243306169966,5469,7416,good
+boxfill_ellipse,oracle,busi,margin05,malignant (100),malignant,0.7422540801793177,15909,26920,over_segmentation
+boxfill_ellipse,oracle,busi,margin05,malignant (101),malignant,0.7372639656615223,68531,107132,over_segmentation
+boxfill_ellipse,oracle,busi,margin05,malignant (102),malignant,0.7335001637120538,63800,107232,over_segmentation
+boxfill_ellipse,oracle,busi,margin05,malignant (103),malignant,0.8419554097094875,53424,70908,good
+boxfill_ellipse,oracle,busi,margin05,malignant (104),malignant,0.7553153864501855,47473,74108,over_segmentation
+boxfill_ellipse,oracle,busi,margin05,malignant (105),malignant,0.7807203998391452,7245,10162,boundary_error
+boxfill_ellipse,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin10,benign (1),benign,0.7922705314009661,984,1500,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,benign (10),benign,0.8279070937236704,32918,46603,good
+boxfill_ellipse,oracle,busi,margin10,benign (100),benign,0.7954400510204082,10011,15077,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,benign (101),benign,0.844034838971035,4167,5707,good
+boxfill_ellipse,oracle,busi,margin10,benign (102),benign,0.8356191700086412,18857,26276,good
+boxfill_ellipse,oracle,busi,margin10,benign (103),benign,0.8192609848578721,49587,71466,good
+boxfill_ellipse,oracle,busi,margin10,benign (104),benign,0.8406417112299466,3930,5420,good
+boxfill_ellipse,oracle,busi,margin10,benign (105),benign,0.8033362198623581,8813,13128,good
+boxfill_ellipse,oracle,busi,margin10,malignant (1),malignant,0.8717472480454316,90995,114677,good
+boxfill_ellipse,oracle,busi,margin10,malignant (10),malignant,0.7618315274379588,5469,8836,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,malignant (100),malignant,0.6635800538071701,15909,32040,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,malignant (101),malignant,0.6794663129161458,68531,127464,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,malignant (102),malignant,0.6632604016467097,63800,127612,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,malignant (103),malignant,0.775485912528487,53424,84358,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,malignant (104),malignant,0.6967130336068172,47473,88184,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,malignant (105),malignant,0.7319582162362798,7245,11614,over_segmentation
+boxfill_ellipse,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin20,benign (1),benign,0.6507936507936508,984,2040,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,benign (10),benign,0.7121793970338479,32918,59525,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,benign (100),benign,0.6565881812815636,10011,20483,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,benign (101),benign,0.6982238605898123,4167,7769,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,benign (102),benign,0.6900627595923371,18857,35796,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,benign (103),benign,0.708380654423897,49587,90414,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,benign (104),benign,0.6934886183165696,3930,7404,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,benign (105),benign,0.6605704006296144,8813,17870,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,malignant (1),malignant,0.8045913600569471,90995,133775,good
+boxfill_ellipse,oracle,busi,margin20,malignant (10),malignant,0.6258511186130342,5469,12008,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,malignant (100),malignant,0.5346394905314805,15909,43604,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,malignant (101),malignant,0.5662011046254642,68531,173542,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,malignant (102),malignant,0.5371410289870935,63800,173754,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,malignant (103),malignant,0.6350021394950791,53424,114840,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,malignant (104),malignant,0.5667978007677016,47473,120040,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,malignant (105),malignant,0.6336768511372407,7245,14782,over_segmentation
+boxfill_ellipse,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+boxfill_ellipse,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0001-l,lesion,0.007680223424681445,5664,65,under_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0055-l,lesion,0.0,7003,456,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0109-s,lesion,0.2763906278950944,24613,153490,over_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0160-r,lesion,0.0,11037,315,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0209-l,lesion,0.01657250470809793,2597,58,under_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0256-r,lesion,0.1465779263298834,7502,94819,over_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0358-l,lesion,0.0,10271,414,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0405-l,lesion,0.008114765975945515,6756,145,under_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0452-l,lesion,0.0,3943,428,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0499-l,lesion,0.05276241333153917,3725,137474,over_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0546-l,lesion,0.0,26475,147,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0593-l,lesion,0.0,22400,449,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0640-l,lesion,0.002552500290056851,17216,22,under_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0698-s,lesion,0.04721088385387772,6426,265757,over_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0791-s,lesion,0.0,7647,140,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0868-l,lesion,0.0,1508,1679,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0918-r,lesion,0.0,2551,1284,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_0969-l,lesion,0.00496058109664275,11224,65,under_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busbra,amg_best_by_gt,bus_1019-r,lesion,0.13517399411407904,6017,83009,over_segmentation
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0001-l,lesion,0.0,5664,389,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0055-l,lesion,0.0,7003,456,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0109-s,lesion,0.0,24613,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0160-r,lesion,0.0,11037,315,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0209-l,lesion,0.0,2597,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0256-r,lesion,0.0,7502,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0305-r,lesion,0.0,939,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0358-l,lesion,0.0,10271,414,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0405-l,lesion,0.0,6756,449,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0452-l,lesion,0.0,3943,428,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0499-l,lesion,0.0,3725,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0546-l,lesion,0.0,26475,414,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0593-l,lesion,0.0,22400,449,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0640-l,lesion,0.0,17216,432,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0698-s,lesion,0.0,6426,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0791-s,lesion,0.0,7647,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0868-l,lesion,0.0,1508,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0918-r,lesion,0.0,2551,1284,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_0969-l,lesion,0.0,11224,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busbra,amg_rule_r1,bus_1019-r,lesion,0.0,6017,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,benign (1),benign,0.8989287377736377,984,1163,good
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,benign (10),benign,0.9801846569123647,32918,32284,good
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,benign (101),benign,0.9536357986326911,4167,3878,good
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,benign (103),benign,0.2042218282233603,49587,436032,over_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,benign (104),benign,0.9253650621957815,3930,3466,good
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,benign (105),benign,0.946514856984171,8813,9192,good
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,malignant (1),malignant,0.0,90995,225,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,malignant (10),malignant,0.0,5469,169,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,malignant (100),malignant,0.0,15909,159,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,malignant (101),malignant,0.25440600794798357,68531,470222,over_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,malignant (102),malignant,0.23684059106205185,63800,474959,over_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,malignant (103),malignant,0.0,53424,99,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,malignant (104),malignant,0.296914089862904,47473,272303,over_segmentation
+sam2.1_hiera_base_plus,auto_oracle_selection,busi,amg_best_by_gt,malignant (105),malignant,0.05456044762912451,7245,258332,over_segmentation
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,benign (1),benign,0.8989287377736377,984,1163,good
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,benign (10),benign,0.9801846569123647,32918,32284,good
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,benign (100),benign,0.0,10011,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,benign (101),benign,0.9536357986326911,4167,3878,good
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,benign (102),benign,0.0,18857,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,benign (103),benign,0.0,49587,4151,lesion_missed_wrong_region
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,benign (104),benign,0.9253650621957815,3930,3466,good
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,benign (105),benign,0.946514856984171,8813,9192,good
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,malignant (1),malignant,0.0,90995,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,malignant (10),malignant,0.0,5469,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,malignant (100),malignant,0.0,15909,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,malignant (101),malignant,0.0,68531,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,malignant (102),malignant,0.0,63800,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,malignant (103),malignant,0.0,53424,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,malignant (104),malignant,0.0,47473,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,malignant (105),malignant,0.0,7245,0,lesion_missed_empty
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,auto,busi,amg_rule_r1,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0001-l,lesion,0.9354921613980982,5664,6009,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0055-l,lesion,0.9623897005641545,7003,6823,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0109-s,lesion,0.9058258962499729,24613,21440,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0160-r,lesion,0.93998613998614,11037,10608,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0209-l,lesion,0.9427899686520376,2597,2507,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0256-r,lesion,0.9424917988886657,7502,7435,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0305-r,lesion,0.9056420233463035,939,1117,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0358-l,lesion,0.9598673966547793,10271,9638,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0405-l,lesion,0.9388127853881278,6756,6384,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0452-l,lesion,0.9491441940647704,3943,4178,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0499-l,lesion,0.9447787137317823,3725,3754,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0546-l,lesion,0.9426099380854104,26475,23917,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0593-l,lesion,0.8997033854965736,22400,26485,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0640-l,lesion,0.951506977835112,17216,16892,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0698-s,lesion,0.8757167083905354,6426,5957,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0791-s,lesion,0.9423311309256527,7647,7942,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0868-l,lesion,0.9261992619926199,1508,1744,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0918-r,lesion,0.9570222563315426,2551,2661,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_0969-l,lesion,0.939782916470033,11224,9966,good
+sam2.1_hiera_base_plus,oracle,busbra,margin00,bus_1019-r,lesion,0.850133161165362,6017,6374,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0001-l,lesion,0.9259968367601765,5664,6349,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0055-l,lesion,0.9557459463286837,7003,7120,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0109-s,lesion,0.9097642416270363,24613,24802,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0160-r,lesion,0.9325827755861885,11037,11524,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0209-l,lesion,0.9438116932422171,2597,2671,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0256-r,lesion,0.9241886573327311,7502,7997,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0305-r,lesion,0.8839412600663192,939,1172,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0358-l,lesion,0.9636590852286928,10271,9734,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0405-l,lesion,0.9102885372664137,6756,7211,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0452-l,lesion,0.8853567805207981,3943,4928,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0499-l,lesion,0.9300115577244125,3725,4062,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0546-l,lesion,0.929576925286806,26475,25738,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0593-l,lesion,0.7819677571480971,22400,34853,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0640-l,lesion,0.9282323218301451,17216,18803,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0698-s,lesion,0.038644556596971885,6426,509,under_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0791-s,lesion,0.9226926439365555,7647,8367,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0868-l,lesion,0.9141122913505311,1508,1787,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0918-r,lesion,0.9489738279043495,2551,2760,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_0969-l,lesion,0.93835899793151,11224,10531,good
+sam2.1_hiera_base_plus,oracle,busbra,margin05,bus_1019-r,lesion,0.7947299934938191,6017,6279,boundary_error
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0001-l,lesion,0.8892752706867937,5664,6989,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0055-l,lesion,0.8635964361902372,7003,8935,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0109-s,lesion,0.8784827307911004,24613,29906,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0160-r,lesion,0.8872828809592247,11037,13316,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0209-l,lesion,0.8903919528269164,2597,3169,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0256-r,lesion,0.9056652140476801,7502,8102,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0305-r,lesion,0.8612263715998156,939,1230,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0358-l,lesion,0.9636336648359805,10271,9940,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0405-l,lesion,0.16914956011730206,6756,1769,under_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0452-l,lesion,0.8401797175866496,3943,5405,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0499-l,lesion,0.8959044368600683,3725,4479,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0546-l,lesion,0.9291044056685626,26475,25390,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0593-l,lesion,0.6784178326973166,22400,43636,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0640-l,lesion,0.8514212855321383,17216,22783,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0698-s,lesion,0.03943420488641235,6426,573,under_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0791-s,lesion,0.8953098827470687,7647,9069,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0868-l,lesion,0.9029358897543439,1508,1830,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0918-r,lesion,0.9114695340501792,2551,3029,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_0969-l,lesion,0.8817547357926221,11224,13851,good
+sam2.1_hiera_base_plus,oracle,busbra,margin10,bus_1019-r,lesion,0.7486495074674293,6017,6571,boundary_error
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0001-l,lesion,0.8157913694978748,5664,8217,good
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0055-l,lesion,0.7264456760430827,7003,12123,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0109-s,lesion,0.5857239746320336,24613,59430,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0160-r,lesion,0.592463363572924,11037,26221,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0209-l,lesion,0.7816474863718958,2597,4007,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0256-r,lesion,0.8745150339476236,7502,8994,good
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0305-r,lesion,0.807741935483871,939,1386,good
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0358-l,lesion,0.9606432080996575,10271,9878,good
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0405-l,lesion,0.7916921197312157,6756,9614,boundary_error
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0452-l,lesion,0.6936691027560095,3943,7414,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0499-l,lesion,0.6241099103627377,3725,8212,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0546-l,lesion,0.834650345612617,26475,34142,good
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0593-l,lesion,0.5026704366949418,22400,66724,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0640-l,lesion,0.7217798693249858,17216,30383,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0698-s,lesion,0.04731599335915883,6426,802,under_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0791-s,lesion,0.8285604353322706,7647,10546,good
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0868-l,lesion,0.7930581120168289,1508,2295,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0918-r,lesion,0.8355715689485752,2551,3555,good
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_0969-l,lesion,0.6204410938068313,11224,19019,over_segmentation
+sam2.1_hiera_base_plus,oracle,busbra,margin20,bus_1019-r,lesion,0.5865094063748904,6017,14501,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin00,benign (1),benign,0.916256157635468,984,1046,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,benign (10),benign,0.9804233938911185,32918,32364,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,benign (100),benign,0.9166888474846953,10011,8774,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,benign (101),benign,0.9537773359840954,4167,3881,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,benign (102),benign,0.9724984133700021,18857,18959,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,benign (103),benign,0.9727744609261197,49587,47895,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,benign (104),benign,0.9272579772850189,3930,3466,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,benign (105),benign,0.9536897380034635,8813,9088,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,malignant (1),malignant,0.9090462615974291,90995,96331,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,malignant (10),malignant,0.6059646987218503,5469,2746,under_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin00,malignant (100),malignant,0.8635377756356187,15909,17287,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,malignant (101),malignant,0.8434470853804276,68531,51965,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,malignant (102),malignant,0.8725163733922512,63800,62930,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,malignant (103),malignant,0.8295679704781574,53424,41963,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,malignant (104),malignant,0.8680386654193951,47473,48737,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,malignant (105),malignant,0.8684303350970017,7245,6930,good
+sam2.1_hiera_base_plus,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin05,benign (1),benign,0.9230769230769231,984,1096,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,benign (10),benign,0.9797794951679497,32918,33203,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,benign (100),benign,0.9266628169457715,10011,9038,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,benign (101),benign,0.9553196741545298,4167,3935,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,benign (102),benign,0.9550016685063019,18857,20100,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,benign (103),benign,0.9615911939830774,49587,52525,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,benign (104),benign,0.9376166355638497,3930,3572,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,benign (105),benign,0.9364682884448305,8813,9603,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,malignant (1),malignant,0.9009642533695594,90995,96715,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,malignant (10),malignant,0.4064127158125514,5469,1829,under_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin05,malignant (100),malignant,0.811238880451291,15909,20963,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,malignant (101),malignant,0.8248730577453836,68531,62631,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,malignant (102),malignant,0.8017509656060328,63800,72125,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,malignant (103),malignant,0.8174251157701401,53424,48934,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,malignant (104),malignant,0.8626701743505617,47473,52498,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,malignant (105),malignant,0.8210750532514722,7245,8717,good
+sam2.1_hiera_base_plus,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin10,benign (1),benign,0.8883785025264125,984,1193,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,benign (10),benign,0.9312603449007597,32918,37769,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,benign (100),benign,0.938482437415098,10011,10601,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,benign (101),benign,0.9570642201834862,4167,4008,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,benign (102),benign,0.919077835215719,18857,21960,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,benign (103),benign,0.9082296457825585,49587,59555,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,benign (104),benign,0.957808078209416,3930,3844,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,benign (105),benign,0.8944821906526662,8813,10615,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,malignant (1),malignant,0.835082313543334,90995,125798,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,malignant (10),malignant,0.34578183772165505,5469,1975,under_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin10,malignant (100),malignant,0.7256548187622542,15909,23873,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin10,malignant (101),malignant,0.7712546822962465,68531,75896,boundary_error
+sam2.1_hiera_base_plus,oracle,busi,margin10,malignant (102),malignant,0.7899495628543582,63800,76771,boundary_error
+sam2.1_hiera_base_plus,oracle,busi,margin10,malignant (103),malignant,0.7774780360924779,53424,70757,boundary_error
+sam2.1_hiera_base_plus,oracle,busi,margin10,malignant (104),malignant,0.825664391732014,47473,54801,good
+sam2.1_hiera_base_plus,oracle,busi,margin10,malignant (105),malignant,0.7933437462453442,7245,9401,boundary_error
+sam2.1_hiera_base_plus,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin20,benign (1),benign,0.8575197889182058,984,1290,good
+sam2.1_hiera_base_plus,oracle,busi,margin20,benign (10),benign,0.746541479566381,32918,55270,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,benign (100),benign,0.7239924341626655,10011,17481,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,benign (101),benign,0.8396946564885496,4167,5658,good
+sam2.1_hiera_base_plus,oracle,busi,margin20,benign (102),benign,0.7940098571970176,18857,28621,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,benign (103),benign,0.7074004065765541,49587,90608,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,benign (104),benign,0.8108331610502377,3930,5744,good
+sam2.1_hiera_base_plus,oracle,busi,margin20,benign (105),benign,0.8135908773562951,8813,12672,good
+sam2.1_hiera_base_plus,oracle,busi,margin20,malignant (1),malignant,0.7537142146911381,90995,150375,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,malignant (10),malignant,0.6898825468782197,5469,4237,boundary_error
+sam2.1_hiera_base_plus,oracle,busi,margin20,malignant (100),malignant,0.611309241584036,15909,32600,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,malignant (101),malignant,0.649841965027346,68531,116871,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,malignant (102),malignant,0.4384518115344439,63800,227224,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,malignant (103),malignant,0.761360378751683,53424,61691,boundary_error
+sam2.1_hiera_base_plus,oracle,busi,margin20,malignant (104),malignant,0.776588717135685,47473,50924,boundary_error
+sam2.1_hiera_base_plus,oracle,busi,margin20,malignant (105),malignant,0.6722969837587007,7245,14305,over_segmentation
+sam2.1_hiera_base_plus,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_base_plus,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0001-l,lesion,0.007677543186180422,5664,67,under_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0055-l,lesion,0.12593511724931664,7003,104213,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0109-s,lesion,0.0,24613,80,lesion_missed_wrong_region
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0209-l,lesion,0.053402699951676416,2597,94664,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0256-r,lesion,0.0010556875164951175,7502,76,under_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0358-l,lesion,0.14901272360613402,10271,127583,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0405-l,lesion,0.005814798662596307,6756,123,under_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0452-l,lesion,0.052872237717228064,3943,145209,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0499-l,lesion,0.05257416484855354,3725,137447,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0546-l,lesion,0.30994819562735976,26475,144360,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0593-l,lesion,0.2776934091204929,22400,138929,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0640-l,lesion,0.0,17216,154,lesion_missed_wrong_region
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0698-s,lesion,0.047122603708504594,6426,264357,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0791-s,lesion,0.07416675153119863,7647,198564,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0868-l,lesion,0.0,1508,1614,lesion_missed_wrong_region
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0918-r,lesion,0.0,2551,1226,lesion_missed_wrong_region
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_0969-l,lesion,0.0,11224,2179,lesion_missed_wrong_region
+sam2.1_hiera_large,auto_oracle_selection,busbra,amg_best_by_gt,bus_1019-r,lesion,0.0,6017,49,lesion_missed_wrong_region
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0001-l,lesion,0.0,5664,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0055-l,lesion,0.0,7003,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0109-s,lesion,0.0,24613,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0160-r,lesion,0.0,11037,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0209-l,lesion,0.0,2597,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0256-r,lesion,0.0,7502,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0305-r,lesion,0.0,939,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0358-l,lesion,0.0,10271,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0405-l,lesion,0.0,6756,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0452-l,lesion,0.0,3943,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0499-l,lesion,0.0,3725,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0546-l,lesion,0.0,26475,412,lesion_missed_wrong_region
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0593-l,lesion,0.0,22400,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0640-l,lesion,0.0,17216,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0698-s,lesion,0.0,6426,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0791-s,lesion,0.0,7647,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0868-l,lesion,0.0,1508,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0918-r,lesion,0.0,2551,1226,lesion_missed_wrong_region
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_0969-l,lesion,0.0,11224,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busbra,amg_rule_r1,bus_1019-r,lesion,0.0,6017,0,lesion_missed_empty
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,benign (1),benign,0.8835304822565969,984,1214,good
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,benign (101),benign,0.953366613904785,4167,4046,good
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,benign (104),benign,0.917235727943185,3930,3392,good
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,malignant (1),malignant,0.5067003382993405,90995,266972,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,malignant (10),malignant,0.0,5469,146,lesion_missed_wrong_region
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,malignant (100),malignant,0.11336485326131493,15909,264760,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,malignant (101),malignant,0.2541564524682819,68531,470751,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,malignant (102),malignant,0.2367961993838845,63800,475060,over_segmentation
+sam2.1_hiera_large,auto_oracle_selection,busi,amg_best_by_gt,malignant (104),malignant,0.29973072029952236,47473,269298,over_segmentation
+sam2.1_hiera_large,auto,busi,amg_rule_r1,benign (1),benign,0.8835304822565969,984,1214,good
+sam2.1_hiera_large,auto,busi,amg_rule_r1,benign (10),benign,0.0,32918,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,benign (100),benign,0.0,10011,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,benign (101),benign,0.953366613904785,4167,4046,good
+sam2.1_hiera_large,auto,busi,amg_rule_r1,benign (102),benign,0.0,18857,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,benign (103),benign,0.0,49587,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,benign (104),benign,0.917235727943185,3930,3392,good
+sam2.1_hiera_large,auto,busi,amg_rule_r1,benign (105),benign,0.0,8813,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,malignant (1),malignant,0.01511648198237501,90995,693,under_segmentation
+sam2.1_hiera_large,auto,busi,amg_rule_r1,malignant (10),malignant,0.0,5469,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,malignant (100),malignant,0.0,15909,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,malignant (101),malignant,0.0,68531,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,malignant (102),malignant,0.0,63800,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,malignant (103),malignant,0.0,53424,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,malignant (104),malignant,0.0,47473,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,malignant (105),malignant,0.0,7245,0,lesion_missed_empty
+sam2.1_hiera_large,auto,busi,amg_rule_r1,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,auto,busi,amg_rule_r1,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,auto,busi,amg_rule_r1,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,auto,busi,amg_rule_r1,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0001-l,lesion,0.9397300318115381,5664,5967,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0055-l,lesion,0.9627552487776819,7003,6905,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0109-s,lesion,0.8460623799506083,24613,19119,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0160-r,lesion,0.9530749593873289,11037,10508,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0209-l,lesion,0.9428851815505398,2597,2498,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0256-r,lesion,0.9480912946879418,7502,7351,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0305-r,lesion,0.9050387596899225,939,1125,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0358-l,lesion,0.9547468511972917,10271,9816,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0405-l,lesion,0.9302396117682742,6756,6432,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0452-l,lesion,0.9401386263390044,3943,3992,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0499-l,lesion,0.9459901800327333,3725,3607,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0546-l,lesion,0.9351816710944211,26475,23588,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0593-l,lesion,0.9217564316120673,22400,20824,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0640-l,lesion,0.9392498679344955,17216,16858,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0698-s,lesion,0.8607825295723385,6426,5663,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0791-s,lesion,0.9373335024736775,7647,8119,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0868-l,lesion,0.9417658108954289,1508,1686,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0918-r,lesion,0.9531279892863975,2551,2676,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_0969-l,lesion,0.9611923769092335,11224,10447,good
+sam2.1_hiera_large,oracle,busbra,margin00,bus_1019-r,lesion,0.8329025110782866,6017,4815,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0001-l,lesion,0.9236387782204515,5664,6384,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0055-l,lesion,0.9622226947338578,7003,7106,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0109-s,lesion,0.904380513017663,24613,22208,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0160-r,lesion,0.956213866355936,11037,11276,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0209-l,lesion,0.9462738301559792,2597,2596,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0256-r,lesion,0.922135067916587,7502,8179,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0305-r,lesion,0.8733052828424498,939,1200,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0358-l,lesion,0.9443807339449541,10271,10657,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0405-l,lesion,0.9267971946230275,6756,6932,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0452-l,lesion,0.926700944637092,3943,4420,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0499-l,lesion,0.9384655669023304,3725,3913,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0546-l,lesion,0.9157286394198081,26475,26473,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0593-l,lesion,0.9172935728001808,22400,21865,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0640-l,lesion,0.9036253034725442,17216,19443,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0698-s,lesion,0.0490337467551197,6426,508,under_segmentation
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0791-s,lesion,0.9068850470124356,7647,8838,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0868-l,lesion,0.9125567322239032,1508,1797,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0918-r,lesion,0.943976016488664,2551,2786,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_0969-l,lesion,0.9200584429137967,11224,12731,good
+sam2.1_hiera_large,oracle,busbra,margin05,bus_1019-r,lesion,0.8181818181818182,6017,5291,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0001-l,lesion,0.897133220910624,5664,6789,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0055-l,lesion,0.9128401080440082,7003,8176,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0109-s,lesion,0.9139083169358453,24613,26716,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0160-r,lesion,0.9352245862884161,11037,12228,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0209-l,lesion,0.9330134711201329,2597,2822,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0256-r,lesion,0.8933211344922233,7502,8893,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0305-r,lesion,0.85,939,1261,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0358-l,lesion,0.9411764705882353,10271,10656,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0405-l,lesion,0.8903967319808904,6756,7687,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0452-l,lesion,0.8568618881118881,3943,5209,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0499-l,lesion,0.9423702354624691,3725,3962,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0546-l,lesion,0.8898838115608403,26475,28694,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0593-l,lesion,0.9101855422719287,22400,24274,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0640-l,lesion,0.8118488350066301,17216,25016,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0698-s,lesion,0.04360298336201951,6426,546,under_segmentation
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0791-s,lesion,0.85702925305311,7647,9958,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0868-l,lesion,0.8957528957528957,1508,1859,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0918-r,lesion,0.927726196977972,2551,2942,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_0969-l,lesion,0.803826037113993,11224,16690,good
+sam2.1_hiera_large,oracle,busbra,margin10,bus_1019-r,lesion,0.8136390358612581,6017,5890,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0001-l,lesion,0.8925751654836909,5664,6875,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0055-l,lesion,0.8932529651954112,7003,8426,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0109-s,lesion,0.6066573826454531,24613,56530,over_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0160-r,lesion,0.8241577649958916,11037,15737,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0209-l,lesion,0.8240933056398786,2597,3662,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0256-r,lesion,0.6546709175874569,7502,15395,over_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0305-r,lesion,0.7981260647359455,939,1409,over_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0358-l,lesion,0.8672946330777656,10271,12554,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0405-l,lesion,0.8957464553794829,6756,7632,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0452-l,lesion,0.7789978039528848,3943,6075,over_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0499-l,lesion,0.8483927527761543,3725,4830,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0546-l,lesion,0.8418375995931514,26475,32515,good
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0593-l,lesion,0.7999633666086639,22400,32195,boundary_error
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0640-l,lesion,0.7975120291045652,17216,25389,boundary_error
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0698-s,lesion,0.05108771929824561,6426,699,under_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0791-s,lesion,0.7932727462655385,7647,11499,over_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0868-l,lesion,0.7596977329974811,1508,2462,over_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0918-r,lesion,0.7868599629858112,2551,3933,over_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_0969-l,lesion,0.6892655367231638,11224,21344,over_segmentation
+sam2.1_hiera_large,oracle,busbra,margin20,bus_1019-r,lesion,0.787369640787949,6017,7791,boundary_error
+sam2.1_hiera_large,oracle,busi,margin00,benign (1),benign,0.9146757679180887,984,1067,good
+sam2.1_hiera_large,oracle,busi,margin00,benign (10),benign,0.9808416168630644,32918,32171,good
+sam2.1_hiera_large,oracle,busi,margin00,benign (100),benign,0.9175570084516026,10011,8802,good
+sam2.1_hiera_large,oracle,busi,margin00,benign (101),benign,0.9538117705487956,4167,3887,good
+sam2.1_hiera_large,oracle,busi,margin00,benign (102),benign,0.9703574079966062,18857,18859,good
+sam2.1_hiera_large,oracle,busi,margin00,benign (103),benign,0.9633295006570303,49587,47821,good
+sam2.1_hiera_large,oracle,busi,margin00,benign (104),benign,0.9280410422573242,3930,3477,good
+sam2.1_hiera_large,oracle,busi,margin00,benign (105),benign,0.9544616416159133,8813,9084,good
+sam2.1_hiera_large,oracle,busi,margin00,malignant (1),malignant,0.8696380452989586,90995,73777,good
+sam2.1_hiera_large,oracle,busi,margin00,malignant (10),malignant,0.9493363245466442,5469,5229,good
+sam2.1_hiera_large,oracle,busi,margin00,malignant (100),malignant,0.8247958962502709,15909,11773,good
+sam2.1_hiera_large,oracle,busi,margin00,malignant (101),malignant,0.8301119023397762,68531,50412,good
+sam2.1_hiera_large,oracle,busi,margin00,malignant (102),malignant,0.8476140140283613,63800,47831,good
+sam2.1_hiera_large,oracle,busi,margin00,malignant (103),malignant,0.7874535882515933,53424,36801,boundary_error
+sam2.1_hiera_large,oracle,busi,margin00,malignant (104),malignant,0.8376003599933686,47473,36973,good
+sam2.1_hiera_large,oracle,busi,margin00,malignant (105),malignant,0.8498842119602235,7245,7437,good
+sam2.1_hiera_large,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin05,benign (1),benign,0.8936953520478601,984,1189,good
+sam2.1_hiera_large,oracle,busi,margin05,benign (10),benign,0.9815483536743307,32918,32713,good
+sam2.1_hiera_large,oracle,busi,margin05,benign (100),benign,0.9236968808875864,10011,9097,good
+sam2.1_hiera_large,oracle,busi,margin05,benign (101),benign,0.9550061804697157,4167,3923,good
+sam2.1_hiera_large,oracle,busi,margin05,benign (102),benign,0.9681568302043356,18857,19707,good
+sam2.1_hiera_large,oracle,busi,margin05,benign (103),benign,0.9586351042628688,49587,53278,good
+sam2.1_hiera_large,oracle,busi,margin05,benign (104),benign,0.9366244162775184,3930,3565,good
+sam2.1_hiera_large,oracle,busi,margin05,benign (105),benign,0.937012142237641,8813,9635,good
+sam2.1_hiera_large,oracle,busi,margin05,malignant (1),malignant,0.8726106433379459,90995,79553,good
+sam2.1_hiera_large,oracle,busi,margin05,malignant (10),malignant,0.932296270107831,5469,5845,good
+sam2.1_hiera_large,oracle,busi,margin05,malignant (100),malignant,0.8435514339687447,15909,13206,good
+sam2.1_hiera_large,oracle,busi,margin05,malignant (101),malignant,0.8157044268641643,68531,50289,good
+sam2.1_hiera_large,oracle,busi,margin05,malignant (102),malignant,0.7723784119360626,63800,82781,boundary_error
+sam2.1_hiera_large,oracle,busi,margin05,malignant (103),malignant,0.8202164721449764,53424,43309,good
+sam2.1_hiera_large,oracle,busi,margin05,malignant (104),malignant,0.8687155069797641,47473,44937,good
+sam2.1_hiera_large,oracle,busi,margin05,malignant (105),malignant,0.8390580275826177,7245,8127,good
+sam2.1_hiera_large,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin10,benign (1),benign,0.8815551537070524,984,1228,good
+sam2.1_hiera_large,oracle,busi,margin10,benign (10),benign,0.9436124233591315,32918,36725,good
+sam2.1_hiera_large,oracle,busi,margin10,benign (100),benign,0.9346838980090814,10011,10030,good
+sam2.1_hiera_large,oracle,busi,margin10,benign (101),benign,0.9565859057926455,4167,3964,good
+sam2.1_hiera_large,oracle,busi,margin10,benign (102),benign,0.8605266760987632,18857,24965,good
+sam2.1_hiera_large,oracle,busi,margin10,benign (103),benign,0.9318742119427141,49587,56687,good
+sam2.1_hiera_large,oracle,busi,margin10,benign (104),benign,0.9562176165803109,3930,3790,good
+sam2.1_hiera_large,oracle,busi,margin10,benign (105),benign,0.8584506349050104,8813,11505,good
+sam2.1_hiera_large,oracle,busi,margin10,malignant (1),malignant,0.8669839243224421,90995,81315,good
+sam2.1_hiera_large,oracle,busi,margin10,malignant (10),malignant,0.9218290400213923,5469,5750,good
+sam2.1_hiera_large,oracle,busi,margin10,malignant (100),malignant,0.840146750524109,15909,14619,good
+sam2.1_hiera_large,oracle,busi,margin10,malignant (101),malignant,0.7308005847913818,68531,79898,boundary_error
+sam2.1_hiera_large,oracle,busi,margin10,malignant (102),malignant,0.6804940522705566,63800,120472,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin10,malignant (103),malignant,0.8252062566171917,53424,46694,good
+sam2.1_hiera_large,oracle,busi,margin10,malignant (104),malignant,0.8372801013423778,47473,50413,good
+sam2.1_hiera_large,oracle,busi,margin10,malignant (105),malignant,0.8080734391148398,7245,9204,good
+sam2.1_hiera_large,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin20,benign (1),benign,0.7930617184348527,984,1495,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin20,benign (10),benign,0.6328619904065212,32918,71111,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin20,benign (100),benign,0.8843308980351228,10011,12026,good
+sam2.1_hiera_large,oracle,busi,margin20,benign (101),benign,0.9520846297448662,4167,3868,good
+sam2.1_hiera_large,oracle,busi,margin20,benign (102),benign,0.7250461396493386,18857,33159,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin20,benign (103),benign,0.9398899822981899,49587,55487,good
+sam2.1_hiera_large,oracle,busi,margin20,benign (104),benign,0.7861861861861862,3930,6060,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin20,benign (105),benign,0.721173658616995,8813,15453,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin20,malignant (1),malignant,0.8184262027140369,90995,95001,good
+sam2.1_hiera_large,oracle,busi,margin20,malignant (10),malignant,0.9043689742030748,5469,6044,good
+sam2.1_hiera_large,oracle,busi,margin20,malignant (100),malignant,0.7008555043715333,15909,26639,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin20,malignant (101),malignant,0.6213276962735309,68531,121166,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin20,malignant (102),malignant,0.5257541234203684,63800,178899,over_segmentation
+sam2.1_hiera_large,oracle,busi,margin20,malignant (103),malignant,0.7777714803899343,53424,52440,boundary_error
+sam2.1_hiera_large,oracle,busi,margin20,malignant (104),malignant,0.8260622193322903,47473,50953,good
+sam2.1_hiera_large,oracle,busi,margin20,malignant (105),malignant,0.7632093933463796,7245,10640,boundary_error
+sam2.1_hiera_large,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_large,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0001-l,lesion,0.007677543186180422,5664,67,under_segmentation
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0055-l,lesion,0.0,7003,65,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0109-s,lesion,0.0,24613,652,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0209-l,lesion,0.0,2597,577,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0256-r,lesion,0.14535306258902875,7502,95695,over_segmentation
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0358-l,lesion,0.005782575173477255,10271,105,under_segmentation
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0405-l,lesion,0.006101990411157925,6756,127,under_segmentation
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0452-l,lesion,0.0,3943,117,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0499-l,lesion,0.01780570830060225,3725,94,under_segmentation
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0546-l,lesion,0.0,26475,148,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0593-l,lesion,0.00231873718005886,22400,26,under_segmentation
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0640-l,lesion,0.0,17216,160,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0698-s,lesion,0.04710269735955309,6426,260650,over_segmentation
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0791-s,lesion,0.07428779599271403,7647,198228,over_segmentation
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0868-l,lesion,0.0,1508,1620,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0918-r,lesion,0.0,2551,85,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_0969-l,lesion,0.0,11224,2208,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busbra,amg_best_by_gt,bus_1019-r,lesion,0.0,6017,39,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0001-l,lesion,0.0,5664,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0055-l,lesion,0.0,7003,463,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0109-s,lesion,0.0,24613,652,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0160-r,lesion,0.0,11037,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0209-l,lesion,0.0,2597,577,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0256-r,lesion,0.0,7502,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0305-r,lesion,0.0,939,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0358-l,lesion,0.0,10271,424,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0405-l,lesion,0.0,6756,453,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0452-l,lesion,0.0,3943,447,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0499-l,lesion,0.0,3725,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0546-l,lesion,0.0,26475,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0593-l,lesion,0.0,22400,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0640-l,lesion,0.0,17216,456,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0698-s,lesion,0.0,6426,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0791-s,lesion,0.0,7647,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0868-l,lesion,0.0,1508,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0918-r,lesion,0.0,2551,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_0969-l,lesion,0.0,11224,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busbra,amg_rule_r1,bus_1019-r,lesion,0.0,6017,0,lesion_missed_empty
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,benign (1),benign,0.9032258064516129,984,1155,good
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,benign (10),benign,0.9795030485002604,32918,32360,good
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,benign (101),benign,0.9540714995034757,4167,3889,good
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,benign (103),benign,0.0,49587,518,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,benign (104),benign,0.9256354786371012,3930,3466,good
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,benign (105),benign,0.0,8813,508,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,malignant (1),malignant,0.0,90995,230,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,malignant (10),malignant,0.0,5469,166,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,malignant (100),malignant,0.0,15909,161,lesion_missed_wrong_region
+sam2.1_hiera_small,auto_oracle_selection,busi,amg_best_by_gt,malignant (105),malignant,0.0,7245,318,lesion_missed_wrong_region
+sam2.1_hiera_small,auto,busi,amg_rule_r1,benign (1),benign,0.9032258064516129,984,1155,good
+sam2.1_hiera_small,auto,busi,amg_rule_r1,benign (10),benign,0.9795030485002604,32918,32360,good
+sam2.1_hiera_small,auto,busi,amg_rule_r1,benign (100),benign,0.0,10011,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,benign (101),benign,0.9540714995034757,4167,3889,good
+sam2.1_hiera_small,auto,busi,amg_rule_r1,benign (102),benign,0.0,18857,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,benign (103),benign,0.0,49587,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,benign (104),benign,0.9256354786371012,3930,3466,good
+sam2.1_hiera_small,auto,busi,amg_rule_r1,benign (105),benign,0.0,8813,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,malignant (1),malignant,0.0,90995,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,malignant (10),malignant,0.0,5469,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,malignant (100),malignant,0.0,15909,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,malignant (101),malignant,0.0,68531,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,malignant (102),malignant,0.0,63800,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,malignant (103),malignant,0.0,53424,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,malignant (104),malignant,0.0,47473,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,malignant (105),malignant,0.0,7245,0,lesion_missed_empty
+sam2.1_hiera_small,auto,busi,amg_rule_r1,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,auto,busi,amg_rule_r1,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,auto,busi,amg_rule_r1,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,auto,busi,amg_rule_r1,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0001-l,lesion,0.9425661217153128,5664,6019,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0055-l,lesion,0.9646536920435032,7003,6973,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0109-s,lesion,0.915882277780144,24613,22345,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0160-r,lesion,0.9559936466411286,11037,10369,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0209-l,lesion,0.9412451361867704,2597,2543,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0256-r,lesion,0.931804465902233,7502,7411,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0305-r,lesion,0.9002409638554217,939,1136,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0358-l,lesion,0.960087370929309,10271,9873,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0405-l,lesion,0.9325945043267041,6756,6418,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0452-l,lesion,0.9298855010935289,3943,3830,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0499-l,lesion,0.9583050387070488,3725,3638,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0546-l,lesion,0.935183712422459,26475,23821,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0593-l,lesion,0.9227408599678087,22400,21090,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0640-l,lesion,0.9408511017932019,17216,16411,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0698-s,lesion,0.462840008567145,6426,2912,under_segmentation
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0791-s,lesion,0.9496607431340872,7647,7828,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0868-l,lesion,0.94,1508,1692,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0918-r,lesion,0.9502868068833652,2551,2679,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_0969-l,lesion,0.958669261421555,11224,10358,good
+sam2.1_hiera_small,oracle,busbra,margin00,bus_1019-r,lesion,0.8359768259093932,6017,4512,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0001-l,lesion,0.9351256575102279,5664,6313,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0055-l,lesion,0.9542383506303546,7003,7354,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0109-s,lesion,0.9377512880088897,24613,24882,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0160-r,lesion,0.9581391139068652,11037,11060,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0209-l,lesion,0.9405240007649647,2597,2632,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0256-r,lesion,0.9258214730766708,7502,7745,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0305-r,lesion,0.8723205964585274,939,1207,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0358-l,lesion,0.9594501718213059,10271,10099,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0405-l,lesion,0.9333135303727907,6756,6710,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0452-l,lesion,0.9221027479091995,3943,4427,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0499-l,lesion,0.955637707948244,3725,3849,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0546-l,lesion,0.9292191778161835,26475,25022,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0593-l,lesion,0.8970199296111956,22400,25619,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0640-l,lesion,0.9306689342403628,17216,18064,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0698-s,lesion,0.02440817526834289,6426,375,under_segmentation
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0791-s,lesion,0.9231344679259398,7647,8394,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0868-l,lesion,0.9126743480897513,1508,1790,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0918-r,lesion,0.931956481652222,2551,2872,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_0969-l,lesion,0.9411404850338649,11224,11661,good
+sam2.1_hiera_small,oracle,busbra,margin05,bus_1019-r,lesion,0.8214828897338403,6017,4503,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0001-l,lesion,0.9007341206511331,5664,6868,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0055-l,lesion,0.8978902953586498,7003,8402,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0109-s,lesion,0.9266439819577431,24613,25935,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0160-r,lesion,0.9461681251657386,11037,11589,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0209-l,lesion,0.8799850913156914,2597,2769,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0256-r,lesion,0.9255462638251956,7502,7326,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0305-r,lesion,0.8506581933726737,939,1264,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0358-l,lesion,0.9564751181946678,10271,10246,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0405-l,lesion,0.9117605131860299,6756,7274,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0452-l,lesion,0.8558494162497021,3943,4451,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0499-l,lesion,0.9232710752145381,3725,4199,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0546-l,lesion,0.9289585976242648,26475,25551,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0593-l,lesion,0.850720752224424,22400,29074,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0640-l,lesion,0.9184507003645733,17216,19265,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0698-s,lesion,0.013870827915041179,6426,495,under_segmentation
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0791-s,lesion,0.8815766320605314,7647,9402,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0868-l,lesion,0.8964285714285715,1508,1852,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0918-r,lesion,0.8945147679324894,2551,3137,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_0969-l,lesion,0.9298297745892941,11224,12333,good
+sam2.1_hiera_small,oracle,busbra,margin10,bus_1019-r,lesion,0.8187714612743228,6017,4467,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0001-l,lesion,0.8578152281181204,5664,7509,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0055-l,lesion,0.7713888115780685,7003,10962,over_segmentation
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0109-s,lesion,0.907641295033717,24613,29069,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0160-r,lesion,0.8639259288568828,11037,14236,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0209-l,lesion,0.8840103716508211,2597,3188,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0256-r,lesion,0.8997761432683082,7502,8133,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0305-r,lesion,0.7988090174393875,939,1412,over_segmentation
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0358-l,lesion,0.9549172346640701,10271,10269,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0405-l,lesion,0.8750758444009977,6756,8077,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0452-l,lesion,0.7673272747180554,3943,5190,boundary_error
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0499-l,lesion,0.8667838312829526,3725,4810,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0546-l,lesion,0.9478954415788554,26475,25056,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0593-l,lesion,0.8103758987894785,22400,32535,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0640-l,lesion,0.8738178453947368,17216,21696,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0698-s,lesion,0.05155054369714056,6426,1023,under_segmentation
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0791-s,lesion,0.8060763796674988,7647,11180,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0868-l,lesion,0.8285714285714286,1508,2132,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0918-r,lesion,0.7187940264863342,2551,4547,over_segmentation
+sam2.1_hiera_small,oracle,busbra,margin20,bus_0969-l,lesion,0.8166355755514101,11224,16115,good
+sam2.1_hiera_small,oracle,busbra,margin20,bus_1019-r,lesion,0.8396387600683427,6017,6274,good
+sam2.1_hiera_small,oracle,busi,margin00,benign (1),benign,0.9152046783625731,984,1068,good
+sam2.1_hiera_small,oracle,busi,margin00,benign (10),benign,0.9795805400086106,32918,32118,good
+sam2.1_hiera_small,oracle,busi,margin00,benign (100),benign,0.9140824129141886,10011,8821,good
+sam2.1_hiera_small,oracle,busi,margin00,benign (101),benign,0.9581015943641082,4167,3924,good
+sam2.1_hiera_small,oracle,busi,margin00,benign (102),benign,0.9708546462063086,18857,18679,good
+sam2.1_hiera_small,oracle,busi,margin00,benign (103),benign,0.9585787770679499,49587,46837,good
+sam2.1_hiera_small,oracle,busi,margin00,benign (104),benign,0.9423944783647464,3930,3604,good
+sam2.1_hiera_small,oracle,busi,margin00,benign (105),benign,0.953402576763721,8813,8806,good
+sam2.1_hiera_small,oracle,busi,margin00,malignant (1),malignant,0.8384226390029013,90995,68588,good
+sam2.1_hiera_small,oracle,busi,margin00,malignant (10),malignant,0.36041109390398424,5469,1634,under_segmentation
+sam2.1_hiera_small,oracle,busi,margin00,malignant (100),malignant,0.8716632443531828,15909,15259,good
+sam2.1_hiera_small,oracle,busi,margin00,malignant (101),malignant,0.7919513320162574,68531,46370,boundary_error
+sam2.1_hiera_small,oracle,busi,margin00,malignant (102),malignant,0.7678709272438861,63800,54087,boundary_error
+sam2.1_hiera_small,oracle,busi,margin00,malignant (103),malignant,0.801600978375674,53424,36521,good
+sam2.1_hiera_small,oracle,busi,margin00,malignant (104),malignant,0.8665374034332586,47473,51034,good
+sam2.1_hiera_small,oracle,busi,margin00,malignant (105),malignant,0.8538573508005822,7245,6495,good
+sam2.1_hiera_small,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin05,benign (1),benign,0.9206500956022945,984,1108,good
+sam2.1_hiera_small,oracle,busi,margin05,benign (10),benign,0.981240718853229,32918,33076,good
+sam2.1_hiera_small,oracle,busi,margin05,benign (100),benign,0.9242811668319156,10011,9152,good
+sam2.1_hiera_small,oracle,busi,margin05,benign (101),benign,0.9595290654893304,4167,3987,good
+sam2.1_hiera_small,oracle,busi,margin05,benign (102),benign,0.9396195202646815,18857,21040,good
+sam2.1_hiera_small,oracle,busi,margin05,benign (103),benign,0.9479716778155929,49587,52665,good
+sam2.1_hiera_small,oracle,busi,margin05,benign (104),benign,0.9394762845849802,3930,4166,good
+sam2.1_hiera_small,oracle,busi,margin05,benign (105),benign,0.9430982847808331,8813,9552,good
+sam2.1_hiera_small,oracle,busi,margin05,malignant (1),malignant,0.8384535560006757,90995,74753,good
+sam2.1_hiera_small,oracle,busi,margin05,malignant (10),malignant,0.3682008368200837,5469,1701,under_segmentation
+sam2.1_hiera_small,oracle,busi,margin05,malignant (100),malignant,0.8815776627941033,15909,14820,good
+sam2.1_hiera_small,oracle,busi,margin05,malignant (101),malignant,0.8124599993263044,68531,50217,good
+sam2.1_hiera_small,oracle,busi,margin05,malignant (102),malignant,0.74803040985868,63800,66684,boundary_error
+sam2.1_hiera_small,oracle,busi,margin05,malignant (103),malignant,0.8306228746956513,53424,43915,good
+sam2.1_hiera_small,oracle,busi,margin05,malignant (104),malignant,0.8750663323171048,47473,48634,good
+sam2.1_hiera_small,oracle,busi,margin05,malignant (105),malignant,0.8265087744328721,7245,6773,good
+sam2.1_hiera_small,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin10,benign (1),benign,0.8836363636363637,984,1216,good
+sam2.1_hiera_small,oracle,busi,margin10,benign (10),benign,0.9290731031753883,32918,37845,good
+sam2.1_hiera_small,oracle,busi,margin10,benign (100),benign,0.9328422221100964,10011,9808,good
+sam2.1_hiera_small,oracle,busi,margin10,benign (101),benign,0.95987430505197,4167,4107,good
+sam2.1_hiera_small,oracle,busi,margin10,benign (102),benign,0.874448418412374,18857,24201,good
+sam2.1_hiera_small,oracle,busi,margin10,benign (103),benign,0.917198518876877,49587,57899,good
+sam2.1_hiera_small,oracle,busi,margin10,benign (104),benign,0.9025522041763341,3930,4690,good
+sam2.1_hiera_small,oracle,busi,margin10,benign (105),benign,0.892128279883382,8813,10738,good
+sam2.1_hiera_small,oracle,busi,margin10,malignant (1),malignant,0.8293673129663118,90995,76007,good
+sam2.1_hiera_small,oracle,busi,margin10,malignant (10),malignant,0.37909581086686023,5469,1764,under_segmentation
+sam2.1_hiera_small,oracle,busi,margin10,malignant (100),malignant,0.8909400650456869,15909,16376,good
+sam2.1_hiera_small,oracle,busi,margin10,malignant (101),malignant,0.7713649703066389,68531,61296,boundary_error
+sam2.1_hiera_small,oracle,busi,margin10,malignant (102),malignant,0.6934153601341223,63800,76967,boundary_error
+sam2.1_hiera_small,oracle,busi,margin10,malignant (103),malignant,0.8113344354534644,53424,50013,good
+sam2.1_hiera_small,oracle,busi,margin10,malignant (104),malignant,0.8657605282881277,47473,51261,good
+sam2.1_hiera_small,oracle,busi,margin10,malignant (105),malignant,0.8013722607295386,7245,7038,good
+sam2.1_hiera_small,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin20,benign (1),benign,0.8186356073211315,984,1420,good
+sam2.1_hiera_small,oracle,busi,margin20,benign (10),benign,0.4358507635127034,32918,58829,over_segmentation
+sam2.1_hiera_small,oracle,busi,margin20,benign (100),benign,0.9037518896880297,10011,11818,good
+sam2.1_hiera_small,oracle,busi,margin20,benign (101),benign,0.8478971008574928,4167,5629,good
+sam2.1_hiera_small,oracle,busi,margin20,benign (102),benign,0.7429573302864347,18857,31905,over_segmentation
+sam2.1_hiera_small,oracle,busi,margin20,benign (103),benign,0.8805660781931242,49587,62341,good
+sam2.1_hiera_small,oracle,busi,margin20,benign (104),benign,0.8152998648789107,3930,5691,good
+sam2.1_hiera_small,oracle,busi,margin20,benign (105),benign,0.7022030994781084,8813,16288,over_segmentation
+sam2.1_hiera_small,oracle,busi,margin20,malignant (1),malignant,0.8228272595094038,90995,79573,good
+sam2.1_hiera_small,oracle,busi,margin20,malignant (10),malignant,0.4849619368526145,5469,2544,under_segmentation
+sam2.1_hiera_small,oracle,busi,margin20,malignant (100),malignant,0.8387666201634256,15909,19214,good
+sam2.1_hiera_small,oracle,busi,margin20,malignant (101),malignant,0.730751134628052,68531,69620,boundary_error
+sam2.1_hiera_small,oracle,busi,margin20,malignant (102),malignant,0.5505200137146474,63800,163694,over_segmentation
+sam2.1_hiera_small,oracle,busi,margin20,malignant (103),malignant,0.7695635577045425,53424,56602,boundary_error
+sam2.1_hiera_small,oracle,busi,margin20,malignant (104),malignant,0.8525490441736879,47473,48308,good
+sam2.1_hiera_small,oracle,busi,margin20,malignant (105),malignant,0.7931828650391525,7245,7952,boundary_error
+sam2.1_hiera_small,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_small,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0055-l,lesion,0.12579486258307887,7003,104337,over_segmentation
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0109-s,lesion,0.0,24613,278,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0160-r,lesion,0.0,11037,322,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0256-r,lesion,0.001055548225359546,7502,77,under_segmentation
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0358-l,lesion,0.0052058228092162345,10271,102,under_segmentation
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0405-l,lesion,0.0,6756,160,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0452-l,lesion,0.05309877557617963,3943,144535,over_segmentation
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0499-l,lesion,0.0,3725,50,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0546-l,lesion,0.0,26475,148,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0640-l,lesion,0.0,17216,70,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0698-s,lesion,0.04668497306916684,6426,267795,over_segmentation
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0791-s,lesion,0.07370318252790253,7647,199861,over_segmentation
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0868-l,lesion,0.0,1508,1616,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0918-r,lesion,0.0,2551,87,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_0969-l,lesion,0.0,11224,2195,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busbra,amg_best_by_gt,bus_1019-r,lesion,0.0,6017,40,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0001-l,lesion,0.0,5664,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0055-l,lesion,0.0,7003,450,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0109-s,lesion,0.0,24613,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0160-r,lesion,0.0,11037,322,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0209-l,lesion,0.0,2597,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0256-r,lesion,0.0,7502,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0305-r,lesion,0.0,939,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0358-l,lesion,0.0,10271,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0405-l,lesion,0.0,6756,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0452-l,lesion,0.0,3943,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0499-l,lesion,0.0,3725,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0546-l,lesion,0.0,26475,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0593-l,lesion,0.0,22400,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0640-l,lesion,0.0,17216,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0698-s,lesion,0.0,6426,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0791-s,lesion,0.0,7647,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0868-l,lesion,0.0,1508,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0918-r,lesion,0.0,2551,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_0969-l,lesion,0.0,11224,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busbra,amg_rule_r1,bus_1019-r,lesion,0.0,6017,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,benign (1),benign,0.8941285251964863,984,1179,good
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,benign (10),benign,0.9755209699063719,32918,31913,good
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,benign (101),benign,0.9560507201772744,4167,3956,good
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,benign (103),benign,0.20236824760695987,49587,440480,over_segmentation
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,benign (104),benign,0.923493568043331,3930,3455,good
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,benign (105),benign,0.0,8813,529,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,malignant (1),malignant,0.0,90995,228,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,malignant (10),malignant,0.0,5469,166,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,malignant (100),malignant,0.0,15909,160,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,malignant (102),malignant,0.2365161687346385,63800,475698,over_segmentation
+sam2.1_hiera_tiny,auto_oracle_selection,busi,amg_best_by_gt,malignant (105),malignant,0.0,7245,331,lesion_missed_wrong_region
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,benign (1),benign,0.8941285251964863,984,1179,good
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,benign (10),benign,0.9755209699063719,32918,31913,good
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,benign (100),benign,0.0,10011,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,benign (101),benign,0.9560507201772744,4167,3956,good
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,benign (102),benign,0.0,18857,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,benign (103),benign,0.0,49587,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,benign (104),benign,0.923493568043331,3930,3455,good
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,benign (105),benign,0.0,8813,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,malignant (1),malignant,0.0,90995,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,malignant (10),malignant,0.0,5469,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,malignant (100),malignant,0.0,15909,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,malignant (101),malignant,0.0,68531,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,malignant (102),malignant,0.0,63800,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,malignant (103),malignant,0.0,53424,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,malignant (104),malignant,0.0,47473,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,malignant (105),malignant,0.0,7245,0,lesion_missed_empty
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,auto,busi,amg_rule_r1,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0001-l,lesion,0.9472962550347074,5664,6005,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0055-l,lesion,0.9656158410179426,7003,6986,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0109-s,lesion,0.9200222279216893,24613,22175,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0160-r,lesion,0.9509512344804796,11037,10146,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0209-l,lesion,0.9468314694918579,2597,2500,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0256-r,lesion,0.9416107382550336,7502,7398,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0305-r,lesion,0.9077598828696926,939,1110,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0358-l,lesion,0.9677930045020532,10271,9942,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0405-l,lesion,0.9250541963456178,6756,6160,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0452-l,lesion,0.954170369429986,3943,3934,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0499-l,lesion,0.9570652173913043,3725,3635,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0546-l,lesion,0.9280801254977676,26475,23247,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0593-l,lesion,0.9253064201190392,22400,20107,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0640-l,lesion,0.94139054383236,17216,16857,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0698-s,lesion,0.888611739028763,6426,6403,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0791-s,lesion,0.9443145186777069,7647,8174,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0868-l,lesion,0.9239263803680982,1508,1752,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0918-r,lesion,0.9488158899923606,2551,2685,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_0969-l,lesion,0.9571051779186526,11224,10387,good
+sam2.1_hiera_tiny,oracle,busbra,margin00,bus_1019-r,lesion,0.8198891074941871,6017,5165,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0001-l,lesion,0.9336235038084875,5664,6283,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0055-l,lesion,0.9550522889396773,7003,7436,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0109-s,lesion,0.9323195761632257,24613,24840,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0160-r,lesion,0.9602819574352718,11037,11094,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0209-l,lesion,0.9489835059455313,2597,2617,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0256-r,lesion,0.913659793814433,7502,8018,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0305-r,lesion,0.8913250714966635,939,1159,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0358-l,lesion,0.9695785927047219,10271,10208,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0405-l,lesion,0.9288928892889289,6756,6576,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0452-l,lesion,0.9410772382214725,3943,4356,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0499-l,lesion,0.9508282934525375,3725,3881,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0546-l,lesion,0.9241030627126884,26475,24950,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0593-l,lesion,0.921944493862302,22400,22568,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0640-l,lesion,0.9210642770217945,17216,18940,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0698-s,lesion,0.043736422881969585,6426,479,under_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0791-s,lesion,0.9264325323475047,7647,8583,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0868-l,lesion,0.9099697885196375,1508,1802,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0918-r,lesion,0.9397635578907862,2551,2778,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_0969-l,lesion,0.9484572855359372,11224,11204,good
+sam2.1_hiera_tiny,oracle,busbra,margin05,bus_1019-r,lesion,0.8149201304675086,6017,5940,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0001-l,lesion,0.9035450636813499,5664,6663,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0055-l,lesion,0.9084497845109051,7003,8311,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0109-s,lesion,0.9060007993452981,24613,27930,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0160-r,lesion,0.948301329394387,11037,11981,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0209-l,lesion,0.9327188940092166,2597,2828,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0256-r,lesion,0.8997406540578151,7502,8307,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0305-r,lesion,0.8683966635773864,939,1219,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0358-l,lesion,0.95717017208413,10271,10649,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0405-l,lesion,0.8992545260915868,6756,7329,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0452-l,lesion,0.8977220956719818,3943,4837,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0499-l,lesion,0.8847530422333572,3725,4657,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0546-l,lesion,0.9222996248947408,26475,25777,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0593-l,lesion,0.8566187348363808,22400,28297,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0640-l,lesion,0.9159548381881383,17216,19895,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0698-s,lesion,0.04049622130329388,6426,587,under_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0791-s,lesion,0.8851825842696629,7647,9441,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0868-l,lesion,0.898956780923994,1508,1847,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0918-r,lesion,0.9099050689593409,2551,3032,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_0969-l,lesion,0.880936214402684,11224,13813,good
+sam2.1_hiera_tiny,oracle,busbra,margin10,bus_1019-r,lesion,0.8067722895309102,6017,6859,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0001-l,lesion,0.8159619678743787,5664,8219,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0055-l,lesion,0.7901332577261129,7003,10632,over_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0109-s,lesion,0.7815577155199797,24613,38351,over_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0160-r,lesion,0.5359197844084586,11037,30152,over_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0209-l,lesion,0.8133564340841077,2597,3752,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0256-r,lesion,0.8423205000876322,7502,9615,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0305-r,lesion,0.8140747176368376,939,1363,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0358-l,lesion,0.918647290506587,10271,11818,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0405-l,lesion,0.8502466293982243,6756,8449,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0452-l,lesion,0.7995538882692893,3943,5920,over_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0499-l,lesion,0.8074114441416894,3725,5450,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0546-l,lesion,0.8704472106961734,26475,32088,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0593-l,lesion,0.6821984732824428,22400,43100,over_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0640-l,lesion,0.745463207588029,17216,28962,over_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0698-s,lesion,0.05255109133880161,6426,767,under_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0791-s,lesion,0.8053613053613053,7647,11229,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0868-l,lesion,0.7424913835548991,1508,2554,over_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0918-r,lesion,0.8047318611987382,2551,3789,good
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_0969-l,lesion,0.7402187631468238,11224,17300,over_segmentation
+sam2.1_hiera_tiny,oracle,busbra,margin20,bus_1019-r,lesion,0.6987246225923998,6017,9351,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin00,benign (1),benign,0.9177277179236043,984,1058,good
+sam2.1_hiera_tiny,oracle,busi,margin00,benign (10),benign,0.9796094110410579,32918,32112,good
+sam2.1_hiera_tiny,oracle,busi,margin00,benign (100),benign,0.913700165448044,10011,8726,good
+sam2.1_hiera_tiny,oracle,busi,margin00,benign (101),benign,0.9533549513594413,4167,3851,good
+sam2.1_hiera_tiny,oracle,busi,margin00,benign (102),benign,0.9672197057010373,18857,18452,good
+sam2.1_hiera_tiny,oracle,busi,margin00,benign (103),benign,0.9636551155115511,49587,47373,good
+sam2.1_hiera_tiny,oracle,busi,margin00,benign (104),benign,0.929361013750337,3930,3488,good
+sam2.1_hiera_tiny,oracle,busi,margin00,benign (105),benign,0.9551765172550575,8813,8834,good
+sam2.1_hiera_tiny,oracle,busi,margin00,malignant (1),malignant,0.8433414301943875,90995,68326,good
+sam2.1_hiera_tiny,oracle,busi,margin00,malignant (10),malignant,0.7315307643176495,5469,3925,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin00,malignant (100),malignant,0.819675621961174,15909,12268,good
+sam2.1_hiera_tiny,oracle,busi,margin00,malignant (101),malignant,0.8038114771610477,68531,48484,good
+sam2.1_hiera_tiny,oracle,busi,margin00,malignant (102),malignant,0.8736859669614551,63800,50067,good
+sam2.1_hiera_tiny,oracle,busi,margin00,malignant (103),malignant,0.7911005396672239,53424,35705,under_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin00,malignant (104),malignant,0.8031770775340533,47473,33356,good
+sam2.1_hiera_tiny,oracle,busi,margin00,malignant (105),malignant,0.858932423968265,7245,7124,good
+sam2.1_hiera_tiny,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin05,benign (1),benign,0.9120982986767486,984,1132,good
+sam2.1_hiera_tiny,oracle,busi,margin05,benign (10),benign,0.980688368679378,32918,32483,good
+sam2.1_hiera_tiny,oracle,busi,margin05,benign (100),benign,0.9246146562154769,10011,8998,good
+sam2.1_hiera_tiny,oracle,busi,margin05,benign (101),benign,0.9566831683168316,4167,3913,good
+sam2.1_hiera_tiny,oracle,busi,margin05,benign (102),benign,0.9713110431389094,18857,19067,good
+sam2.1_hiera_tiny,oracle,busi,margin05,benign (103),benign,0.95371154670201,49587,50762,good
+sam2.1_hiera_tiny,oracle,busi,margin05,benign (104),benign,0.9505054483392412,3930,3687,good
+sam2.1_hiera_tiny,oracle,busi,margin05,benign (105),benign,0.950370981038747,8813,9382,good
+sam2.1_hiera_tiny,oracle,busi,margin05,malignant (1),malignant,0.8909400351733137,90995,85275,good
+sam2.1_hiera_tiny,oracle,busi,margin05,malignant (10),malignant,0.7323050919078808,5469,3997,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin05,malignant (100),malignant,0.8524089535752575,15909,14872,good
+sam2.1_hiera_tiny,oracle,busi,margin05,malignant (101),malignant,0.8172891722549351,68531,58670,good
+sam2.1_hiera_tiny,oracle,busi,margin05,malignant (102),malignant,0.8474652764268762,63800,64715,good
+sam2.1_hiera_tiny,oracle,busi,margin05,malignant (103),malignant,0.6224513908665119,53424,111617,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin05,malignant (104),malignant,0.8109533857663533,47473,35935,good
+sam2.1_hiera_tiny,oracle,busi,margin05,malignant (105),malignant,0.8308406395048994,7245,8267,good
+sam2.1_hiera_tiny,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin10,benign (1),benign,0.8885844748858448,984,1206,good
+sam2.1_hiera_tiny,oracle,busi,margin10,benign (10),benign,0.9742582569976462,32918,33783,good
+sam2.1_hiera_tiny,oracle,busi,margin10,benign (100),benign,0.9337123134707136,10011,9691,good
+sam2.1_hiera_tiny,oracle,busi,margin10,benign (101),benign,0.9593914857072752,4167,3984,good
+sam2.1_hiera_tiny,oracle,busi,margin10,benign (102),benign,0.945548659446692,18857,20940,good
+sam2.1_hiera_tiny,oracle,busi,margin10,benign (103),benign,0.9315254886929858,49587,54773,good
+sam2.1_hiera_tiny,oracle,busi,margin10,benign (104),benign,0.9343101343101343,3930,4260,good
+sam2.1_hiera_tiny,oracle,busi,margin10,benign (105),benign,0.8888662108378406,8813,10785,good
+sam2.1_hiera_tiny,oracle,busi,margin10,malignant (1),malignant,0.9052926156007208,90995,92676,good
+sam2.1_hiera_tiny,oracle,busi,margin10,malignant (10),malignant,0.7276710146370606,5469,4574,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin10,malignant (100),malignant,0.7677515713485593,15909,16229,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin10,malignant (101),malignant,0.7117419809480665,68531,90403,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin10,malignant (102),malignant,0.7648424106554135,63800,87860,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin10,malignant (103),malignant,0.7607730789682152,53424,38727,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin10,malignant (104),malignant,0.8173394349202012,47473,40373,good
+sam2.1_hiera_tiny,oracle,busi,margin10,malignant (105),malignant,0.8120170612598133,7245,8932,good
+sam2.1_hiera_tiny,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin20,benign (1),benign,0.855526544821584,984,1314,good
+sam2.1_hiera_tiny,oracle,busi,margin20,benign (10),benign,0.7823555275635464,32918,51233,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin20,benign (100),benign,0.8726768907362286,10011,10920,good
+sam2.1_hiera_tiny,oracle,busi,margin20,benign (101),benign,0.9595263984535459,4167,4110,good
+sam2.1_hiera_tiny,oracle,busi,margin20,benign (102),benign,0.5311456939652137,18857,52148,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin20,benign (103),benign,0.7492883731114517,49587,78289,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin20,benign (104),benign,0.7739827739827739,3930,6171,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin20,benign (105),benign,0.717571597826531,8813,15664,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin20,malignant (1),malignant,0.8621118012422361,90995,90935,good
+sam2.1_hiera_tiny,oracle,busi,margin20,malignant (10),malignant,0.7319430770607716,5469,5704,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin20,malignant (100),malignant,0.2519183207559135,15909,110243,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin20,malignant (101),malignant,0.6530207989435457,68531,116238,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin20,malignant (102),malignant,0.5425353911655135,63800,171075,over_segmentation
+sam2.1_hiera_tiny,oracle,busi,margin20,malignant (103),malignant,0.6555320138494135,53424,43331,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin20,malignant (104),malignant,0.8093716290464045,47473,51720,good
+sam2.1_hiera_tiny,oracle,busi,margin20,malignant (105),malignant,0.7728941804829198,7245,10729,boundary_error
+sam2.1_hiera_tiny,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+sam2.1_hiera_tiny,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0001-l,lesion,0.1098499080464316,5664,95474,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0055-l,lesion,0.12521903944498086,7003,104849,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0109-s,lesion,0.2749211136243054,24613,154442,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0160-r,lesion,0.19198121412419553,11037,103943,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0209-l,lesion,0.05307463299455908,2597,94813,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0256-r,lesion,0.146095865064371,7502,95184,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0305-r,lesion,0.8950050968399592,939,1023,good
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0358-l,lesion,0.14974080797917716,10271,126886,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0405-l,lesion,0.09209207844527303,6756,139945,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0452-l,lesion,0.05354863242523834,3943,143325,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0499-l,lesion,0.05312700563360194,3725,136505,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0546-l,lesion,0.016853932584269662,26475,225,under_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0593-l,lesion,0.27874217593111084,22400,138322,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0640-l,lesion,0.32505709149215295,17216,3365,under_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0698-s,lesion,0.047037758625117866,6426,266121,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0791-s,lesion,0.07410100892567112,7647,198612,over_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0868-l,lesion,0.9408396946564885,1508,1636,good
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0918-r,lesion,0.9585346215780999,2551,2417,good
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_0969-l,lesion,0.6458345900947096,11224,5353,under_segmentation
+sam_vit_b,auto_oracle_selection,busbra,amg_best_by_gt,bus_1019-r,lesion,0.13511632084792957,6017,83047,over_segmentation
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0001-l,lesion,0.0003305238803503553,5664,387,under_segmentation
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0055-l,lesion,0.0,7003,430,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0109-s,lesion,0.0,24613,0,lesion_missed_empty
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0160-r,lesion,0.0,11037,904,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0209-l,lesion,0.0,2597,578,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0256-r,lesion,0.0,7502,0,lesion_missed_empty
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0305-r,lesion,0.8950050968399592,939,1023,good
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0358-l,lesion,0.0,10271,395,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0405-l,lesion,0.0,6756,423,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0452-l,lesion,0.0,3943,635,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0499-l,lesion,0.0,3725,294,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0546-l,lesion,0.0,26475,290,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0593-l,lesion,0.0,22400,748,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0640-l,lesion,0.0,17216,416,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0698-s,lesion,0.0,6426,0,lesion_missed_empty
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0791-s,lesion,0.0,7647,2087,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0868-l,lesion,0.0,1508,653,lesion_missed_wrong_region
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0918-r,lesion,0.9585346215780999,2551,2417,good
+sam_vit_b,auto,busbra,amg_rule_r1,bus_0969-l,lesion,0.6458345900947096,11224,5353,under_segmentation
+sam_vit_b,auto,busbra,amg_rule_r1,bus_1019-r,lesion,0.0,6017,494,lesion_missed_wrong_region
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,benign (1),benign,0.9196242171189979,984,932,good
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,benign (10),benign,0.970026994321884,32918,31540,good
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,benign (100),benign,0.7477744807121661,10011,6165,under_segmentation
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,benign (101),benign,0.935204081632653,4167,3673,good
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,benign (102),benign,0.9536976080754883,18857,17599,good
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,benign (103),benign,0.9294629023928387,49587,43357,good
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,benign (104),benign,0.895480621239681,3930,3217,good
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,benign (105),benign,0.9136371912362687,8813,7664,good
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,malignant (1),malignant,0.510814878037824,90995,265181,over_segmentation
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,malignant (10),malignant,0.036994181614780124,5469,176884,over_segmentation
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,malignant (100),malignant,0.5141713594266301,15909,5578,under_segmentation
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,malignant (101),malignant,0.7396611972741697,68531,40500,under_segmentation
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,malignant (102),malignant,0.23838436676817307,63800,471470,over_segmentation
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,malignant (103),malignant,0.33142051996660593,53424,268789,over_segmentation
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,malignant (104),malignant,0.2973282287169164,47473,271454,over_segmentation
+sam_vit_b,auto_oracle_selection,busi,amg_best_by_gt,malignant (105),malignant,0.05485249637534401,7245,256918,over_segmentation
+sam_vit_b,auto,busi,amg_rule_r1,benign (1),benign,0.9196242171189979,984,932,good
+sam_vit_b,auto,busi,amg_rule_r1,benign (10),benign,0.970026994321884,32918,31540,good
+sam_vit_b,auto,busi,amg_rule_r1,benign (100),benign,0.34174179141510214,10011,2080,under_segmentation
+sam_vit_b,auto,busi,amg_rule_r1,benign (101),benign,0.935204081632653,4167,3673,good
+sam_vit_b,auto,busi,amg_rule_r1,benign (102),benign,0.9536976080754883,18857,17599,good
+sam_vit_b,auto,busi,amg_rule_r1,benign (103),benign,0.9294629023928387,49587,43357,good
+sam_vit_b,auto,busi,amg_rule_r1,benign (104),benign,0.895480621239681,3930,3217,good
+sam_vit_b,auto,busi,amg_rule_r1,benign (105),benign,0.9136371912362687,8813,7664,good
+sam_vit_b,auto,busi,amg_rule_r1,malignant (1),malignant,0.01357826604232839,90995,622,under_segmentation
+sam_vit_b,auto,busi,amg_rule_r1,malignant (10),malignant,0.0,5469,0,lesion_missed_empty
+sam_vit_b,auto,busi,amg_rule_r1,malignant (100),malignant,0.5141713594266301,15909,5578,under_segmentation
+sam_vit_b,auto,busi,amg_rule_r1,malignant (101),malignant,0.7396611972741697,68531,40500,under_segmentation
+sam_vit_b,auto,busi,amg_rule_r1,malignant (102),malignant,0.0,63800,3722,lesion_missed_wrong_region
+sam_vit_b,auto,busi,amg_rule_r1,malignant (103),malignant,0.0,53424,778,lesion_missed_wrong_region
+sam_vit_b,auto,busi,amg_rule_r1,malignant (104),malignant,0.0,47473,1613,lesion_missed_wrong_region
+sam_vit_b,auto,busi,amg_rule_r1,malignant (105),malignant,0.025245441795231416,7245,598,under_segmentation
+sam_vit_b,auto,busi,amg_rule_r1,normal (1),normal,0.0,0,941,normal_fp_small
+sam_vit_b,auto,busi,amg_rule_r1,normal (10),normal,0.0,0,582,normal_fp_small
+sam_vit_b,auto,busi,amg_rule_r1,normal (100),normal,0.0,0,987,normal_fp_small
+sam_vit_b,auto,busi,amg_rule_r1,normal (101),normal,0.0,0,1861,normal_fp_small
+sam_vit_b,oracle,busbra,margin00,bus_0001-l,lesion,0.9078626383936949,5664,4994,good
+sam_vit_b,oracle,busbra,margin00,bus_0055-l,lesion,0.9569419401370357,7003,6862,good
+sam_vit_b,oracle,busbra,margin00,bus_0109-s,lesion,0.9267586644460306,24613,25823,good
+sam_vit_b,oracle,busbra,margin00,bus_0160-r,lesion,0.8806774441878368,11037,12345,good
+sam_vit_b,oracle,busbra,margin00,bus_0209-l,lesion,0.8974733764877845,2597,2192,good
+sam_vit_b,oracle,busbra,margin00,bus_0256-r,lesion,0.910955002847921,7502,8299,good
+sam_vit_b,oracle,busbra,margin00,bus_0305-r,lesion,0.8998474834773768,939,1028,good
+sam_vit_b,oracle,busbra,margin00,bus_0358-l,lesion,0.9551215148352468,10271,9850,good
+sam_vit_b,oracle,busbra,margin00,bus_0405-l,lesion,0.8884530522186811,6756,5481,good
+sam_vit_b,oracle,busbra,margin00,bus_0452-l,lesion,0.9409815168897386,3943,3902,good
+sam_vit_b,oracle,busbra,margin00,bus_0499-l,lesion,0.9485776805251641,3725,3587,good
+sam_vit_b,oracle,busbra,margin00,bus_0546-l,lesion,0.8798898750821827,26475,22197,good
+sam_vit_b,oracle,busbra,margin00,bus_0593-l,lesion,0.9031313645621182,22400,24736,good
+sam_vit_b,oracle,busbra,margin00,bus_0640-l,lesion,0.9167909520258514,17216,14968,good
+sam_vit_b,oracle,busbra,margin00,bus_0698-s,lesion,0.0553473623522629,6426,512,under_segmentation
+sam_vit_b,oracle,busbra,margin00,bus_0791-s,lesion,0.9441579675512514,7647,8255,good
+sam_vit_b,oracle,busbra,margin00,bus_0868-l,lesion,0.9551365409622887,1508,1568,good
+sam_vit_b,oracle,busbra,margin00,bus_0918-r,lesion,0.9590973201692524,2551,2412,good
+sam_vit_b,oracle,busbra,margin00,bus_0969-l,lesion,0.707061398456399,11224,6138,under_segmentation
+sam_vit_b,oracle,busbra,margin00,bus_1019-r,lesion,0.8134786191740683,6017,4904,good
+sam_vit_b,oracle,busbra,margin05,bus_0001-l,lesion,0.9076327433628318,5664,5184,good
+sam_vit_b,oracle,busbra,margin05,bus_0055-l,lesion,0.9473609935083263,7003,7169,good
+sam_vit_b,oracle,busbra,margin05,bus_0109-s,lesion,0.8213805619034816,24613,34899,good
+sam_vit_b,oracle,busbra,margin05,bus_0160-r,lesion,0.8364170570952116,11037,14149,good
+sam_vit_b,oracle,busbra,margin05,bus_0209-l,lesion,0.9071825478493517,2597,2262,good
+sam_vit_b,oracle,busbra,margin05,bus_0256-r,lesion,0.8631689036081576,7502,9709,good
+sam_vit_b,oracle,busbra,margin05,bus_0305-r,lesion,0.8965863453815262,939,1053,good
+sam_vit_b,oracle,busbra,margin05,bus_0358-l,lesion,0.9517430205837775,10271,10182,good
+sam_vit_b,oracle,busbra,margin05,bus_0405-l,lesion,0.8906935195712198,6756,5558,good
+sam_vit_b,oracle,busbra,margin05,bus_0452-l,lesion,0.8987826086956522,3943,4682,good
+sam_vit_b,oracle,busbra,margin05,bus_0499-l,lesion,0.948780487804878,3725,3655,good
+sam_vit_b,oracle,busbra,margin05,bus_0546-l,lesion,0.8993101826448224,26475,24553,good
+sam_vit_b,oracle,busbra,margin05,bus_0593-l,lesion,0.7903139206070802,22400,33474,boundary_error
+sam_vit_b,oracle,busbra,margin05,bus_0640-l,lesion,0.9315600898767231,17216,15718,good
+sam_vit_b,oracle,busbra,margin05,bus_0698-s,lesion,0.03825136612021858,6426,528,under_segmentation
+sam_vit_b,oracle,busbra,margin05,bus_0791-s,lesion,0.9299402304516606,7647,8582,good
+sam_vit_b,oracle,busbra,margin05,bus_0868-l,lesion,0.9442664958360025,1508,1614,good
+sam_vit_b,oracle,busbra,margin05,bus_0918-r,lesion,0.9614457831325302,2551,2429,good
+sam_vit_b,oracle,busbra,margin05,bus_0969-l,lesion,0.777941096412434,11224,7145,under_segmentation
+sam_vit_b,oracle,busbra,margin05,bus_1019-r,lesion,0.7769230769230769,6017,4643,boundary_error
+sam_vit_b,oracle,busbra,margin10,bus_0001-l,lesion,0.8990073763773792,5664,5317,good
+sam_vit_b,oracle,busbra,margin10,bus_0055-l,lesion,0.9080660314051805,7003,7899,good
+sam_vit_b,oracle,busbra,margin10,bus_0109-s,lesion,0.6770882069629833,24613,48057,over_segmentation
+sam_vit_b,oracle,busbra,margin10,bus_0160-r,lesion,0.7764714394240857,11037,16606,over_segmentation
+sam_vit_b,oracle,busbra,margin10,bus_0209-l,lesion,0.9056603773584906,2597,2332,good
+sam_vit_b,oracle,busbra,margin10,bus_0256-r,lesion,0.8815860618804445,7502,9143,good
+sam_vit_b,oracle,busbra,margin10,bus_0305-r,lesion,0.8873449131513648,939,1076,good
+sam_vit_b,oracle,busbra,margin10,bus_0358-l,lesion,0.9375,10271,10753,good
+sam_vit_b,oracle,busbra,margin10,bus_0405-l,lesion,0.8915101909805809,6756,5706,good
+sam_vit_b,oracle,busbra,margin10,bus_0452-l,lesion,0.8606754436176303,3943,4792,good
+sam_vit_b,oracle,busbra,margin10,bus_0499-l,lesion,0.9378906769517223,3725,3794,good
+sam_vit_b,oracle,busbra,margin10,bus_0546-l,lesion,0.9155472446954663,26475,25933,good
+sam_vit_b,oracle,busbra,margin10,bus_0593-l,lesion,0.6971487525792535,22400,41572,over_segmentation
+sam_vit_b,oracle,busbra,margin10,bus_0640-l,lesion,0.9339294885350896,17216,15885,good
+sam_vit_b,oracle,busbra,margin10,bus_0698-s,lesion,0.038307604345340196,6426,570,under_segmentation
+sam_vit_b,oracle,busbra,margin10,bus_0791-s,lesion,0.8858934536716873,7647,9416,good
+sam_vit_b,oracle,busbra,margin10,bus_0868-l,lesion,0.9399809463321689,1508,1641,good
+sam_vit_b,oracle,busbra,margin10,bus_0918-r,lesion,0.9632881085395052,2551,2461,good
+sam_vit_b,oracle,busbra,margin10,bus_0969-l,lesion,0.8318170002599428,11224,8011,good
+sam_vit_b,oracle,busbra,margin10,bus_1019-r,lesion,0.7352036536489888,6017,4712,boundary_error
+sam_vit_b,oracle,busbra,margin20,bus_0001-l,lesion,0.907504658648145,5664,6142,good
+sam_vit_b,oracle,busbra,margin20,bus_0055-l,lesion,0.82216618635927,7003,9653,good
+sam_vit_b,oracle,busbra,margin20,bus_0109-s,lesion,0.6122631880305709,24613,55725,over_segmentation
+sam_vit_b,oracle,busbra,margin20,bus_0160-r,lesion,0.6278685195392962,11037,23432,over_segmentation
+sam_vit_b,oracle,busbra,margin20,bus_0209-l,lesion,0.8636706948640483,2597,2699,good
+sam_vit_b,oracle,busbra,margin20,bus_0256-r,lesion,0.49136969219662663,7502,22972,over_segmentation
+sam_vit_b,oracle,busbra,margin20,bus_0305-r,lesion,0.8834714773281326,939,1112,good
+sam_vit_b,oracle,busbra,margin20,bus_0358-l,lesion,0.8701738939027075,10271,12444,good
+sam_vit_b,oracle,busbra,margin20,bus_0405-l,lesion,0.8754780480342664,6756,6318,good
+sam_vit_b,oracle,busbra,margin20,bus_0452-l,lesion,0.6323625440773148,3943,3714,boundary_error
+sam_vit_b,oracle,busbra,margin20,bus_0499-l,lesion,0.8961571943788086,3725,4316,good
+sam_vit_b,oracle,busbra,margin20,bus_0546-l,lesion,0.8908170118531158,26475,28616,good
+sam_vit_b,oracle,busbra,margin20,bus_0593-l,lesion,0.5578158190678496,22400,57630,over_segmentation
+sam_vit_b,oracle,busbra,margin20,bus_0640-l,lesion,0.7336484555347917,17216,28269,over_segmentation
+sam_vit_b,oracle,busbra,margin20,bus_0698-s,lesion,0.04690535664723841,6426,780,under_segmentation
+sam_vit_b,oracle,busbra,margin20,bus_0791-s,lesion,0.7976071784646062,7647,11410,boundary_error
+sam_vit_b,oracle,busbra,margin20,bus_0868-l,lesion,0.9191199256275178,1508,1719,good
+sam_vit_b,oracle,busbra,margin20,bus_0918-r,lesion,0.9468992248062016,2551,2609,good
+sam_vit_b,oracle,busbra,margin20,bus_0969-l,lesion,0.6702209584740241,11224,5657,under_segmentation
+sam_vit_b,oracle,busbra,margin20,bus_1019-r,lesion,0.7266370456697502,6017,7712,boundary_error
+sam_vit_b,oracle,busi,margin00,benign (1),benign,0.9180834621329211,984,957,good
+sam_vit_b,oracle,busi,margin00,benign (10),benign,0.9685485628873042,32918,31308,good
+sam_vit_b,oracle,busi,margin00,benign (100),benign,0.8910371948222185,10011,8298,good
+sam_vit_b,oracle,busi,margin00,benign (101),benign,0.9326000767361555,4167,3652,good
+sam_vit_b,oracle,busi,margin00,benign (102),benign,0.9473858463236309,18857,17388,good
+sam_vit_b,oracle,busi,margin00,benign (103),benign,0.9327974276527331,49587,43713,good
+sam_vit_b,oracle,busi,margin00,benign (104),benign,0.8931875525651808,3930,3204,good
+sam_vit_b,oracle,busi,margin00,benign (105),benign,0.9180051735547133,8813,7810,good
+sam_vit_b,oracle,busi,margin00,malignant (1),malignant,0.8873662122082459,90995,79611,good
+sam_vit_b,oracle,busi,margin00,malignant (10),malignant,0.6099326813158897,5469,2404,under_segmentation
+sam_vit_b,oracle,busi,margin00,malignant (100),malignant,0.6910738337210726,15909,8592,under_segmentation
+sam_vit_b,oracle,busi,margin00,malignant (101),malignant,0.7668066286471437,68531,43166,under_segmentation
+sam_vit_b,oracle,busi,margin00,malignant (102),malignant,0.7338482938234336,63800,37567,under_segmentation
+sam_vit_b,oracle,busi,margin00,malignant (103),malignant,0.8121687971795039,53424,39042,good
+sam_vit_b,oracle,busi,margin00,malignant (104),malignant,0.8606849702802151,47473,40852,good
+sam_vit_b,oracle,busi,margin00,malignant (105),malignant,0.7364843503003478,7245,5407,boundary_error
+sam_vit_b,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin05,benign (1),benign,0.9238630556974962,984,973,good
+sam_vit_b,oracle,busi,margin05,benign (10),benign,0.9692923898531375,32918,31496,good
+sam_vit_b,oracle,busi,margin05,benign (100),benign,0.8934850051706308,10011,8362,good
+sam_vit_b,oracle,busi,margin05,benign (101),benign,0.9354756439683755,4167,3675,good
+sam_vit_b,oracle,busi,margin05,benign (102),benign,0.9519130482516331,18857,17577,good
+sam_vit_b,oracle,busi,margin05,benign (103),benign,0.933120544738802,49587,44403,good
+sam_vit_b,oracle,busi,margin05,benign (104),benign,0.8955390854425954,3930,3221,good
+sam_vit_b,oracle,busi,margin05,benign (105),benign,0.9206727901705833,8813,7953,good
+sam_vit_b,oracle,busi,margin05,malignant (1),malignant,0.892458020844035,90995,84211,good
+sam_vit_b,oracle,busi,margin05,malignant (10),malignant,0.6426214049976426,5469,3015,under_segmentation
+sam_vit_b,oracle,busi,margin05,malignant (100),malignant,0.7648114901256733,15909,10270,under_segmentation
+sam_vit_b,oracle,busi,margin05,malignant (101),malignant,0.76378985181859,68531,42819,under_segmentation
+sam_vit_b,oracle,busi,margin05,malignant (102),malignant,0.7423025697273582,63800,38312,under_segmentation
+sam_vit_b,oracle,busi,margin05,malignant (103),malignant,0.834735479695842,53424,45472,good
+sam_vit_b,oracle,busi,margin05,malignant (104),malignant,0.8536229395604396,47473,45711,good
+sam_vit_b,oracle,busi,margin05,malignant (105),malignant,0.7611804076665653,7245,5903,boundary_error
+sam_vit_b,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin10,benign (1),benign,0.9241730279898219,984,981,good
+sam_vit_b,oracle,busi,margin10,benign (10),benign,0.969961735681864,32918,31633,good
+sam_vit_b,oracle,busi,margin10,benign (100),benign,0.8961665672612915,10011,8432,good
+sam_vit_b,oracle,busi,margin10,benign (101),benign,0.9375715193897012,4167,3698,good
+sam_vit_b,oracle,busi,margin10,benign (102),benign,0.955210836792659,18857,17759,good
+sam_vit_b,oracle,busi,margin10,benign (103),benign,0.9339831072867004,49587,45010,good
+sam_vit_b,oracle,busi,margin10,benign (104),benign,0.9005701571408705,3930,3261,good
+sam_vit_b,oracle,busi,margin10,benign (105),benign,0.9259676367731611,8813,8058,good
+sam_vit_b,oracle,busi,margin10,malignant (1),malignant,0.8959017451683703,90995,87154,good
+sam_vit_b,oracle,busi,margin10,malignant (10),malignant,0.6054870013178387,5469,2878,under_segmentation
+sam_vit_b,oracle,busi,margin10,malignant (100),malignant,0.7961075725406935,15909,12351,boundary_error
+sam_vit_b,oracle,busi,margin10,malignant (101),malignant,0.7954913353894388,68531,48843,boundary_error
+sam_vit_b,oracle,busi,margin10,malignant (102),malignant,0.7606744497681458,63800,39929,under_segmentation
+sam_vit_b,oracle,busi,margin10,malignant (103),malignant,0.8049885764996885,53424,52498,good
+sam_vit_b,oracle,busi,margin10,malignant (104),malignant,0.8318420430847622,47473,49870,good
+sam_vit_b,oracle,busi,margin10,malignant (105),malignant,0.8003425146282289,7245,6769,good
+sam_vit_b,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin20,benign (1),benign,0.9133004926108375,984,1046,good
+sam_vit_b,oracle,busi,margin20,benign (10),benign,0.9706628705824101,32918,31710,good
+sam_vit_b,oracle,busi,margin20,benign (100),benign,0.8959170721387772,10011,8897,good
+sam_vit_b,oracle,busi,margin20,benign (101),benign,0.9412509496074956,4167,3731,good
+sam_vit_b,oracle,busi,margin20,benign (102),benign,0.9584774158959924,18857,18448,good
+sam_vit_b,oracle,busi,margin20,benign (103),benign,0.9359612141652613,49587,45293,good
+sam_vit_b,oracle,busi,margin20,benign (104),benign,0.873171961674231,3930,4002,good
+sam_vit_b,oracle,busi,margin20,benign (105),benign,0.9291486122496779,8813,8265,good
+sam_vit_b,oracle,busi,margin20,malignant (1),malignant,0.8926332816607131,90995,101886,good
+sam_vit_b,oracle,busi,margin20,malignant (10),malignant,0.5985332387035722,5469,2985,under_segmentation
+sam_vit_b,oracle,busi,margin20,malignant (100),malignant,0.33737120579225843,15909,12819,boundary_error
+sam_vit_b,oracle,busi,margin20,malignant (101),malignant,0.8024297902731594,68531,61686,good
+sam_vit_b,oracle,busi,margin20,malignant (102),malignant,0.6506020165105884,63800,58788,boundary_error
+sam_vit_b,oracle,busi,margin20,malignant (103),malignant,0.7782123661984554,53424,57281,boundary_error
+sam_vit_b,oracle,busi,margin20,malignant (104),malignant,0.774816566960236,47473,39616,boundary_error
+sam_vit_b,oracle,busi,margin20,malignant (105),malignant,0.7678338033982253,7245,7292,boundary_error
+sam_vit_b,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_b,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0001-l,lesion,0.11052783042740472,5664,95107,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0055-l,lesion,0.9564645726807889,7003,6687,good
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0109-s,lesion,0.27682894596251284,24613,153208,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0160-r,lesion,0.19300178365334172,11037,103335,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0209-l,lesion,0.927693856998993,2597,2368,good
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0256-r,lesion,0.14617266621828426,7502,95089,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0305-r,lesion,0.9004502251125562,939,1060,good
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0358-l,lesion,0.9662921348314607,10271,9754,good
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0405-l,lesion,0.09296821246731801,6756,138584,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0452-l,lesion,0.15344420830977404,3943,47346,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0499-l,lesion,0.05358826874761538,3725,135186,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0546-l,lesion,0.31639012836003017,26475,140711,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0593-l,lesion,0.2805119342800611,22400,137308,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0640-l,lesion,0.22208319089789152,17216,137825,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0698-s,lesion,0.0817910447761194,6426,274,under_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0791-s,lesion,0.0751909279121117,7647,195702,over_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0868-l,lesion,0.9371248025276462,1508,1657,good
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0918-r,lesion,0.9568025837706904,2551,2403,good
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_0969-l,lesion,0.6439961343319642,11224,5332,under_segmentation
+sam_vit_h,auto_oracle_selection,busbra,amg_best_by_gt,bus_1019-r,lesion,0.13538080773990324,6017,82873,over_segmentation
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0001-l,lesion,0.0,5664,386,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0055-l,lesion,0.0,7003,426,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0109-s,lesion,0.0,24613,404,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0160-r,lesion,0.0,11037,294,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0209-l,lesion,0.0,2597,586,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0256-r,lesion,0.0,7502,0,lesion_missed_empty
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0305-r,lesion,0.9004502251125562,939,1060,good
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0358-l,lesion,0.0,10271,386,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0405-l,lesion,0.0,6756,420,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0452-l,lesion,0.0,3943,406,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0499-l,lesion,0.0,3725,325,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0546-l,lesion,0.0,26475,414,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0593-l,lesion,0.0,22400,1464,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0640-l,lesion,0.0,17216,408,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0698-s,lesion,0.0,6426,0,lesion_missed_empty
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0791-s,lesion,0.0,7647,2027,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0868-l,lesion,0.7002577923599719,1508,2759,over_segmentation
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0918-r,lesion,0.0,2551,204,lesion_missed_wrong_region
+sam_vit_h,auto,busbra,amg_rule_r1,bus_0969-l,lesion,0.6439961343319642,11224,5332,under_segmentation
+sam_vit_h,auto,busbra,amg_rule_r1,bus_1019-r,lesion,0.0,6017,528,lesion_missed_wrong_region
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,benign (1),benign,0.918580375782881,984,932,good
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,benign (10),benign,0.973065796191154,32918,31721,good
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,benign (100),benign,0.7433221518201019,10011,6087,under_segmentation
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,benign (101),benign,0.9256347467457147,4167,3592,good
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,benign (102),benign,0.9596824620069053,18857,17926,good
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,benign (103),benign,0.9382221274781497,49587,44233,good
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,benign (104),benign,0.8810772501771793,3930,3125,good
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,benign (105),benign,0.9103977584211488,8813,7604,good
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,malignant (1),malignant,0.511864950231055,90995,264548,over_segmentation
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,malignant (10),malignant,0.08105263157894736,5469,231,under_segmentation
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,malignant (100),malignant,0.6143067208718969,15909,7213,under_segmentation
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,malignant (101),malignant,0.7592996628139707,68531,42387,under_segmentation
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,malignant (102),malignant,0.23350036597038454,63800,469030,over_segmentation
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,malignant (103),malignant,0.33162572982932265,53424,267884,over_segmentation
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,malignant (104),malignant,0.29100965748376245,47473,270001,over_segmentation
+sam_vit_h,auto_oracle_selection,busi,amg_best_by_gt,malignant (105),malignant,0.05484938185617273,7245,256933,over_segmentation
+sam_vit_h,auto,busi,amg_rule_r1,benign (1),benign,0.918580375782881,984,932,good
+sam_vit_h,auto,busi,amg_rule_r1,benign (10),benign,0.973065796191154,32918,31721,good
+sam_vit_h,auto,busi,amg_rule_r1,benign (100),benign,0.7433221518201019,10011,6087,under_segmentation
+sam_vit_h,auto,busi,amg_rule_r1,benign (101),benign,0.9256347467457147,4167,3592,good
+sam_vit_h,auto,busi,amg_rule_r1,benign (102),benign,0.3092807177241453,18857,103084,over_segmentation
+sam_vit_h,auto,busi,amg_rule_r1,benign (103),benign,0.0,49587,4134,lesion_missed_wrong_region
+sam_vit_h,auto,busi,amg_rule_r1,benign (104),benign,0.8810772501771793,3930,3125,good
+sam_vit_h,auto,busi,amg_rule_r1,benign (105),benign,0.9103977584211488,8813,7604,good
+sam_vit_h,auto,busi,amg_rule_r1,malignant (1),malignant,0.013773383100866567,90995,631,under_segmentation
+sam_vit_h,auto,busi,amg_rule_r1,malignant (10),malignant,0.0,5469,2740,lesion_missed_wrong_region
+sam_vit_h,auto,busi,amg_rule_r1,malignant (100),malignant,0.5144132415845267,15909,5599,under_segmentation
+sam_vit_h,auto,busi,amg_rule_r1,malignant (101),malignant,0.0,68531,1589,lesion_missed_wrong_region
+sam_vit_h,auto,busi,amg_rule_r1,malignant (102),malignant,0.0,63800,1053,lesion_missed_wrong_region
+sam_vit_h,auto,busi,amg_rule_r1,malignant (103),malignant,0.022175739962608517,53424,599,under_segmentation
+sam_vit_h,auto,busi,amg_rule_r1,malignant (104),malignant,0.0,47473,556,lesion_missed_wrong_region
+sam_vit_h,auto,busi,amg_rule_r1,malignant (105),malignant,0.024975751697381185,7245,1003,under_segmentation
+sam_vit_h,auto,busi,amg_rule_r1,normal (1),normal,0.0,0,919,normal_fp_small
+sam_vit_h,auto,busi,amg_rule_r1,normal (10),normal,0.0,0,1194,normal_fp_small
+sam_vit_h,auto,busi,amg_rule_r1,normal (100),normal,0.0,0,1024,normal_fp_small
+sam_vit_h,auto,busi,amg_rule_r1,normal (101),normal,0.0,0,1915,normal_fp_small
+sam_vit_h,oracle,busbra,margin00,bus_0001-l,lesion,0.9421929277634274,5664,5563,good
+sam_vit_h,oracle,busbra,margin00,bus_0055-l,lesion,0.9609700100444827,7003,6935,good
+sam_vit_h,oracle,busbra,margin00,bus_0109-s,lesion,0.8961247420316442,24613,27719,good
+sam_vit_h,oracle,busbra,margin00,bus_0160-r,lesion,0.865021536975162,11037,13804,good
+sam_vit_h,oracle,busbra,margin00,bus_0209-l,lesion,0.9330153051083284,2597,2434,good
+sam_vit_h,oracle,busbra,margin00,bus_0256-r,lesion,0.9288780294525524,7502,7641,good
+sam_vit_h,oracle,busbra,margin00,bus_0305-r,lesion,0.9048096192384769,939,1057,good
+sam_vit_h,oracle,busbra,margin00,bus_0358-l,lesion,0.9661821269793696,10271,9748,good
+sam_vit_h,oracle,busbra,margin00,bus_0405-l,lesion,0.9069489771551381,6756,5807,good
+sam_vit_h,oracle,busbra,margin00,bus_0452-l,lesion,0.854987240652391,3943,5070,good
+sam_vit_h,oracle,busbra,margin00,bus_0499-l,lesion,0.9493011784050425,3725,3573,good
+sam_vit_h,oracle,busbra,margin00,bus_0546-l,lesion,0.9232702943110183,26475,25239,good
+sam_vit_h,oracle,busbra,margin00,bus_0593-l,lesion,0.8401198862226295,22400,29983,good
+sam_vit_h,oracle,busbra,margin00,bus_0640-l,lesion,0.9382686351745497,17216,16041,good
+sam_vit_h,oracle,busbra,margin00,bus_0698-s,lesion,0.901864170156853,6426,5751,good
+sam_vit_h,oracle,busbra,margin00,bus_0791-s,lesion,0.9327030725214579,7647,8431,good
+sam_vit_h,oracle,busbra,margin00,bus_0868-l,lesion,0.9533011272141707,1508,1597,good
+sam_vit_h,oracle,busbra,margin00,bus_0918-r,lesion,0.9572925060435133,2551,2413,good
+sam_vit_h,oracle,busbra,margin00,bus_0969-l,lesion,0.9417365890449703,11224,9990,good
+sam_vit_h,oracle,busbra,margin00,bus_1019-r,lesion,0.815071617553143,6017,4944,good
+sam_vit_h,oracle,busbra,margin05,bus_0001-l,lesion,0.9399560439560439,5664,5711,good
+sam_vit_h,oracle,busbra,margin05,bus_0055-l,lesion,0.959931433469038,7003,6998,good
+sam_vit_h,oracle,busbra,margin05,bus_0109-s,lesion,0.835034871384594,24613,32884,good
+sam_vit_h,oracle,busbra,margin05,bus_0160-r,lesion,0.8018589554440838,11037,16075,good
+sam_vit_h,oracle,busbra,margin05,bus_0209-l,lesion,0.9336764997030291,2597,2454,good
+sam_vit_h,oracle,busbra,margin05,bus_0256-r,lesion,0.9280010140702244,7502,8276,good
+sam_vit_h,oracle,busbra,margin05,bus_0305-r,lesion,0.9019221291276491,939,1090,good
+sam_vit_h,oracle,busbra,margin05,bus_0358-l,lesion,0.9672498878420817,10271,9790,good
+sam_vit_h,oracle,busbra,margin05,bus_0405-l,lesion,0.9107128759769479,6756,5911,good
+sam_vit_h,oracle,busbra,margin05,bus_0452-l,lesion,0.8336368505623996,3943,5392,good
+sam_vit_h,oracle,busbra,margin05,bus_0499-l,lesion,0.9485464719530503,3725,3602,good
+sam_vit_h,oracle,busbra,margin05,bus_0546-l,lesion,0.9246406217100855,26475,25768,good
+sam_vit_h,oracle,busbra,margin05,bus_0593-l,lesion,0.7997906968351918,22400,33022,boundary_error
+sam_vit_h,oracle,busbra,margin05,bus_0640-l,lesion,0.9381281313924876,17216,16515,good
+sam_vit_h,oracle,busbra,margin05,bus_0698-s,lesion,0.7017480627140025,6426,4672,boundary_error
+sam_vit_h,oracle,busbra,margin05,bus_0791-s,lesion,0.903021238408615,7647,9068,good
+sam_vit_h,oracle,busbra,margin05,bus_0868-l,lesion,0.9406160685932042,1508,1641,good
+sam_vit_h,oracle,busbra,margin05,bus_0918-r,lesion,0.9605131288835438,2551,2438,good
+sam_vit_h,oracle,busbra,margin05,bus_0969-l,lesion,0.9458317686819376,11224,10080,good
+sam_vit_h,oracle,busbra,margin05,bus_1019-r,lesion,0.8178124222572353,6017,6042,good
+sam_vit_h,oracle,busbra,margin10,bus_0001-l,lesion,0.9355455177206393,5664,5848,good
+sam_vit_h,oracle,busbra,margin10,bus_0055-l,lesion,0.9497755331088664,7003,7253,good
+sam_vit_h,oracle,busbra,margin10,bus_0109-s,lesion,0.6813409339935367,24613,47486,over_segmentation
+sam_vit_h,oracle,busbra,margin10,bus_0160-r,lesion,0.7464501664515253,11037,18401,over_segmentation
+sam_vit_h,oracle,busbra,margin10,bus_0209-l,lesion,0.9365141955835962,2597,2475,good
+sam_vit_h,oracle,busbra,margin10,bus_0256-r,lesion,0.8744877648987238,7502,9580,good
+sam_vit_h,oracle,busbra,margin10,bus_0305-r,lesion,0.8973862536302033,939,1127,good
+sam_vit_h,oracle,busbra,margin10,bus_0358-l,lesion,0.96759420578426,10271,9818,good
+sam_vit_h,oracle,busbra,margin10,bus_0405-l,lesion,0.9147660932513427,6756,6091,good
+sam_vit_h,oracle,busbra,margin10,bus_0452-l,lesion,0.8088281007149518,3943,5708,good
+sam_vit_h,oracle,busbra,margin10,bus_0499-l,lesion,0.9406688241639698,3725,3691,good
+sam_vit_h,oracle,busbra,margin10,bus_0546-l,lesion,0.9255053155955948,26475,25918,good
+sam_vit_h,oracle,busbra,margin10,bus_0593-l,lesion,0.7060968263530009,22400,40682,over_segmentation
+sam_vit_h,oracle,busbra,margin10,bus_0640-l,lesion,0.9330606601762774,17216,17502,good
+sam_vit_h,oracle,busbra,margin10,bus_0698-s,lesion,0.2767162066525124,6426,2052,under_segmentation
+sam_vit_h,oracle,busbra,margin10,bus_0791-s,lesion,0.8510280687993725,7647,10202,good
+sam_vit_h,oracle,busbra,margin10,bus_0868-l,lesion,0.9327044025157233,1508,1672,good
+sam_vit_h,oracle,busbra,margin10,bus_0918-r,lesion,0.9616306954436451,2551,2453,good
+sam_vit_h,oracle,busbra,margin10,bus_0969-l,lesion,0.9507140856902828,11224,10202,good
+sam_vit_h,oracle,busbra,margin10,bus_1019-r,lesion,0.7655880031570639,6017,7920,boundary_error
+sam_vit_h,oracle,busbra,margin20,bus_0001-l,lesion,0.9249203955086308,5664,6270,good
+sam_vit_h,oracle,busbra,margin20,bus_0055-l,lesion,0.8280477511153985,7003,9583,good
+sam_vit_h,oracle,busbra,margin20,bus_0109-s,lesion,0.5543281195455109,24613,64190,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_0160-r,lesion,0.6019798740080177,11037,25632,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_0209-l,lesion,0.9442522106881969,2597,2605,good
+sam_vit_h,oracle,busbra,margin20,bus_0256-r,lesion,0.6104028349150747,7502,17049,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_0305-r,lesion,0.8768796992481203,939,1189,good
+sam_vit_h,oracle,busbra,margin20,bus_0358-l,lesion,0.9651145674893283,10271,10110,good
+sam_vit_h,oracle,busbra,margin20,bus_0405-l,lesion,0.865355951451487,6756,7333,good
+sam_vit_h,oracle,busbra,margin20,bus_0452-l,lesion,0.7780420134760206,3943,6149,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_0499-l,lesion,0.7922822491730981,3725,5345,boundary_error
+sam_vit_h,oracle,busbra,margin20,bus_0546-l,lesion,0.725714045581252,26475,44914,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_0593-l,lesion,0.5564909833615622,22400,57896,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_0640-l,lesion,0.6167000378808377,17216,38221,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_0698-s,lesion,0.7385229540918163,6426,7602,boundary_error
+sam_vit_h,oracle,busbra,margin20,bus_0791-s,lesion,0.7778798081828385,7647,11955,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_0868-l,lesion,0.9185687847008019,1508,1734,good
+sam_vit_h,oracle,busbra,margin20,bus_0918-r,lesion,0.9642221782961059,2551,2508,good
+sam_vit_h,oracle,busbra,margin20,bus_0969-l,lesion,0.685816537954417,11224,20630,over_segmentation
+sam_vit_h,oracle,busbra,margin20,bus_1019-r,lesion,0.6000218866272707,6017,12259,over_segmentation
+sam_vit_h,oracle,busi,margin00,benign (1),benign,0.9242738589211619,984,944,good
+sam_vit_h,oracle,busi,margin00,benign (10),benign,0.972988888716701,32918,31611,good
+sam_vit_h,oracle,busi,margin00,benign (100),benign,0.8941894026030605,10011,8352,good
+sam_vit_h,oracle,busi,margin00,benign (101),benign,0.9284521515735389,4167,3618,good
+sam_vit_h,oracle,busi,margin00,benign (102),benign,0.962443095599393,18857,18047,good
+sam_vit_h,oracle,busi,margin00,benign (103),benign,0.9405878148257159,49587,45545,good
+sam_vit_h,oracle,busi,margin00,benign (104),benign,0.8877306662910269,3930,3169,good
+sam_vit_h,oracle,busi,margin00,benign (105),benign,0.9237140627813457,8813,7848,good
+sam_vit_h,oracle,busi,margin00,malignant (1),malignant,0.9047440528934633,90995,85057,good
+sam_vit_h,oracle,busi,margin00,malignant (10),malignant,0.8477865372953305,5469,6074,good
+sam_vit_h,oracle,busi,margin00,malignant (100),malignant,0.8064861670298822,15909,11164,good
+sam_vit_h,oracle,busi,margin00,malignant (101),malignant,0.7734761413372238,68531,43881,under_segmentation
+sam_vit_h,oracle,busi,margin00,malignant (102),malignant,0.752620076732553,63800,39155,under_segmentation
+sam_vit_h,oracle,busi,margin00,malignant (103),malignant,0.8315769139962653,53424,39758,good
+sam_vit_h,oracle,busi,margin00,malignant (104),malignant,0.7756128540581735,47473,31257,under_segmentation
+sam_vit_h,oracle,busi,margin00,malignant (105),malignant,0.7984513439058893,7245,6186,boundary_error
+sam_vit_h,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin05,benign (1),benign,0.930492135971588,984,987,good
+sam_vit_h,oracle,busi,margin05,benign (10),benign,0.9759739461718078,32918,32178,good
+sam_vit_h,oracle,busi,margin05,benign (100),benign,0.895663514835344,10011,8391,good
+sam_vit_h,oracle,busi,margin05,benign (101),benign,0.9336741214057508,4167,3658,good
+sam_vit_h,oracle,busi,margin05,benign (102),benign,0.9652030942562195,18857,18244,good
+sam_vit_h,oracle,busi,margin05,benign (103),benign,0.9375941867426354,49587,47295,good
+sam_vit_h,oracle,busi,margin05,benign (104),benign,0.891103003087286,3930,3196,good
+sam_vit_h,oracle,busi,margin05,benign (105),benign,0.932094014563969,8813,8078,good
+sam_vit_h,oracle,busi,margin05,malignant (1),malignant,0.915256666042041,90995,90447,good
+sam_vit_h,oracle,busi,margin05,malignant (10),malignant,0.8389642416769421,5469,6696,good
+sam_vit_h,oracle,busi,margin05,malignant (100),malignant,0.8368568292078331,15909,12330,good
+sam_vit_h,oracle,busi,margin05,malignant (101),malignant,0.8334416720836042,68531,51463,good
+sam_vit_h,oracle,busi,margin05,malignant (102),malignant,0.7527696736486028,63800,39371,under_segmentation
+sam_vit_h,oracle,busi,margin05,malignant (103),malignant,0.8365976215171136,53424,45883,good
+sam_vit_h,oracle,busi,margin05,malignant (104),malignant,0.8156628621597893,47473,37952,good
+sam_vit_h,oracle,busi,margin05,malignant (105),malignant,0.8058166862514688,7245,6371,good
+sam_vit_h,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin10,benign (1),benign,0.9143416544297601,984,1059,good
+sam_vit_h,oracle,busi,margin10,benign (10),benign,0.9782944796434959,32918,33056,good
+sam_vit_h,oracle,busi,margin10,benign (100),benign,0.8977734438485292,10011,8448,good
+sam_vit_h,oracle,busi,margin10,benign (101),benign,0.9364412176792766,4167,3684,good
+sam_vit_h,oracle,busi,margin10,benign (102),benign,0.9668406262545163,18857,18508,good
+sam_vit_h,oracle,busi,margin10,benign (103),benign,0.9372673348332993,49587,48193,good
+sam_vit_h,oracle,busi,margin10,benign (104),benign,0.894081432768994,3930,3217,good
+sam_vit_h,oracle,busi,margin10,benign (105),benign,0.9401909671372503,8813,8258,good
+sam_vit_h,oracle,busi,margin10,malignant (1),malignant,0.9262787832441159,90995,97309,good
+sam_vit_h,oracle,busi,margin10,malignant (10),malignant,0.8357159971248302,5469,7052,good
+sam_vit_h,oracle,busi,margin10,malignant (100),malignant,0.837001617326489,15909,12533,good
+sam_vit_h,oracle,busi,margin10,malignant (101),malignant,0.8552952852034467,68531,58431,good
+sam_vit_h,oracle,busi,margin10,malignant (102),malignant,0.766032585352817,63800,40971,under_segmentation
+sam_vit_h,oracle,busi,margin10,malignant (103),malignant,0.8094148165102617,53424,51432,good
+sam_vit_h,oracle,busi,margin10,malignant (104),malignant,0.8191889810933356,47473,46039,good
+sam_vit_h,oracle,busi,margin10,malignant (105),malignant,0.8100864553314121,7245,6635,good
+sam_vit_h,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin20,benign (1),benign,0.9109390125847048,984,1082,good
+sam_vit_h,oracle,busi,margin20,benign (10),benign,0.9751969214118213,32918,33606,good
+sam_vit_h,oracle,busi,margin20,benign (100),benign,0.9063638311549175,10011,8657,good
+sam_vit_h,oracle,busi,margin20,benign (101),benign,0.9411168798277827,4167,3730,good
+sam_vit_h,oracle,busi,margin20,benign (102),benign,0.963381021131382,18857,19238,good
+sam_vit_h,oracle,busi,margin20,benign (103),benign,0.92850205157684,49587,51311,good
+sam_vit_h,oracle,busi,margin20,benign (104),benign,0.9003474635163308,3930,3265,good
+sam_vit_h,oracle,busi,margin20,benign (105),benign,0.9487876858978068,8813,8468,good
+sam_vit_h,oracle,busi,margin20,malignant (1),malignant,0.8528185095019721,90995,120961,good
+sam_vit_h,oracle,busi,margin20,malignant (10),malignant,0.548348451138114,5469,12060,over_segmentation
+sam_vit_h,oracle,busi,margin20,malignant (100),malignant,0.7068160382783925,15909,27562,over_segmentation
+sam_vit_h,oracle,busi,margin20,malignant (101),malignant,0.6769305004749914,68531,130420,over_segmentation
+sam_vit_h,oracle,busi,margin20,malignant (102),malignant,0.5341862451228293,63800,175068,over_segmentation
+sam_vit_h,oracle,busi,margin20,malignant (103),malignant,0.5960734722266131,53424,104731,over_segmentation
+sam_vit_h,oracle,busi,margin20,malignant (104),malignant,0.6690099305909065,47473,76286,over_segmentation
+sam_vit_h,oracle,busi,margin20,malignant (105),malignant,0.7412000729527631,7245,9204,boundary_error
+sam_vit_h,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_h,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0001-l,lesion,0.11097104628425661,5664,95083,over_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0055-l,lesion,0.9627396080120612,7003,6926,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0109-s,lesion,0.27531473889674996,24613,154186,over_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0160-r,lesion,0.193411022518181,11037,103093,over_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0209-l,lesion,0.9322916666666666,2597,2395,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0256-r,lesion,0.14616981665415768,7502,95091,over_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0305-r,lesion,0.888558692421991,939,1080,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0358-l,lesion,0.9591744727746331,10271,9692,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0405-l,lesion,0.9004156010230179,6756,5756,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0452-l,lesion,0.15002378008180348,3943,48622,over_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0499-l,lesion,0.9529216283577956,3725,3497,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0546-l,lesion,0.016853932584269662,26475,225,under_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0593-l,lesion,0.2792025277800283,22400,138057,over_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0640-l,lesion,0.3364684319683596,17216,3517,under_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0698-s,lesion,0.047422404765264665,6426,262856,over_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0791-s,lesion,0.07426146405888866,7647,198301,over_segmentation
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0868-l,lesion,0.9415501905972046,1508,1640,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0918-r,lesion,0.9595492050714429,2551,2418,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_0969-l,lesion,0.9459104141233918,11224,10074,good
+sam_vit_l,auto_oracle_selection,busbra,amg_best_by_gt,bus_1019-r,lesion,0.13533614627285515,6017,82858,over_segmentation
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0001-l,lesion,0.0006587615283267457,5664,408,under_segmentation
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0055-l,lesion,0.0,7003,420,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0109-s,lesion,0.0,24613,332,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0160-r,lesion,0.0,11037,301,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0209-l,lesion,0.0,2597,418,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0256-r,lesion,0.0,7502,0,lesion_missed_empty
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0305-r,lesion,0.888558692421991,939,1080,good
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0358-l,lesion,0.0,10271,380,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0405-l,lesion,0.0,6756,408,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0452-l,lesion,0.0,3943,405,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0499-l,lesion,0.9529216283577956,3725,3497,good
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0546-l,lesion,0.0,26475,408,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0593-l,lesion,0.0,22400,400,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0640-l,lesion,0.0,17216,405,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0698-s,lesion,0.0,6426,636,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0791-s,lesion,0.0,7647,2068,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0868-l,lesion,0.0,1508,1342,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0918-r,lesion,0.0,2551,1150,lesion_missed_wrong_region
+sam_vit_l,auto,busbra,amg_rule_r1,bus_0969-l,lesion,0.5650728713883917,11224,4420,under_segmentation
+sam_vit_l,auto,busbra,amg_rule_r1,bus_1019-r,lesion,0.0,6017,542,lesion_missed_wrong_region
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,benign (1),benign,0.9128953771289537,984,1071,good
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,benign (10),benign,0.9759034308271479,32918,32693,good
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,benign (100),benign,0.7385633152343506,10011,6012,under_segmentation
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,benign (101),benign,0.9233949102183181,4167,3574,good
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,benign (102),benign,0.9547697368421053,18857,17623,good
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,benign (103),benign,0.9176338373518594,49587,48293,good
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,benign (104),benign,0.8854078464578041,3930,3156,good
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,benign (105),benign,0.9111381618989653,8813,7617,good
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,malignant (1),malignant,0.511423352536181,90995,264855,over_segmentation
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,malignant (10),malignant,0.21128372853638594,5469,646,under_segmentation
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,malignant (100),malignant,0.5122428079322223,15909,5573,under_segmentation
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,malignant (101),malignant,0.7536289664920897,68531,41831,under_segmentation
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,malignant (102),malignant,0.7079014956942137,63800,35485,under_segmentation
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,malignant (103),malignant,0.022724749250527407,53424,614,under_segmentation
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,malignant (104),malignant,0.06169844020797227,47473,1572,under_segmentation
+sam_vit_l,auto_oracle_selection,busi,amg_best_by_gt,malignant (105),malignant,0.054937138870774505,7245,256511,over_segmentation
+sam_vit_l,auto,busi,amg_rule_r1,benign (1),benign,0.9128953771289537,984,1071,good
+sam_vit_l,auto,busi,amg_rule_r1,benign (10),benign,0.9759034308271479,32918,32693,good
+sam_vit_l,auto,busi,amg_rule_r1,benign (100),benign,0.3646417825485891,10011,2286,under_segmentation
+sam_vit_l,auto,busi,amg_rule_r1,benign (101),benign,0.9233949102183181,4167,3574,good
+sam_vit_l,auto,busi,amg_rule_r1,benign (102),benign,0.31001545391773255,18857,102795,over_segmentation
+sam_vit_l,auto,busi,amg_rule_r1,benign (103),benign,0.0,49587,3907,lesion_missed_wrong_region
+sam_vit_l,auto,busi,amg_rule_r1,benign (104),benign,0.8854078464578041,3930,3156,good
+sam_vit_l,auto,busi,amg_rule_r1,benign (105),benign,0.9111381618989653,8813,7617,good
+sam_vit_l,auto,busi,amg_rule_r1,malignant (1),malignant,0.013252985742669374,90995,607,under_segmentation
+sam_vit_l,auto,busi,amg_rule_r1,malignant (10),malignant,0.0,5469,1310,lesion_missed_wrong_region
+sam_vit_l,auto,busi,amg_rule_r1,malignant (100),malignant,0.5122428079322223,15909,5573,under_segmentation
+sam_vit_l,auto,busi,amg_rule_r1,malignant (101),malignant,0.0,68531,1542,lesion_missed_wrong_region
+sam_vit_l,auto,busi,amg_rule_r1,malignant (102),malignant,0.0,63800,23365,lesion_missed_wrong_region
+sam_vit_l,auto,busi,amg_rule_r1,malignant (103),malignant,0.022724749250527407,53424,614,under_segmentation
+sam_vit_l,auto,busi,amg_rule_r1,malignant (104),malignant,0.06169844020797227,47473,1572,under_segmentation
+sam_vit_l,auto,busi,amg_rule_r1,malignant (105),malignant,0.02500606943432872,7245,993,under_segmentation
+sam_vit_l,auto,busi,amg_rule_r1,normal (1),normal,0.0,0,3368,normal_fp_large
+sam_vit_l,auto,busi,amg_rule_r1,normal (10),normal,0.0,0,1175,normal_fp_small
+sam_vit_l,auto,busi,amg_rule_r1,normal (100),normal,0.0,0,991,normal_fp_small
+sam_vit_l,auto,busi,amg_rule_r1,normal (101),normal,0.0,0,1878,normal_fp_small
+sam_vit_l,oracle,busbra,margin00,bus_0001-l,lesion,0.9522012578616352,5664,5466,good
+sam_vit_l,oracle,busbra,margin00,bus_0055-l,lesion,0.9643630067811283,7003,6859,good
+sam_vit_l,oracle,busbra,margin00,bus_0109-s,lesion,0.9273535062439962,24613,25355,good
+sam_vit_l,oracle,busbra,margin00,bus_0160-r,lesion,0.8450592885375494,11037,14263,good
+sam_vit_l,oracle,busbra,margin00,bus_0209-l,lesion,0.9368357730098256,2597,2390,good
+sam_vit_l,oracle,busbra,margin00,bus_0256-r,lesion,0.9188608953715982,7502,8335,good
+sam_vit_l,oracle,busbra,margin00,bus_0305-r,lesion,0.8990360223236935,939,1032,good
+sam_vit_l,oracle,busbra,margin00,bus_0358-l,lesion,0.9624750499001996,10271,9769,good
+sam_vit_l,oracle,busbra,margin00,bus_0405-l,lesion,0.8970008844576667,6756,5681,good
+sam_vit_l,oracle,busbra,margin00,bus_0452-l,lesion,0.8857468643101483,3943,4827,good
+sam_vit_l,oracle,busbra,margin00,bus_0499-l,lesion,0.956641431520991,3725,3540,good
+sam_vit_l,oracle,busbra,margin00,bus_0546-l,lesion,0.9069056115446453,26475,24527,good
+sam_vit_l,oracle,busbra,margin00,bus_0593-l,lesion,0.9164024766484393,22400,24599,good
+sam_vit_l,oracle,busbra,margin00,bus_0640-l,lesion,0.8691756858385378,17216,13367,good
+sam_vit_l,oracle,busbra,margin00,bus_0698-s,lesion,0.863545001116653,6426,7007,good
+sam_vit_l,oracle,busbra,margin00,bus_0791-s,lesion,0.9466178697627461,7647,8201,good
+sam_vit_l,oracle,busbra,margin00,bus_0868-l,lesion,0.9654945777193559,1508,1535,good
+sam_vit_l,oracle,busbra,margin00,bus_0918-r,lesion,0.960960960960961,2551,2444,good
+sam_vit_l,oracle,busbra,margin00,bus_0969-l,lesion,0.9415314975480951,11224,9984,good
+sam_vit_l,oracle,busbra,margin00,bus_1019-r,lesion,0.758825274399288,6017,4096,boundary_error
+sam_vit_l,oracle,busbra,margin05,bus_0001-l,lesion,0.9378461538461539,5664,5711,good
+sam_vit_l,oracle,busbra,margin05,bus_0055-l,lesion,0.9623478883321404,7003,6967,good
+sam_vit_l,oracle,busbra,margin05,bus_0109-s,lesion,0.9075402061461381,24613,27680,good
+sam_vit_l,oracle,busbra,margin05,bus_0160-r,lesion,0.7840300882395487,11037,16615,over_segmentation
+sam_vit_l,oracle,busbra,margin05,bus_0209-l,lesion,0.9392133492252682,2597,2437,good
+sam_vit_l,oracle,busbra,margin05,bus_0256-r,lesion,0.8853161843515541,7502,9292,good
+sam_vit_l,oracle,busbra,margin05,bus_0305-r,lesion,0.8951048951048951,939,1063,good
+sam_vit_l,oracle,busbra,margin05,bus_0358-l,lesion,0.9629555865365466,10271,9813,good
+sam_vit_l,oracle,busbra,margin05,bus_0405-l,lesion,0.8988261598658468,6756,5767,good
+sam_vit_l,oracle,busbra,margin05,bus_0452-l,lesion,0.8078827899298391,3943,5749,good
+sam_vit_l,oracle,busbra,margin05,bus_0499-l,lesion,0.9559386973180076,3725,3583,good
+sam_vit_l,oracle,busbra,margin05,bus_0546-l,lesion,0.9120938908751749,26475,24989,good
+sam_vit_l,oracle,busbra,margin05,bus_0593-l,lesion,0.8361860956115217,22400,30648,good
+sam_vit_l,oracle,busbra,margin05,bus_0640-l,lesion,0.8980718000761132,17216,14316,good
+sam_vit_l,oracle,busbra,margin05,bus_0698-s,lesion,0.8527444068772031,6426,7475,good
+sam_vit_l,oracle,busbra,margin05,bus_0791-s,lesion,0.9215614739146297,7647,8799,good
+sam_vit_l,oracle,busbra,margin05,bus_0868-l,lesion,0.9584954604409858,1508,1576,good
+sam_vit_l,oracle,busbra,margin05,bus_0918-r,lesion,0.96318407960199,2551,2474,good
+sam_vit_l,oracle,busbra,margin05,bus_0969-l,lesion,0.9458609193783162,11224,10073,good
+sam_vit_l,oracle,busbra,margin05,bus_1019-r,lesion,0.780872706531039,6017,4502,boundary_error
+sam_vit_l,oracle,busbra,margin10,bus_0001-l,lesion,0.9315807799442897,5664,5824,good
+sam_vit_l,oracle,busbra,margin10,bus_0055-l,lesion,0.9601990049751243,7003,7067,good
+sam_vit_l,oracle,busbra,margin10,bus_0109-s,lesion,0.7846712384025817,24613,37362,over_segmentation
+sam_vit_l,oracle,busbra,margin10,bus_0160-r,lesion,0.7076704177984737,11037,19887,over_segmentation
+sam_vit_l,oracle,busbra,margin10,bus_0209-l,lesion,0.9414325286901464,2597,2457,good
+sam_vit_l,oracle,busbra,margin10,bus_0256-r,lesion,0.7716389475310231,7502,11919,over_segmentation
+sam_vit_l,oracle,busbra,margin10,bus_0305-r,lesion,0.8935546875,939,1109,good
+sam_vit_l,oracle,busbra,margin10,bus_0358-l,lesion,0.9632535505015394,10271,9867,good
+sam_vit_l,oracle,busbra,margin10,bus_0405-l,lesion,0.8989525084665669,6756,5941,good
+sam_vit_l,oracle,busbra,margin10,bus_0452-l,lesion,0.8095397303020172,3943,5030,good
+sam_vit_l,oracle,busbra,margin10,bus_0499-l,lesion,0.9568052159739201,3725,3637,good
+sam_vit_l,oracle,busbra,margin10,bus_0546-l,lesion,0.9117098203872172,26475,24969,good
+sam_vit_l,oracle,busbra,margin10,bus_0593-l,lesion,0.7120433835339769,22400,40481,over_segmentation
+sam_vit_l,oracle,busbra,margin10,bus_0640-l,lesion,0.9214544116745356,17216,15402,good
+sam_vit_l,oracle,busbra,margin10,bus_0698-s,lesion,0.8286417053839847,6426,8210,good
+sam_vit_l,oracle,busbra,margin10,bus_0791-s,lesion,0.8830762092564668,7647,9595,good
+sam_vit_l,oracle,busbra,margin10,bus_0868-l,lesion,0.9421119592875318,1508,1636,good
+sam_vit_l,oracle,busbra,margin10,bus_0918-r,lesion,0.9639603960396039,2551,2499,good
+sam_vit_l,oracle,busbra,margin10,bus_0969-l,lesion,0.9516964577402343,11224,10203,good
+sam_vit_l,oracle,busbra,margin10,bus_1019-r,lesion,0.7809950694755715,6017,5138,boundary_error
+sam_vit_l,oracle,busbra,margin20,bus_0001-l,lesion,0.9272774104919722,5664,5983,good
+sam_vit_l,oracle,busbra,margin20,bus_0055-l,lesion,0.9391136269501588,7003,7483,good
+sam_vit_l,oracle,busbra,margin20,bus_0109-s,lesion,0.5845138155004334,24613,59604,over_segmentation
+sam_vit_l,oracle,busbra,margin20,bus_0160-r,lesion,0.5421455938697318,11037,29679,over_segmentation
+sam_vit_l,oracle,busbra,margin20,bus_0209-l,lesion,0.9393293273890289,2597,2562,good
+sam_vit_l,oracle,busbra,margin20,bus_0256-r,lesion,0.5634702853061685,7502,19101,over_segmentation
+sam_vit_l,oracle,busbra,margin20,bus_0305-r,lesion,0.8825214899713467,939,1155,good
+sam_vit_l,oracle,busbra,margin20,bus_0358-l,lesion,0.9611784412257365,10271,10027,good
+sam_vit_l,oracle,busbra,margin20,bus_0405-l,lesion,0.8834892846362813,6756,6496,good
+sam_vit_l,oracle,busbra,margin20,bus_0452-l,lesion,0.35262321144674086,3943,2347,under_segmentation
+sam_vit_l,oracle,busbra,margin20,bus_0499-l,lesion,0.9517462010130632,3725,3777,good
+sam_vit_l,oracle,busbra,margin20,bus_0546-l,lesion,0.9189057614170427,26475,26932,good
+sam_vit_l,oracle,busbra,margin20,bus_0593-l,lesion,0.5420574319009644,22400,60237,over_segmentation
+sam_vit_l,oracle,busbra,margin20,bus_0640-l,lesion,0.9223862202529417,17216,16863,good
+sam_vit_l,oracle,busbra,margin20,bus_0698-s,lesion,0.7619984022614146,6426,9847,over_segmentation
+sam_vit_l,oracle,busbra,margin20,bus_0791-s,lesion,0.8361507741123694,7647,10632,good
+sam_vit_l,oracle,busbra,margin20,bus_0868-l,lesion,0.922981750695948,1508,1725,good
+sam_vit_l,oracle,busbra,margin20,bus_0918-r,lesion,0.9592195121951219,2551,2574,good
+sam_vit_l,oracle,busbra,margin20,bus_0969-l,lesion,0.9495050404141313,11224,10798,good
+sam_vit_l,oracle,busbra,margin20,bus_1019-r,lesion,0.789506853631637,6017,6677,boundary_error
+sam_vit_l,oracle,busi,margin00,benign (1),benign,0.9241952232606438,984,942,good
+sam_vit_l,oracle,busi,margin00,benign (10),benign,0.9681051827128531,32918,31199,good
+sam_vit_l,oracle,busi,margin00,benign (100),benign,0.8881218496603112,10011,8241,good
+sam_vit_l,oracle,busi,margin00,benign (101),benign,0.9231166817418271,4167,3572,good
+sam_vit_l,oracle,busi,margin00,benign (102),benign,0.9571822827007678,18857,17740,good
+sam_vit_l,oracle,busi,margin00,benign (103),benign,0.9350115099326456,49587,44245,good
+sam_vit_l,oracle,busi,margin00,benign (104),benign,0.8894196993115077,3930,3187,good
+sam_vit_l,oracle,busi,margin00,benign (105),benign,0.9163689214558227,8813,7700,good
+sam_vit_l,oracle,busi,margin00,malignant (1),malignant,0.8523733398917855,90995,71645,good
+sam_vit_l,oracle,busi,margin00,malignant (10),malignant,0.7806065972990923,5469,3565,under_segmentation
+sam_vit_l,oracle,busi,margin00,malignant (100),malignant,0.8122836733190957,15909,11249,good
+sam_vit_l,oracle,busi,margin00,malignant (101),malignant,0.7727426566201749,68531,43747,under_segmentation
+sam_vit_l,oracle,busi,margin00,malignant (102),malignant,0.7294763003376472,63800,37193,under_segmentation
+sam_vit_l,oracle,busi,margin00,malignant (103),malignant,0.8347847957996667,53424,41997,good
+sam_vit_l,oracle,busi,margin00,malignant (104),malignant,0.8413862888945105,47473,35540,good
+sam_vit_l,oracle,busi,margin00,malignant (105),malignant,0.7952205606071993,7245,6062,boundary_error
+sam_vit_l,oracle,busi,margin00,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin00,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin00,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin00,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin05,benign (1),benign,0.9327902240325866,984,980,good
+sam_vit_l,oracle,busi,margin05,benign (10),benign,0.9702628798707352,32918,31446,good
+sam_vit_l,oracle,busi,margin05,benign (100),benign,0.8911951059646056,10011,8297,good
+sam_vit_l,oracle,busi,margin05,benign (101),benign,0.9253384912959381,4167,3588,good
+sam_vit_l,oracle,busi,margin05,benign (102),benign,0.9600717566796227,18857,17934,good
+sam_vit_l,oracle,busi,margin05,benign (103),benign,0.9317815502480481,49587,45959,good
+sam_vit_l,oracle,busi,margin05,benign (104),benign,0.8924068366489213,3930,3208,good
+sam_vit_l,oracle,busi,margin05,benign (105),benign,0.9309194854692711,8813,7979,good
+sam_vit_l,oracle,busi,margin05,malignant (1),malignant,0.880312019465867,90995,78738,good
+sam_vit_l,oracle,busi,margin05,malignant (10),malignant,0.8056256062075655,5469,4841,good
+sam_vit_l,oracle,busi,margin05,malignant (100),malignant,0.8256920571738737,15909,11726,good
+sam_vit_l,oracle,busi,margin05,malignant (101),malignant,0.7827452641238077,68531,44806,under_segmentation
+sam_vit_l,oracle,busi,margin05,malignant (102),malignant,0.7360408090914462,63800,37746,under_segmentation
+sam_vit_l,oracle,busi,margin05,malignant (103),malignant,0.8320253963246312,53424,48008,good
+sam_vit_l,oracle,busi,margin05,malignant (104),malignant,0.8317630264097073,47473,36587,good
+sam_vit_l,oracle,busi,margin05,malignant (105),malignant,0.8024383078730905,7245,6371,good
+sam_vit_l,oracle,busi,margin05,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin05,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin05,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin05,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin10,benign (1),benign,0.9127061105722599,984,1078,good
+sam_vit_l,oracle,busi,margin10,benign (10),benign,0.9714790588089407,32918,31596,good
+sam_vit_l,oracle,busi,margin10,benign (100),benign,0.8939344440814548,10011,8355,good
+sam_vit_l,oracle,busi,margin10,benign (101),benign,0.9280205655526992,4167,3613,good
+sam_vit_l,oracle,busi,margin10,benign (102),benign,0.9635249331785415,18857,18182,good
+sam_vit_l,oracle,busi,margin10,benign (103),benign,0.9325007805182641,49587,46503,good
+sam_vit_l,oracle,busi,margin10,benign (104),benign,0.8964554842310912,3930,3236,good
+sam_vit_l,oracle,busi,margin10,benign (105),benign,0.9402493530933898,8813,8191,good
+sam_vit_l,oracle,busi,margin10,malignant (1),malignant,0.8980210642378857,90995,83139,good
+sam_vit_l,oracle,busi,margin10,malignant (10),malignant,0.8074513682822289,5469,6663,good
+sam_vit_l,oracle,busi,margin10,malignant (100),malignant,0.838020167589831,15909,12255,good
+sam_vit_l,oracle,busi,margin10,malignant (101),malignant,0.786828483799246,68531,45260,under_segmentation
+sam_vit_l,oracle,busi,margin10,malignant (102),malignant,0.7332497754793885,63800,37527,under_segmentation
+sam_vit_l,oracle,busi,margin10,malignant (103),malignant,0.7954040308909399,53424,52756,boundary_error
+sam_vit_l,oracle,busi,margin10,malignant (104),malignant,0.8246891113133151,47473,38249,good
+sam_vit_l,oracle,busi,margin10,malignant (105),malignant,0.8148358272462946,7245,6856,good
+sam_vit_l,oracle,busi,margin10,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin10,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin10,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin10,normal (101),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin20,benign (1),benign,0.9109292248435243,984,1093,good
+sam_vit_l,oracle,busi,margin20,benign (10),benign,0.9745019797556503,32918,31989,good
+sam_vit_l,oracle,busi,margin20,benign (100),benign,0.8882901554404145,10011,9289,good
+sam_vit_l,oracle,busi,margin20,benign (101),benign,0.9361213821241872,4167,3676,good
+sam_vit_l,oracle,busi,margin20,benign (102),benign,0.9596073593868927,18857,19244,good
+sam_vit_l,oracle,busi,margin20,benign (103),benign,0.9329887276577193,49587,46755,good
+sam_vit_l,oracle,busi,margin20,benign (104),benign,0.9041095890410958,3930,3297,good
+sam_vit_l,oracle,busi,margin20,benign (105),benign,0.9457508731082654,8813,8367,good
+sam_vit_l,oracle,busi,margin20,malignant (1),malignant,0.8943122133983059,90995,83027,good
+sam_vit_l,oracle,busi,margin20,malignant (10),malignant,0.7342450303115748,5469,8717,over_segmentation
+sam_vit_l,oracle,busi,margin20,malignant (100),malignant,0.8455491252132606,15909,13984,good
+sam_vit_l,oracle,busi,margin20,malignant (101),malignant,0.8072907156255706,68531,51951,good
+sam_vit_l,oracle,busi,margin20,malignant (102),malignant,0.7179774158089337,63800,36270,under_segmentation
+sam_vit_l,oracle,busi,margin20,malignant (103),malignant,0.7540653250860645,53424,53763,boundary_error
+sam_vit_l,oracle,busi,margin20,malignant (104),malignant,0.8338542465236416,47473,37314,good
+sam_vit_l,oracle,busi,margin20,malignant (105),malignant,0.7632787657519727,7245,9737,boundary_error
+sam_vit_l,oracle,busi,margin20,normal (1),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin20,normal (10),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin20,normal (100),normal,1.0,0,0,normal_correct_reject
+sam_vit_l,oracle,busi,margin20,normal (101),normal,1.0,0,0,normal_correct_reject

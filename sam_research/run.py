@@ -163,6 +163,8 @@ def run(args) -> Dict:
                 cands = model.candidates()
                 wr.add("amg_rule_r1", item, select_r1(cands, hw), {**extra, "n_candidates": len(cands)})
                 ub = best_candidate_by_gt(cands, item.mask)
+                if ub is None and item.mask.any():      # no candidates: the upper bound is an empty mask, not a skipped image
+                    ub = np.zeros(hw, bool)
                 if ub is not None:
                     oracle_sel.add("amg_best_by_gt", item, ub, {**extra, "n_candidates": len(cands)})
         t_prompt += time.time() - t1

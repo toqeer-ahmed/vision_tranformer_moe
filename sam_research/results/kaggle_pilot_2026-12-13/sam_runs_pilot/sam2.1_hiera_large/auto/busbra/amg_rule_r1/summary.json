@@ -1,0 +1,149 @@
+{
+  "n_images": 20,
+  "n_lesion": 20,
+  "n_normal": 0,
+  "lesion_dice": {
+    "n": 20,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  },
+  "lesion_iou": {
+    "n": 20,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  },
+  "lesion_precision": {
+    "n": 2,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  },
+  "lesion_recall": {
+    "n": 20,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  },
+  "lesion_specificity": {
+    "n": 20,
+    "mean": 0.9991985169901572,
+    "sd": 0.0028721497810360055,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0
+  },
+  "lesion_pixel_accuracy": {
+    "n": 20,
+    "mean": 0.9270728392780866,
+    "sd": 0.05260510134065722,
+    "median": 0.9376481895422137,
+    "q1": 0.891917269557892,
+    "q3": 0.9728613245630355
+  },
+  "lesion_hd95": {
+    "n": 2,
+    "mean": 229.43872929106035,
+    "sd": 102.44383340449073,
+    "median": 229.43872929106035,
+    "q1": 193.21936464553016,
+    "q3": 265.65809393659055
+  },
+  "lesion_detected_any": {
+    "n": 20,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  },
+  "lesion_detected_iou50": {
+    "n": 20,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  },
+  "lesion_empty_pred": {
+    "n": 20,
+    "mean": 0.9,
+    "sd": 0.30779350562554625,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0
+  },
+  "lesion_area_ratio": {
+    "n": 20,
+    "mean": 0.024807884778470107,
+    "sd": 0.10733761646609818,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  },
+  "lesion_precision_n_undefined": 18,
+  "lesion_hd95_n_undefined": 18,
+  "lesion_dice_ci95": {
+    "lo": 0.0,
+    "hi": 0.0
+  },
+  "patient_level_dice": {
+    "n": 20,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  },
+  "pooled_lesion_dice": 0.0,
+  "pooled_lesion_precision": 0.0,
+  "normal_fp_any": {
+    "n": 0,
+    "mean": NaN,
+    "sd": NaN,
+    "median": NaN,
+    "q1": NaN,
+    "q3": NaN
+  },
+  "normal_fp_gt1pct": {
+    "n": 0,
+    "mean": NaN,
+    "sd": NaN,
+    "median": NaN,
+    "q1": NaN,
+    "q3": NaN
+  },
+  "normal_pred_frac": {
+    "n": 0,
+    "mean": NaN,
+    "sd": NaN,
+    "median": NaN,
+    "q1": NaN,
+    "q3": NaN
+  },
+  "normal_specificity": {
+    "n": 0,
+    "mean": NaN,
+    "sd": NaN,
+    "median": NaN,
+    "q1": NaN,
+    "q3": NaN
+  },
+  "all_dice": {
+    "n": 20,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0
+  }
+}

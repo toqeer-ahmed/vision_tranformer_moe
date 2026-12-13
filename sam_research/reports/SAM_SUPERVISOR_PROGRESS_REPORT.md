@@ -36,7 +36,7 @@ Filling the **oracle** GT box, with no model at all, gives BUS-BRA lesion Dice *
 
 ## 5. Blockers
 
-1. The leaked GitHub token and SSH key must be revoked before any push. Meanwhile, Kaggle gets the code as a private dataset.
+1. ~~The leaked GitHub token and SSH key must be revoked before any push.~~ Resolved 2026-12-12: both were revoked and the code is pushed.
 2. The MedSAM checkpoint download, SAM 3 Hugging Face access, and recovery of the v2.1 Swin checkpoints from the Kaggle Output (needed for Exp 3).
 
 ## 6. Decisions requested
@@ -45,7 +45,8 @@ Filling the **oracle** GT box, with no model at all, gives BUS-BRA lesion Dice *
 2. If the v2.1 checkpoints are lost, should the Swin generator be retrained (not bit-identical), or Exp 3 dropped on BUSI?
 3. Fine-tuning scope: decoder-only / LoRA for MedSAM, SAM ViT-B and SAM 2.1-small on BUSI training folds (feasible on a T4) — yes or no? This needs a protocol amendment first.
 4. Is per-fold BUSI reporting for zero-shot models acceptable as the comparison format?
+5. **Exp 2 scope (amended after the pilot):** Exp 2 at all 7 sizes needs about 32 T4-hours, above the weekly quota. Adopted: full-size Exp 2 for SAM ViT-H and SAM 2.1-L only. The other sizes come from the 20 + 20-image pilot and are labelled exploratory. Acceptable?
 
 ## 7. Next
 
-Pilot on Kaggle (about 30 min), then the full matrix (2–3 sessions), then results, failure analysis and the primary test (Exp 3 vs Swin alone, 4 models, Holm). **No claim that any SAM model is better than the baselines will be made before that test.**
+Pilot done 2026-12-13 (38 min, no failures, two bugs fixed; `SAM_RESULTS_REPORT.md` §4). Next: the full matrix in 3 sessions (≈ 19 T4-hours), then results, failure analysis and the primary test (Exp 3 vs Swin alone, 4 models, Holm). **No claim that any SAM model is better than the baselines will be made before that test.**

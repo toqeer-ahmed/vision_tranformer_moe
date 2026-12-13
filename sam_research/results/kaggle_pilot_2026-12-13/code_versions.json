@@ -1,0 +1,8 @@
+{
+ "repo": "5422ad75dfc2aa40167a62f0e6a369af411dba48",
+ "third_party": {
+  "segment-anything": "dca509fe793f601edb92606367a655c15ac00fdf",
+  "sam2": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+  "numpy_cv2": "2.0.2 4.13.0"
+ }
+}

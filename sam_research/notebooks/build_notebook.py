@@ -58,6 +58,24 @@ TIME_BUDGET_H = 11.0
 SAVE_MASKS = True            # needed for figures + recomputation; BUSI masks must stay private
 BUSI_ROOT = None             # auto-detected if None
 BUSBRA_ROOT = None
+
+# Adopted full-run plan (protocol section 10, 2026-12-13). With MODE = "full", set SESSION to 1, 2 or 3 and run it with
+# "Save Version -> Save & Run All" so the Output is kept. Sessions 2 and 3 need RESUME_FROM = the previous session's
+# attached Output (e.g. "/kaggle/input/<this-notebook>"). If a session hits TIME_BUDGET_H, run the same SESSION again
+# with RESUME_FROM: finished runs are skipped. SESSION = None runs every model x condition in MODELS x CONDITIONS.
+SESSION = None
+SESSIONS = {   # condition -> models run under it in that session
+    1: {"oracle": MODELS},                                               # Exp 1, all models (~5-6 h)
+    2: {"auto": ["sam_vit_h", "sam3"]},                                  # Exp 2 full: SAM ViT-H (+ SAM 3 text) (~7.5 h)
+    3: {"auto": ["sam2.1_hiera_large"], "predicted": MODELS},            # Exp 2 SAM 2.1-L (~4.5 h) + Exp 3 if GENERATOR_RUNS set
+}
+PLAN = {c: list(MODELS) for c in CONDITIONS}
+if SESSION is not None:
+    assert MODE == "full", "SESSION presets are for MODE = 'full'"
+    PLAN = {c: list(ms) for c, ms in SESSIONS[SESSION].items()}
+    CONDITIONS = list(PLAN)
+    MODELS = [m for m in MODELS if any(m in ms for ms in PLAN.values())]   # only what this session needs is installed
+    print(f"session {SESSION}:", PLAN)
 ''')
 
 code(r'''
@@ -280,6 +298,8 @@ LOG = []
 for m in MODELS:
     fam = yaml.safe_load(open(f"sam_research/configs/models/{m}.yaml"))["family"]
     for cond in CONDITIONS:
+        if m not in PLAN.get(cond, []):
+            continue                                       # not part of this session's plan
         if cond not in SUPPORT[fam]:
             LOG.append({"model": m, "condition": cond, "status": "UNSUPPORTED"}); continue
         for ds in DATASETS:
@@ -311,7 +331,7 @@ rows = []
 for meta in glob.glob(os.path.join(out_root, "*", "*", "*", "run_metadata.json")):
     d = json.load(open(meta)); mdir = os.path.dirname(meta)
     size = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(mdir) for f in fs)
-    rows.append({"model": d["model"]["name"], "condition": d["condition"], "dataset": d["dataset"],
+    rows.append({"model": d["model_cfg"]["name"],   # config name (sam_vit_h), not the family "condition": d["condition"], "dataset": d["dataset"],
                  "n": d["n_images"], "embed_s_per_img": round(d["timing_s"]["embed_per_image"], 3),
                  "prompt_s_per_img": round(d["timing_s"]["prompting_per_image"], 3),
                  "total_min": round(d["timing_s"]["total"] / 60, 2), "peak_gpu_mib": d["peak_gpu_mem_mb"],
