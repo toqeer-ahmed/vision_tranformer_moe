@@ -331,7 +331,8 @@ rows = []
 for meta in glob.glob(os.path.join(out_root, "*", "*", "*", "run_metadata.json")):
     d = json.load(open(meta)); mdir = os.path.dirname(meta)
     size = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(mdir) for f in fs)
-    rows.append({"model": d["model_cfg"]["name"],   # config name (sam_vit_h), not the family "condition": d["condition"], "dataset": d["dataset"],
+    # model = config name (sam_vit_h), not the family (sam)
+    rows.append({"model": d["model_cfg"]["name"], "condition": d["condition"], "dataset": d["dataset"],
                  "n": d["n_images"], "embed_s_per_img": round(d["timing_s"]["embed_per_image"], 3),
                  "prompt_s_per_img": round(d["timing_s"]["prompting_per_image"], 3),
                  "total_min": round(d["timing_s"]["total"] / 60, 2), "peak_gpu_mib": d["peak_gpu_mem_mb"],
