@@ -49,11 +49,11 @@ def _write_busi(root):
 
 
 def _write_busbra(root):
-    os.makedirs(os.path.join(root, "Images")); os.makedirs(os.path.join(root, "Masks"))
+    os.makedirs(os.path.join(root, "images")); os.makedirs(os.path.join(root, "masks"))   # flat layout, as the notebook builds it (lower case: Linux is case-sensitive)
     for sid, case in (("0001-l", 1), ("0001-r", 1), ("0002-l", 2)):
-        Image.fromarray(np.full((30, 40), 100, np.uint8)).save(os.path.join(root, "Images", f"bus_{sid}.png"))
+        Image.fromarray(np.full((30, 40), 100, np.uint8)).save(os.path.join(root, "images", f"bus_{sid}.png"))
         m = np.zeros((30, 40), np.uint8); m[5:15, 5:20] = 255
-        Image.fromarray(m).save(os.path.join(root, "Masks", f"mask_{sid}.png"))
+        Image.fromarray(m).save(os.path.join(root, "masks", f"mask_{sid}.png"))
     with open(os.path.join(root, "bus_data.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["ID", "Case", "BBOX"])
         for sid, case in (("0001-l", 1), ("0001-r", 1), ("0002-l", 2)):

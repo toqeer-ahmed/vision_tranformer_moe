@@ -73,7 +73,11 @@ else:
     if not os.path.exists(REPO):
         subprocess.run(["git", "clone", "--quiet", REPO_URL, REPO], check=True)
     subprocess.run(["git", "-C", REPO, "fetch", "--quiet", "--all", "--tags"], check=False)
-    subprocess.run(["git", "-C", REPO, "checkout", "--quiet", REPO_REF], check=True)
+    # a branch name must resolve to the freshly fetched remote branch, not a stale local copy
+    remote = subprocess.run(["git", "-C", REPO, "rev-parse", "--verify", "--quiet", f"origin/{REPO_REF}"],
+                            capture_output=True, text=True).returncode == 0
+    subprocess.run(["git", "-C", REPO, "checkout", "--quiet", "--detach", f"origin/{REPO_REF}" if remote else REPO_REF],
+                   check=True)
     COMMIT = subprocess.run(["git", "-C", REPO, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
 print("code:", COMMIT)
 assert os.path.isdir(os.path.join(REPO, "sam_research")), "sam_research/ missing in this ref"
