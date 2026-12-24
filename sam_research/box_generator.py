@@ -37,7 +37,7 @@ def box_level(pred: np.ndarray, gt: np.ndarray, min_area: int = 16) -> Dict:
     }
 
 
-def write_masks(model, samples, img_size, device, out_dir, folds_of=None) -> List[Dict]:
+def write_masks(model, samples, img_size, device, out_dir, folds_of=None, num_workers=2) -> List[Dict]:
     import torch
     import torch.nn.functional as F
     from PIL import Image
@@ -45,7 +45,7 @@ def write_masks(model, samples, img_size, device, out_dir, folds_of=None) -> Lis
     from sam_research.evaluation import image_record
 
     os.makedirs(out_dir, exist_ok=True)
-    loader = make_eval_loader(samples, img_size, 16, 2)
+    loader = make_eval_loader(samples, img_size, 16, num_workers)
     recs = []
     model.eval()
     with torch.no_grad():

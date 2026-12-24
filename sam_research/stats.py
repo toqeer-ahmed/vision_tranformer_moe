@@ -25,7 +25,11 @@ EQUIV_MARGIN = 0.02
 
 def _read(path: str) -> Dict[str, Dict]:
     with open(path, newline="", encoding="utf-8") as f:
-        return {r["id"]: r for r in csv.DictReader(f)}
+        rows = list(csv.DictReader(f))
+    index = {r["id"]: r for r in rows}
+    if not index or len(index) != len(rows) or "" in index:
+        raise ValueError(f"Missing or duplicate image IDs in {path}")
+    return index
 
 
 def paired_cluster_bootstrap(diff_by_case: Dict[str, List[float]], n_boot: int = 5000, seed: int = 0) -> Dict:
@@ -74,7 +78,12 @@ def analyse(runs: str, generator: str, models=PRIMARY, folds=range(5)) -> List[D
                 raise ValueError(f"{m} fold {k}: image sets differ between SAM and generator")
             by_case: Dict[str, List[float]] = {}
             for i in s:
+                case = s[i]["patient_id"]
+                if not case.strip() or case != g[i].get("patient_id", case):
+                    raise ValueError(f"{m} fold {k}: missing or conflicting patient ID for {i}")
                 d = float(s[i]["dice"]) - float(g[i]["dice"])
+                if not np.isfinite(d):
+                    raise ValueError(f"{m} fold {k}: nonfinite paired difference for {i}")
                 by_case.setdefault(s[i]["patient_id"], []).append(d)
                 pooled.setdefault(s[i]["patient_id"], []).append(d)
             r = paired_cluster_bootstrap(by_case, seed=k)
@@ -90,8 +99,12 @@ def analyse(runs: str, generator: str, models=PRIMARY, folds=range(5)) -> List[D
                      "folds_same_sign": int(sum(1 for x in means if np.sign(x) == sign)),
                      **{f"fold{k}_diff": x for k, x in zip(folds, means)},
                      **{f"pooled_{k}": v for k, v in overall.items()}})
-    ok_rows = [r for r in rows if r["status"] == "ok"]
-    for r, a in zip(ok_rows, holm([r["pooled_p_two_sided"] for r in ok_rows])):
+    # Preserve the declared family even when weights are unavailable. Untested
+    # slots count as p=1 for adjustment only. They never receive a reported p.
+    adjusted = holm([r.get("pooled_p_two_sided", 1.0) for r in rows])
+    for r, a in zip(rows, adjusted):
+        if r["status"] != "ok":
+            continue
         r["p_holm"] = a
         r["claim_difference"] = bool(a < 0.05 and r["folds_same_sign"] >= 4)
     return rows
