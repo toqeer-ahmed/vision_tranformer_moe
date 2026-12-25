@@ -4,7 +4,7 @@
 
 Open the [Linux notebook](notebooks/Remote_GPU_SAM_Refinement.ipynb) and follow the [experiment checklist](sam_research/REMOTE_GPU_CHECKLIST.md). **Run All** downloads the four public datasets and default model weights, trains five Swin-T folds on BUSI and evaluates SAM, MedSAM and SAM 2.1 refinement on the same scans. The external cohorts are BUS-BRA, BrEaST and BUS-UCLM. The final cell verifies a private results ZIP.
 
-Use a dedicated Python 3.11 or 3.12 kernel with CUDA PyTorch 2.6+, matching torchvision, Git and internet access. No prior Kaggle files are needed. The automated grouping still requires independent review before publication.
+Use a dedicated Python 3.10, 3.11 or 3.12 kernel with CUDA PyTorch 2.6+, matching torchvision, Git and internet access. No prior Kaggle files are needed. The automated grouping still requires independent review before publication.
 
 A unified, modular, research-oriented computer vision framework written in Python and PyTorch. This framework progresses from standard Vision Transformer (ViT) classification to SegFormer-based semantic segmentation, and finally to a SegFormer model augmented with a dynamic Mixture of Experts (MoE) layer.
 

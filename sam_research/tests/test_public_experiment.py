@@ -25,6 +25,12 @@ class PublicTests(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
 
+    def test_sha256_without_newer_python_helper(self):
+        data = b"ultrasound" * 200000
+        path = self.root / "example.bin"
+        path.write_bytes(data)
+        self.assertEqual(public_data.sha256(path), hashlib.sha256(data).hexdigest())
+
     def test_training_history_checks_first_best(self):
         folder = self.root / "replacement/swin_vanilla/fold0_seed42"
         folder.mkdir(parents=True)

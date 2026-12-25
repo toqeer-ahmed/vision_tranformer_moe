@@ -9,7 +9,7 @@ A checked item records work already completed or a feature implemented here. A G
 
 ## 1. Start on the remote machine
 
-- [ ] Select a private Linux environment with Git, internet access and an NVIDIA GPU. Use Jupyter or VS Code with Python 3.11 or 3.12, CUDA-enabled PyTorch 2.6+ and matching torchvision. Check the allocation with `nvidia-smi`.
+- [ ] Select a private Linux environment with Git, internet access and an NVIDIA GPU. Use Jupyter or VS Code with Python 3.10, 3.11 or 3.12, CUDA-enabled PyTorch 2.6+ and matching torchvision. Check the allocation with `nvidia-smi`.
 - [ ] Use a dedicated kernel because setup installs packages. Allow about 25 GiB of free persistent storage as an initial estimate. Set `BASE` if the home directory is temporary or too small.
 - [ ] Read the dataset and checkpoint terms below. Confirm that local storage and private sharing of derived metrics are permitted.
 - [ ] Open the current notebook and select **Run All**. An individual copy can clone the project. In an existing checkout, update the code before launching. No dataset uploads are needed.
