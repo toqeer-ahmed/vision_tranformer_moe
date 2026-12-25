@@ -1,5 +1,6 @@
 """Strict coverage checks and an allowlisted return bundle for remote Experiment 3."""
 
+import csv
 import hashlib
 import json
 import math
@@ -117,9 +118,51 @@ def validate_side_outputs(folder, model, condition, cases, lesion_ids):
         checked_rows(folder / tag / "per_image.csv", expected)
 
 
+def training_history(root, generators):
+    """Export only numeric columns and verify first-maximum checkpoint selection."""
+    history = []
+    for gen in generators:
+        k = gen["fold"]
+        path = root / "replacement" / "swin_vanilla" / f"fold{k}_seed42" / "history.csv"
+        fields = (
+            "lr",
+            "train_seg_loss",
+            "val_img_dice_all",
+            "val_img_dice_lesion",
+            "val_empty_image_fp_rate",
+        )
+        with path.open(newline="", encoding="utf-8") as f:
+            rows = [
+                {"fold": k, "epoch": int(r["epoch"]), **{key: float(r[key]) for key in fields}}
+                for r in csv.DictReader(f)
+            ]
+        require(
+            rows and [r["epoch"] for r in rows] == list(range(1, len(rows) + 1)),
+            f"Missing or unordered training epochs in fold {k}",
+        )
+        require(all(math.isfinite(r["val_img_dice_lesion"]) for r in rows), "Nonfinite selection score")
+        best = max(rows, key=lambda r: r["val_img_dice_lesion"])["epoch"]
+        require(best == gen["best_epoch"], f"Wrong validation checkpoint in fold {k}")
+        history.extend({**r, "best_epoch": int(r["epoch"] == best)} for r in rows)
+    return history
+
+
 def finish(root, manifest, cases, busi_folds, tasks):
     """Build a fresh ZIP only after validating ALL requested rows, including controls."""
     import tempfile
+
+    from sam_research.cohort_comparison import comparison, write_comparison
+
+    comparisons, sensitivity = [], []
+    flagged = defaultdict(set)
+    if "releases" in manifest:
+        require(
+            set(cases) == set(manifest["releases"]) == {"busi", "busbra", "breast", "bus_uclm"},
+            "Missing cohort",
+        )
+        for ds, _, key in json.loads((root / "private_overlap_candidates.json").read_text()):
+            if key in cases[ds]:
+                flagged[ds].add(cases[ds][key])
 
     alias = _aliases(root)
     scores, deltas, timing = [], [], []
@@ -150,6 +193,7 @@ def finish(root, manifest, cases, busi_folds, tasks):
                     image=alias(dataset, "image", row["id"]),
                     case=alias(dataset, "case", row["patient_id"]),
                     generator_fold=row["generator_fold"],
+                    overlap_flagged_case=int(row["patient_id"] in flagged[dataset]),
                 )
                 safe.append(item)
             # Stable ordering by pseudonym, separate from source dataset order.
@@ -157,10 +201,11 @@ def finish(root, manifest, cases, busi_folds, tasks):
                 sorted(safe, key=lambda r: r["image"]), str(out / f"paired_{dataset}_{model}_{fold}.csv")
             )
 
-        for ds in DATASETS:
+        for ds in cases:
             gen = {}
+            paired = defaultdict(list)
             for k in FOLDS:
-                subset = {i: v for i, v in cases[ds].items() if ds == "busbra" or busi_folds[i] == k}
+                subset = {i: v for i, v in cases[ds].items() if ds != "busi" or busi_folds[i] == k}
                 path = generator / ds / f"fold{k}_generator_per_image.csv"
                 g = checked_rows(path, subset, dict.fromkeys(subset, k))
                 if ds == "busi":
@@ -171,24 +216,24 @@ def finish(root, manifest, cases, busi_folds, tasks):
                 require(base.keys() == cases[ds].keys(), "Incomplete generator coverage")
                 if ds == "busbra":
                     require(all(r["gt_area"] > 0 for r in base.values()), "Unexpected empty BUS-BRA target")
-                else:
+                elif manifest["mode"] == "full":
                     n = sum(r["gt_area"] > 0 for r in base.values())
-                    if manifest["mode"] == "full":
-                        require(n == 647 and len(base) == 780, "Unexpected BUSI lesion or normal count")
+                    counts = {"busi": (647, 780), "breast": (252, 256), "bus_uclm": (260, 670)}
+                    require((n, len(base)) == counts[ds], f"Unexpected {ds} lesion or normal count")
                 ids = {i for i, row in base.items() if row["gt_area"]}
                 require(lesions.setdefault(ds, ids) == ids, "Fold ground truth disagrees")
                 record(ds, "swin", fold, base)
+                paired["swin"].append((base, base))
                 variant = "margin05" if ds == "busi" else f"genfold{fold}_margin05"
                 folds = busi_folds if ds == "busi" else dict.fromkeys(base, fold)
                 for name in models:
                     path = runs / name / "predicted" / ds / variant / "per_image.csv"
                     rows = checked_rows(path, cases[ds], folds)
                     record(ds, name, fold, rows)
+                    paired[name].append((rows, base))
                     refs = {"swin": base}
-                    if name == "boxfill_ellipse":
-                        ellipse = rows
-                    elif name not in CONTROLS:
-                        refs["boxfill_ellipse"] = ellipse
+                    if name not in CONTROLS:
+                        refs.update({control: paired[control][-1][0] for control in CONTROLS})
                     for ref_name, ref in refs.items():
                         deltas.append(
                             dict(
@@ -199,6 +244,19 @@ def finish(root, manifest, cases, busi_folds, tasks):
                                 **paired_summary(rows, ref),
                             )
                         )
+
+            if "releases" in manifest:
+                for method, pairs in paired.items():
+                    full = manifest["mode"] == "full"
+                    comparisons.append(comparison(ds, method, pairs, full))
+                    if flagged[ds] and full:
+                        sensitivity.append(comparison(ds, method, pairs, full, flagged[ds]))
+        if comparisons:
+            write_comparison(out, manifest, comparisons, sensitivity)
+            if manifest["source"] == "retrained" and "generators" in manifest:
+                report.write_rows(
+                    training_history(root, manifest["generators"]), str(out / "training_history.csv")
+                )
 
         for model, condition, ds in tasks:
             folder = runs / model / condition / ds
@@ -221,7 +279,7 @@ def finish(root, manifest, cases, busi_folds, tasks):
         details.mkdir(exist_ok=True)
         report.collect(str(runs), str(details))
         for prefix, cond in (("exp1_oracle", "oracle"), ("exp2_automatic", "auto")):
-            for ds in DATASETS:
+            for ds in cases:
                 if any(c == cond and d == ds for _, c, d in tasks):
                     path = details / f"{prefix}_{ds}.csv"
                     (out / path.name).write_bytes(path.read_bytes())
@@ -235,6 +293,9 @@ def finish(root, manifest, cases, busi_folds, tasks):
             require(done == set(manifest["models"]), "Missing or unexpected primary analysis arm")
             write_json(out / "primary_exp3_vs_generator.json", result)
         write_json(out / "manifest.json", manifest)
+        if comparisons:
+            hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.iterdir())}
+            write_json(out / "checksums.json", hashes)
         archive = root / f"RETURN_{manifest['mode']}_{manifest['source']}.zip"
         staged = archive.with_suffix(".partial")
         with zipfile.ZipFile(staged, "w", zipfile.ZIP_DEFLATED) as z:

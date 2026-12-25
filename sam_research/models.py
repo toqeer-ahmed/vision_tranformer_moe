@@ -91,7 +91,12 @@ class MedSAM(SegModel):
         import torch
         from segment_anything import sam_model_registry
         self.torch = torch
-        self.model = sam_model_registry["vit_b"](checkpoint=cfg["checkpoint"]).to(device).eval()
+        # The archived MedSAM tensors carry CUDA device tags. Remap first so the
+        # GPU allocation follows the selected device, even on single-GPU jobs.
+        model = sam_model_registry["vit_b"](checkpoint=None)
+        weights = torch.load(cfg["checkpoint"], map_location="cpu", weights_only=True)
+        model.load_state_dict(weights, strict=True)
+        self.model = model.to(device).eval()
         self.embed = None
 
     @staticmethod

@@ -140,7 +140,7 @@ def run(args) -> Dict:
                     n_prompts_total += len(boxes)
         elif cond == "predicted":
             # BUSI: the generator of the image's own test fold (never trained on it).
-            # BUS-BRA: all five fold generators, one variant each, on one image embedding.
+            # External cohorts: all five fold generators, one variant each, on one image embedding.
             gen_folds = [extra["fold"]] if args.dataset == "busi" else list(range(5))
             for gk in gen_folds:
                 pm = load_pred_mask(os.path.join(args.pred_mask_dir, f"fold{gk}"), item.sample_id, hw)
@@ -199,7 +199,7 @@ def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--model_cfg", required=True)
     p.add_argument("--condition", required=True, choices=["oracle", "auto", "predicted"])
-    p.add_argument("--dataset", required=True, choices=["busi", "busbra", "external"])
+    p.add_argument("--dataset", required=True, choices=["busi", "busbra", "breast", "bus_uclm", "external"])
     p.add_argument("--data_dir", required=True)
     p.add_argument("--out", default="outputs/sam_research")
     p.add_argument("--split_file", default=None)
@@ -208,6 +208,7 @@ def main(argv=None):
     p.add_argument("--text_prompts", nargs="*", default=None)
     p.add_argument("--limit", type=int, default=0)
     p.add_argument("--no_masks", action="store_true")
+    p.add_argument("--quiet_summary", action="store_true")
     p.add_argument("--progress", type=int, default=100)
     a = p.parse_args(argv)
     if a.condition == "predicted" and not a.pred_mask_dir:
@@ -215,6 +216,9 @@ def main(argv=None):
     if a.condition == "predicted" and a.dataset == "busi" and not a.split_file:
         p.error("--split_file is required for predicted/busi (each image uses its own test-fold generator)")
     meta = run(a)
+    if a.quiet_summary:
+        print(f"Finished {a.dataset} in {meta['timing_s']['total']} seconds", flush=True)
+        return
     print(json.dumps({"timing_s": meta["timing_s"], "peak_gpu_mem_mb": meta["peak_gpu_mem_mb"],
                       "summaries": meta["summaries"]}, indent=1, default=str))
 

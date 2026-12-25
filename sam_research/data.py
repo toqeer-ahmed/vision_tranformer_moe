@@ -44,7 +44,7 @@ class SegDataset:
         self.name = name
         self.data_dir = data_dir
         samples = discover_samples(data_dir)
-        self.cases = busbra_cases(data_dir) if name.lower().startswith("busbra") else {}
+        self.cases = busbra_cases(data_dir) if name.lower().startswith("busbra") or name == "bus_uclm" else {}
         if ids is not None:
             by_id = {s.sample_id: s for s in samples}
             missing = [i for i in ids if i not in by_id]

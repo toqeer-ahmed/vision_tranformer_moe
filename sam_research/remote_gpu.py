@@ -4,6 +4,7 @@ import argparse
 import csv
 import gc
 import hashlib
+import http.client
 import importlib.metadata as packages
 import json
 import shutil
@@ -12,6 +13,7 @@ import sys
 import tempfile
 import time
 import urllib.request
+import zipfile
 from pathlib import Path
 
 import torch
@@ -126,6 +128,60 @@ def datasets(busi, busbra, layout, smoke):
     return {"busi": samples, "busbra": external}, cases, folds, fingerprint
 
 
+MEDSAM_SHA = "34b34b78c1d18cb8c6bf84cf9c00e135d6d6c965699f3c0e31ef1bc9dcb5be74"
+MEDSAM_URL = "https://zenodo.org/records/10689643/files/medsam_vit_b.pth?download=1"
+MEDSAM_MIRROR = "https://api.kaggle.com/v1/datasets/download/vinuchandrang/medsam-weights"
+
+
+def fetch_weights(model, urls, dest, expected_sha):
+    # Checkpoint bytes must match before torch or a model library can see the path.
+    errors = []
+    for url in urls:
+        print("Fetching weights:", model, url, flush=True)
+        try:
+            with tempfile.TemporaryDirectory(dir=dest.parent) as folder:
+                tmp = Path(folder) / "download"
+                with urllib.request.urlopen(url, timeout=150) as stream, tmp.open("wb") as f:
+                    require(stream.geturl().startswith("https://"), "Insecure redirect")
+                    for block in iter(lambda: stream.read(2**20), b""):
+                        require(f.tell() + len(block) < 3 * 2**30, "Oversized download")
+                        f.write(block)
+                if url == MEDSAM_MIRROR:
+                    member = "medsam_vit_b.pth"
+                    with zipfile.ZipFile(tmp) as z:
+                        require(z.getinfo(member).file_size == 375049145, "Unexpected MedSAM mirror")
+                        with z.open(member) as src, (Path(folder) / member).open("wb") as out:
+                            shutil.copyfileobj(src, out)
+                    tmp = Path(folder) / member
+                require(digest(tmp) == expected_sha, "Checkpoint SHA-256 mismatch")
+                tmp.replace(dest)
+                return
+        except (OSError, http.client.HTTPException, ValueError, zipfile.BadZipFile, KeyError) as e:
+            errors.append(str(e))
+    raise RuntimeError(f"Cannot obtain verified weights for {model}. Check access and rerun. {errors}")
+
+
+SWIN_REVISION = "d00d478bfaf1f417d34a1186673ad4b4be264c51"
+SWIN_FILES = {
+    "config.json": "b99b2d1d80b05ff592979047b4a34fb459dd53b82c8036bae1c2a9d1ea2c5ed3",
+    "model.safetensors": "a941acf68a76b365d67738d6c6dce4f0db3ea5224b7cff856d3f8f3753502d29",
+}
+
+
+def swin_init(cache, download):
+    target = cache / "swin-t"
+    target.mkdir(exist_ok=True)
+    base = "https://huggingface.co/microsoft/swin-tiny-patch4-window7-224/resolve/"
+    for name, checksum in SWIN_FILES.items():
+        dest = target / name
+        if not dest.exists() and download:
+            fetch_weights(
+                "swin", [base + rev + "/" + name for rev in (SWIN_REVISION, "main")], dest, checksum
+            )
+        require(dest.is_file() and digest(dest) == checksum, f"Missing or changed Swin file: {dest}")
+    return target
+
+
 def config_for(model, cache, download):
     cfg = yaml.safe_load((CFG / (model + ".yaml")).read_text())
     require(cfg["name"] == model, "Unexpected model config")
@@ -133,26 +189,21 @@ def config_for(model, cache, download):
         return cfg, None
     pilot = json.loads((PILOT / "checkpoints.json").read_text()).get(model)
     dest = cache / (Path(cfg["checkpoint"]).name if cfg["checkpoint"] else "sam3.pt")
-    if not dest.exists() and download and pilot:
+    expected, urls = None, []
+    if model == "medsam_vit_b":
+        cfg["checkpoint_url"] = MEDSAM_URL
+        expected, urls = MEDSAM_SHA, [MEDSAM_URL, MEDSAM_MIRROR]
+    elif pilot:
         require(cfg["checkpoint_url"].startswith("https://dl.fbaipublicfiles.com/"), "Unofficial URL")
-        print("Fetching public weights:", dest.name, flush=True)
-        with tempfile.NamedTemporaryFile(dir=cache, delete=False) as f:
-            tmp = Path(f.name)
-            try:
-                with urllib.request.urlopen(cfg["checkpoint_url"], timeout=90) as stream:
-                    shutil.copyfileobj(stream, f)
-                f.flush()
-                require(digest(tmp) == pilot["sha256"], f"Download checksum failed for {model}")
-                tmp.replace(dest)
-            finally:
-                tmp.unlink(missing_ok=True)
+        expected, urls = pilot["sha256"], [cfg["checkpoint_url"]] * 2
+    if not dest.exists() and download and urls:
+        fetch_weights(model, urls, dest, expected)
     require(
-        dest.is_file(),
-        f"Missing {dest}. Supply official weights or remove the optional arm before starting.",
+        dest.is_file(), f"Missing {dest}. Supply official weights or remove the optional arm before starting."
     )
     sha = digest(dest)
-    if pilot:
-        require(sha == pilot["sha256"], f"{model} differs from pilot weights")
+    if expected:
+        require(sha == expected, f"{model} differs from pinned weights")
     cfg["checkpoint"] = str(dest)
     return cfg, sha
 
@@ -172,7 +223,7 @@ def recovered_folders(parent):
     return found
 
 
-def validate_fold(folder, k, smoke=False):
+def validate_fold(folder, k, smoke=False, split=None):
     cfg = yaml.safe_load((folder / "config_resolved.yaml").read_text())
     require(
         cfg["run"]["fold"] == k
@@ -186,7 +237,7 @@ def validate_fold(folder, k, smoke=False):
     meta = json.loads(meta_path.read_text()) if meta_path.is_file() else None
     if meta is not None:
         require(
-            meta["split_sha256"] == SPLIT_SHA
+            meta["split_sha256"] == (digest(split) if split else SPLIT_SHA)
             and meta["fold"] == k
             and meta["seed"] == 42
             and meta["architecture"] == "swin_vanilla"
@@ -196,15 +247,15 @@ def validate_fold(folder, k, smoke=False):
     return cfg, meta
 
 
-def train_replacement(root, busi, k, smoke, pretrained):
+def train_replacement(root, busi, k, smoke, pretrained, split=None):
     """Use a seeded, single-process augmentation stream without editing frozen v2.1."""
     out = root / "replacement"
     fold = out / "swin_vanilla" / f"fold{k}_seed42"
     if (fold / "run_metadata.json").exists():
-        validate_fold(fold, k, smoke)
+        validate_fold(fold, k, smoke, split)
         return fold
     cfg = train.load_config(str(BASE))
-    cfg["data"].update(busi_dir=str(busi), split_file=str(SPLIT))
+    cfg["data"].update(busi_dir=str(busi), split_file=str(split or SPLIT))
     cfg["external"] = []  # external predictions come from the reloaded generator below
     cfg["training"]["num_workers"] = 0
     if pretrained:
@@ -224,8 +275,8 @@ def train_replacement(root, busi, k, smoke, pretrained):
     return fold
 
 
-def generate(root, folder, k, samples, cases, folds, device, smoke_train):
-    cfg, meta = validate_fold(folder, k, smoke_train)
+def generate(root, folder, k, samples, cases, folds, device, smoke_train, split=None):
+    cfg, meta = validate_fold(folder, k, smoke_train, split)
     ckpt = folder / "best_model.pth"
     state = torch.load(ckpt, map_location="cpu", weights_only=True)
     require(state["selection_metric"] == "img_dice_lesion", "Wrong checkpoint selection metric")
@@ -248,17 +299,15 @@ def generate(root, folder, k, samples, cases, folds, device, smoke_train):
     start = time.perf_counter()
     if device.type == "cuda":
         torch.cuda.reset_peak_memory_stats()
-    for ds in DATASETS:
-        subset = [s for s in samples[ds] if ds == "busbra" or folds[s.sample_id] == k]
+    for ds in samples:
+        subset = [s for s in samples[ds] if ds != "busi" or folds[s.sample_id] == k]
         target = root / "generator" / ds
-        rows = box_generator.write_masks(
-            model, subset, 224, device, str(target / f"fold{k}"), num_workers=0
-        )
+        rows = box_generator.write_masks(model, subset, 224, device, str(target / f"fold{k}"), num_workers=0)
         for row in rows:
             row.update(patient_id=cases[ds][row["id"]], generator_fold=k)
         box_generator.save_csv(rows, target / f"fold{k}_generator_per_image.csv")
         previous = folder / ("busi_test_per_image.csv" if ds == "busi" else "busbra_per_image.csv")
-        if previous.exists() and not smoke_train:
+        if ds in DATASETS and previous.exists() and not smoke_train:
             with previous.open(newline="", encoding="utf-8") as f:
                 old = list(csv.DictReader(f))
             lookup = {r["id"]: float(r["dice"]) for r in old}
@@ -272,9 +321,9 @@ def generate(root, folder, k, samples, cases, folds, device, smoke_train):
     return info
 
 
-def tasks_for(models, oracle, automatic):
+def tasks_for(models, oracle, automatic, cohorts=DATASETS):
     for model in (*CONTROLS, *models):
-        for ds in DATASETS:
+        for ds in cohorts:
             yield model, "predicted", ds
             if oracle:
                 yield model, "oracle", ds
@@ -282,7 +331,7 @@ def tasks_for(models, oracle, automatic):
                 yield model, "auto", ds
 
 
-def run_task(root, dirs, task, save_masks):
+def run_task(root, dirs, task, save_masks, split=None):
     name, cond, ds = task
     out = root / "runs"
     folder = out / name / cond / ds
@@ -313,11 +362,12 @@ def run_task(root, dirs, task, save_masks):
         "--data_dir",
         str(dirs[ds]),
         "--split_file",
-        str(SPLIT),
+        str(split or SPLIT),
         "--out",
         str(out),
         "--ids_file",
         str(root / (ds + ".txt")),
+        "--quiet_summary",
         "--progress",
         "100",
     ]
@@ -361,25 +411,66 @@ def signature():
         ("protocol_v2", "*.py"),
         ("sam_research", "*.py"),
         ("sam_research/configs/models", "*.yaml"),
+        ("sam_research/configs", "busi_screened_folds.json"),
     ):
         files.extend(sorted((REPO / path).glob(pattern)))
     return files_digest(files)
 
 
+def public_inputs(cache, work, root, smoke, recovered, online):
+    from sam_research.public_data import prepare
+    from sam_research.public_split import screen
+
+    dirs, releases, extra = prepare(cache, work, online)
+    layout = work / "busbra"
+    samples, cases, folds, fingerprint = datasets(dirs["busi"], dirs["busbra"], layout, False)
+    dirs["busbra"] = layout
+    for ds, (lookup, _) in extra.items():
+        samples[ds] = discover_samples(dirs[ds])
+        cases[ds] = lookup
+        require({s.sample_id for s in samples[ds]} == lookup.keys(), f"Bad pairing for {ds}")
+    print("Screening scan overlap before training", flush=True)
+    screened, notes = screen(samples, root, recovered)
+    split = screened or SPLIT
+    if screened:
+        folds = {i: f["fold"] for f in load_split(screened)["folds"] for i in f["test"]}
+    if smoke:
+        samples["busi"] = [
+            next(s for s in samples["busi"] if folds[s.sample_id] == k and s.label == label)
+            for k in FOLDS
+            for label in ("benign", "malignant", "normal")
+        ]
+        samples["busbra"] = samples["busbra"][::375]
+        for ds, (_, normals) in extra.items():
+            scans = samples[ds]
+            samples[ds] = [s for s in scans if s.sample_id not in normals][:3] + [
+                s for s in scans if s.sample_id in normals
+            ][:2]
+        for ds, scans in samples.items():
+            cases[ds] = {s.sample_id: cases[ds][s.sample_id] for s in scans}
+    for ds in samples:
+        releases[ds]["evaluation_images"] = len(cases[ds])
+        if ds != "busi":
+            releases[ds]["evaluation_cases"] = len(set(cases[ds].values()))
+    return dirs, samples, cases, folds, fingerprint, split, {"releases": releases, "screen": notes}
+
+
 def run(args, device):
     require(
-        args.models
-        and set(args.models) <= set(stats.PRIMARY)
-        and len(set(args.models)) == len(args.models),
+        args.models and set(args.models) <= set(stats.PRIMARY) and len(set(args.models)) == len(args.models),
         "Select at least one unique primary SAM arm",
     )
+    from copy import copy
+
+    args = copy(args)
     smoke = args.mode == "smoke"
     train.set_seed(42)  # Set cuDNN flags before building the resume identity, even on the first call.
     recovered = recovered_folders(args.swin) if args.swin else None
     source = "recovered" if recovered else "retrained"
     require(not args.pretrained or not recovered, "Supply SWIN_INIT only for replacement training")
     root = args.output / f"{args.mode}_{source}"
-    for path in (args.busi, args.busbra):
+    public = getattr(args, "public_cache", None)
+    for path in () if public else (args.busi, args.busbra):
         require(path.is_dir(), f"Missing dataset directory {path}")
         require(not root.is_relative_to(path), "Output must be outside both source datasets")
     require(root != REPO and not REPO.is_relative_to(root), "Select a separate output folder")
@@ -393,14 +484,20 @@ def run(args, device):
         for k, folder in enumerate(recovered):
             validate_fold(folder, k)
     with tempfile.TemporaryDirectory(dir=root) as tmp:
-        layout = Path(tmp) / "busbra"
-        samples, cases, folds, fingerprint = datasets(args.busi, args.busbra, layout, smoke)
-        print(
-            "Verified frozen BUSI and BUS-BRA. Running", {d: len(v) for d, v in cases.items()}, flush=True
-        )
-        dirs = {"busi": args.busi, "busbra": layout}
-        task_list = list(tasks_for(args.models, args.oracle, args.automatic))
+        if public:
+            dirs, samples, cases, folds, fingerprint, split, cohort_info = public_inputs(
+                public, Path(tmp), root, smoke, bool(recovered), args.download
+            )
+        else:
+            samples, cases, folds, fingerprint = datasets(args.busi, args.busbra, Path(tmp) / "busbra", smoke)
+            dirs = {"busi": args.busi, "busbra": Path(tmp) / "busbra"}
+            split, cohort_info = SPLIT, {}
+        print("Verified evaluation sets", {d: len(v) for d, v in cases.items()}, flush=True)
+        task_list = list(tasks_for(args.models, args.oracle, args.automatic, tuple(cases)))
         configs, weights = {}, {}
+        if public and not recovered and not args.pretrained:
+            args.pretrained = swin_init(args.weights, args.download)
+            cohort_info["swin_revision"] = SWIN_REVISION
         for name in (*CONTROLS, *args.models):
             configs[name], weights[name] = config_for(name, args.weights, args.download)
         if recovered:
@@ -420,9 +517,11 @@ def run(args, device):
             "oracle": args.oracle,
             "automatic": args.automatic,
             "save_masks": args.save_masks,
-            "split_sha256": SPLIT_SHA,
+            "split_sha256": digest(split),
+            "split_policy": "screened BUSI, pending human review" if split != SPLIT else "historical BUSI v1",
+            **cohort_info,
             "data_sha256": fingerprint,
-            "cases_sha256": digest(layout / "bus_data.csv"),
+            "cases_sha256": digest(dirs["busbra"] / "bus_data.csv"),
             "code_sha256": signature(),
             "package_versions": versions(),
             "weights": weights,
@@ -432,7 +531,11 @@ def run(args, device):
             "unavailable": [x for x in stats.PRIMARY if x not in args.models],
             "scope": "SMOKE ONLY"
             if smoke
-            else "development-external, frozen BUSI v1 with known near copies",
+            else (
+                "BUSI grouped development, BUS-BRA historical, BrEaST and BUS-UCLM external"
+                if split != SPLIT
+                else "development-external, frozen BUSI v1 with known near copies"
+            ),
             "margin_fraction": 0.05,
             "min_component_pixels": 16,
             "holm_family_size": 4,
@@ -451,7 +554,7 @@ def run(args, device):
                 "Missing plan in a used directory",
             )
             write_json(lock, identity)
-        for ds in DATASETS:
+        for ds in cases:
             (root / f"{ds}.txt").write_text("\n".join(cases[ds]) + "\n", encoding="utf-8")
         for name, cfg in configs.items():
             (root / f"{name}.yaml").write_text(yaml.safe_dump(cfg), encoding="utf-8")
@@ -459,7 +562,9 @@ def run(args, device):
         manifest = dict(identity, git_commit=git["commit"], dirty=git["dirty"], generators=[])
         for k in FOLDS:
             folder = (
-                recovered[k] if recovered else train_replacement(root, args.busi, k, smoke, args.pretrained)
+                recovered[k]
+                if recovered
+                else train_replacement(root, dirs["busi"], k, smoke, args.pretrained, split)
             )
             marker = root / f"generated_fold{k}.json"
             if marker.exists():
@@ -470,7 +575,9 @@ def run(args, device):
                 )
             else:
                 print(f"Generating masks for fold {k} / 4", flush=True)
-                info = generate(root, folder, k, samples, cases, folds, device, smoke and not recovered)
+                info = generate(
+                    root, folder, k, samples, cases, folds, device, smoke and not recovered, split
+                )
                 write_json(marker, info)
             manifest["generators"].append(info)
             gc.collect()
@@ -478,23 +585,27 @@ def run(args, device):
 
         for n, task in enumerate(task_list, 1):
             print(f"Task {n}/{len(task_list)}", *task, flush=True)
-            run_task(root, dirs, task, args.save_masks)
+            run_task(root, dirs, task, args.save_masks, split)
         return finish(root, manifest, cases, folds, task_list)
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    for name in ("busi", "busbra", "weights", "output", "swin", "pretrained"):
+    for name in ("busi", "busbra", "weights", "output", "swin", "pretrained", "public_cache"):
         p.add_argument(
             "--" + name,
             type=lambda s: Path(s).expanduser().resolve(),
-            required=name not in ("swin", "pretrained"),
+            required=name in ("weights", "output"),
         )
     p.add_argument("--mode", choices=["smoke", "full"], required=True)
     p.add_argument("--models", nargs="+", choices=stats.PRIMARY, required=True)
     for flag in ("download", "save_masks", "automatic", "oracle", "retrain"):
         p.add_argument("--" + flag, action="store_true")
     args = p.parse_args()
+    if args.public_cache:
+        require(not args.busi and not args.busbra, "Choose public cache or local data")
+    else:
+        require(args.busi and args.busbra, "Set --public_cache or both --busi and --busbra")
     require(bool(args.swin) != args.retrain, "Choose --swin <five-fold folder> OR --retrain")
     require(torch.cuda.is_available(), "This entry point needs a CUDA-enabled PyTorch environment")
     print("GPU:", torch.cuda.get_device_name(0), flush=True)
