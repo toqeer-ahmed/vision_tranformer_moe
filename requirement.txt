@@ -1,0 +1,52 @@
+# Breast ultrasound segmentation | Remote_GPU_SAM_Refinement.ipynb
+# Linux x86-64, Python 3.11 or 3.12, NVIDIA GPU.
+# Run in your activated virtual environment from the directory containing this file.
+#   python -m pip install --upgrade pip "setuptools>=75,<81" wheel packaging
+#   SAM2_BUILD_CUDA=0 python -m pip install --no-build-isolation -r requirement.txt
+#   python -m pip check
+#   python -c "import torch, torchvision; print(torch.__version__, torch.cuda.is_available())"
+# Choose this environment as the notebook kernel and set INSTALL = False.
+# Leave DOWNLOAD_PUBLIC = True on first use for the four datasets and weights.
+#
+# Matching CUDA PyTorch and torchvision builds already installed are reused.
+# If your server requires a specific CUDA wheel, install the compatible pair first.
+# SAM2_BUILD_CUDA=0 skips the optional custom extension. Torch still runs on the GPU.
+
+# Training and image processing
+torch>=2.6
+torchvision>=0.21
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+albumentations==2.0.8
+transformers==4.57.3
+pillow>=10.4
+PyYAML>=6.0
+tqdm>=4.66.1
+
+# Evaluation and analysis
+pandas>=2.2,<3
+scikit-learn==1.8.0
+scikit-image>=0.24,<0.27
+scipy>=1.13,<1.18
+matplotlib>=3.9,<4
+
+# The same source revisions used by the notebook. MedSAM uses the SAM ViT-B code.
+pycocotools>=2.0.8
+hydra-core==1.3.2
+iopath==0.1.10
+segment-anything @ https://codeload.github.com/facebookresearch/segment-anything/zip/dca509fe793f601edb92606367a655c15ac00fdf
+SAM-2 @ https://codeload.github.com/facebookresearch/sam2/zip/2b90b9f5ceec907a1c18123530e92e794ad901a4
+
+# JupyterLab and the VS Code notebook kernel
+ipykernel>=6.29,<8
+jupyterlab>=4.2,<5
+
+# Additional project training and logging utilities
+timm>=1.0.17,<2
+torchmetrics>=1.5,<2
+tensorboard>=2.17,<3
+
+# Build tools for the pinned SAM implementations
+setuptools>=75,<81
+wheel
+packaging
