@@ -1,0 +1,257 @@
+{
+  "mode": "full",
+  "source": "retrained",
+  "models": [
+    "sam_vit_h",
+    "medsam_vit_b",
+    "sam2.1_hiera_large"
+  ],
+  "oracle": true,
+  "automatic": false,
+  "save_masks": false,
+  "split_sha256": "ce6096946bf1721a806fa9445d91bc62bfee22361a5e6b93082bbbbc4da76561",
+  "split_policy": "screened BUSI, pending human review",
+  "releases": {
+    "busi": {
+      "url": "https://api.kaggle.com/v1/datasets/download/aryashah2k/breast-ultrasound-images-dataset",
+      "article_doi": "10.1016/j.dib.2019.104863",
+      "zip_sha256": "7fffc86a517934da55021f66641d81383058d26a30adb0ffab3780ca7e52d57d",
+      "files_sha256": "4ed3b0ed11faafe88a14356e80adff9c792da118627711ecf0380c7fbbcd792d",
+      "evaluation_images": 780
+    },
+    "busbra": {
+      "url": "https://zenodo.org/records/8231412/files/BUSBRA.zip?download=1",
+      "article_doi": "10.1002/mp.16812",
+      "zip_sha256": "ba3e6ed19cc37c682d8d39e25435bbf8a555a12cb7e641b5f2117685c95580ff",
+      "files_sha256": "7121668a9095dec7250a608a0b84faf22199b6509c24c558b4b1b582346fbeb3",
+      "evaluation_images": 1875,
+      "evaluation_cases": 1064
+    },
+    "breast": {
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/BrEaST-Lesions_USG-images_and_masks-Dec-15-2023.zip",
+      "article_doi": "10.1038/s41597-024-02984-z",
+      "zip_sha256": "c32e49cdfa54042e065582d0cb35978b5fc5e5b5e461b33bf773fb50cfdad355",
+      "files_sha256": "f177be32d640f409d55d00e2b6896f5317397991f6da128f43d72678e1b9af4b",
+      "evaluation_images": 256,
+      "evaluation_cases": 256
+    },
+    "bus_uclm": {
+      "url": "https://api.kaggle.com/v1/datasets/download/orvile/bus-uclm-breast-ultrasound-dataset",
+      "article_doi": "10.1038/s41597-025-04562-3",
+      "zip_sha256": "88ac46278b72477a55aafe7814ba5475c0e01c51df1a996958e58c4f55f7459b",
+      "files_sha256": "26060b8ba8324320e2ed9c23fcfa3f0602d03a86229373560c1bf9eeaa26eaef",
+      "released": 683,
+      "retained": 670,
+      "excluded": 13,
+      "excluded_cases": 1,
+      "reason": "Image and mask dimensions disagree (4 lesion, 9 normal)",
+      "evaluation_images": 670,
+      "evaluation_cases": 37
+    }
+  },
+  "screen": {
+    "rule": "dHash <= 6 OR Pearson r >= 0.98 on 64x64 grayscale",
+    "busi_pairs": 207,
+    "busi_groups": 606,
+    "busi_mixed_label_groups": 8,
+    "largest_group": 5,
+    "human_review": false,
+    "source_external_candidate_pairs": {
+      "busbra": 0,
+      "breast": 0,
+      "bus_uclm": 2
+    },
+    "source_external_identical_pixels": {
+      "busbra": 0,
+      "breast": 0,
+      "bus_uclm": 0
+    },
+    "fold_sizes": [
+      [
+        545,
+        79,
+        156
+      ],
+      [
+        546,
+        78,
+        156
+      ],
+      [
+        546,
+        78,
+        156
+      ],
+      [
+        546,
+        78,
+        156
+      ],
+      [
+        546,
+        78,
+        156
+      ]
+    ]
+  },
+  "swin_revision": "d00d478bfaf1f417d34a1186673ad4b4be264c51",
+  "data_sha256": "bf0495d014924ded2c05d00fcdc528db56465169b0209a6136d10a4d66cdc222",
+  "cases_sha256": "f218d0f10b0aeeb14ff4b2cfed8631b2f4a7cf608e564548b35bddd55f3aafb3",
+  "code_sha256": "1eda500f86517c1c2a2856cfdb08610f92f44605409f2ae84c6ef3a7789b56d9",
+  "package_versions": {
+    "segment-anything": [
+      "1.0",
+      null
+    ],
+    "SAM-2": [
+      "1.0",
+      null
+    ],
+    "albumentations": [
+      "2.0.8",
+      null
+    ],
+    "torch": [
+      "2.14.1",
+      null
+    ],
+    "torchvision": [
+      "0.29.2",
+      null
+    ],
+    "transformers": [
+      "4.57.3",
+      null
+    ],
+    "scipy": [
+      "1.15.3",
+      null
+    ],
+    "numpy": [
+      "1.26.4",
+      null
+    ],
+    "scikit-image": [
+      "0.25.2",
+      null
+    ],
+    "pandas": [
+      "2.3.3",
+      null
+    ],
+    "scikit-learn": [
+      "1.7.2",
+      null
+    ],
+    "pillow": [
+      "12.3.0",
+      null
+    ]
+  },
+  "weights": {
+    "boxfill_box": null,
+    "boxfill_ellipse": null,
+    "sam_vit_h": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+    "medsam_vit_b": "34b34b78c1d18cb8c6bf84cf9c00e135d6d6c965699f3c0e31ef1bc9dcb5be74",
+    "sam2.1_hiera_large": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318",
+    "swin_initial": "5ba3eeb499c17c548bfa024a89e087b9ab229401afc78049e12b01ad0070066e"
+  },
+  "environment": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-76060800daily20240311-generic-x86_64-with-glibc2.35",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.2+cu132",
+    "transformers": "4.57.3",
+    "albumentations": "2.0.8",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "sklearn": "1.7.2",
+    "PIL": "12.3.0",
+    "cuda_available": true,
+    "gpu": "NVIDIA RTX A2000 12GB",
+    "cudnn_deterministic": true
+  },
+  "cuda_runtime": "13.0",
+  "seed": 42,
+  "unavailable": [
+    "sam3"
+  ],
+  "scope": "BUSI grouped development, BUS-BRA historical, BrEaST and BUS-UCLM external",
+  "margin_fraction": 0.05,
+  "min_component_pixels": 16,
+  "holm_family_size": 4,
+  "git_commit": "867ebab451071abd9c30cdc6d5d2a176fa7bb16d",
+  "dirty": true,
+  "generators": [
+    {
+      "fold": 0,
+      "checkpoint_sha256": "af446f0bf45c0dafbd02bb36b7d02d42db19721e866c1d53a61b60fc25ce1a2b",
+      "best_epoch": 14,
+      "config_sha256": "e756e40f03c3c78634c63d537b2ebff06714e0cd5b8ce71261c6d45c702759d7",
+      "metadata_checked": true,
+      "training_commit": "867ebab451071abd9c30cdc6d5d2a176fa7bb16d",
+      "training_seconds": 282.6,
+      "archived_csv_delta": {
+        "busi": 0.0
+      },
+      "generation_seconds": 74.54789333899998,
+      "peak_allocated_mb": 362.451171875
+    },
+    {
+      "fold": 1,
+      "checkpoint_sha256": "660995810092b602b5b785aadf4253bf1e427d63b2d6e34110badd4cc92189ae",
+      "best_epoch": 22,
+      "config_sha256": "42c915963531da10a1709dacdc08708dd8434c8dd721e9619dddab50592c1e58",
+      "metadata_checked": true,
+      "training_commit": "867ebab451071abd9c30cdc6d5d2a176fa7bb16d",
+      "training_seconds": 361.3,
+      "archived_csv_delta": {
+        "busi": 0.0
+      },
+      "generation_seconds": 74.77920848800022,
+      "peak_allocated_mb": 362.544921875
+    },
+    {
+      "fold": 2,
+      "checkpoint_sha256": "69f8a04627ac7c86e5ecfc4165b430bce00f854a6ba48cc98a5bfe6bbb9bd1f7",
+      "best_epoch": 30,
+      "config_sha256": "916368c4515824b5d399cd0a02e7bf319e849eb6f6577bd86de4455a2e02046e",
+      "metadata_checked": true,
+      "training_commit": "867ebab451071abd9c30cdc6d5d2a176fa7bb16d",
+      "training_seconds": 444.9,
+      "archived_csv_delta": {
+        "busi": 0.0
+      },
+      "generation_seconds": 73.58954438600085,
+      "peak_allocated_mb": 362.607421875
+    },
+    {
+      "fold": 3,
+      "checkpoint_sha256": "f13c355185961fad5c7f05c5f6800031a5167ca75affdb4a84c5e01102ae608e",
+      "best_epoch": 22,
+      "config_sha256": "9f8b89a2c3b17c66e71c66ef4a54631437af33edf757e54ca4cd13ce94050c28",
+      "metadata_checked": true,
+      "training_commit": "867ebab451071abd9c30cdc6d5d2a176fa7bb16d",
+      "training_seconds": 362.9,
+      "archived_csv_delta": {
+        "busi": 0.0
+      },
+      "generation_seconds": 74.1909495939999,
+      "peak_allocated_mb": 362.607421875
+    },
+    {
+      "fold": 4,
+      "checkpoint_sha256": "abdac417f6cfc510e5da99ac8e7cf9aea8c386dc9e8caf94258f7a78414b68bb",
+      "best_epoch": 30,
+      "config_sha256": "35f71af3e22f043f179da4970a22f24809536c9b99d2db1dbbe202baad55f91d",
+      "metadata_checked": true,
+      "training_commit": "867ebab451071abd9c30cdc6d5d2a176fa7bb16d",
+      "training_seconds": 451.7,
+      "archived_csv_delta": {
+        "busi": 0.0
+      },
+      "generation_seconds": 72.13772873700054,
+      "peak_allocated_mb": 362.544921875
+    }
+  ]
+}
