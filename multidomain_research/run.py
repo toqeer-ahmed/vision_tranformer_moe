@@ -22,7 +22,7 @@ from PIL import __version__ as pillow_version
 from selective_research.run import dump,digest,csv_out
 from selective_research.policy import require
 from .development import (verify_archive,load_inputs,candidates,develop,SELECTIVE_SHA,RELIABILITY_SHA,RUNS)
-from .datasets import fetch,convert_oasbud,load_authorized,MD5,CONVERSION
+from .datasets import fetch,convert_oasbud,load_authorized,MD5,CONVERSION,GROUPING
 
 REPO=Path(__file__).resolve().parents[1]
 def code_hash():
@@ -49,12 +49,14 @@ def main():
         p.add_argument("--"+n,type=Path,required=True)
     p.add_argument("--authorized-manifest",type=Path,default=None,
                    help="Optional separate approved, independent normal-inclusive cohort. See manifest instructions.")
+    p.add_argument("--previous-policy-seal",type=Path,default=None,
+                   help="Optional v1 policy seal; must match the recalibrated policy before OASBUD scoring.")
     p.add_argument("--download",action="store_true")
     p.add_argument("--accept-oasbud-research-license",action="store_true",
                    help="Confirm non-commercial research usage under author release CC BY-NC 4.0 license")
     p.add_argument("--batch-size",type=int,default=8)
     a=p.parse_args()
-    for n in ("selective_archive","reliability_archive","prior","cache","weights","output","authorized_manifest"):
+    for n in ("selective_archive","reliability_archive","prior","cache","weights","output","authorized_manifest","previous_policy_seal"):
         if getattr(a,n) is not None:setattr(a,n,getattr(a,n).expanduser().resolve())
     require(a.batch_size>0 and a.output!=a.prior and not a.output.is_relative_to(a.prior)
             and not a.output.is_relative_to(REPO),"Choose separate output outside repo and prior experiment")
@@ -67,7 +69,8 @@ def main():
         plan=dict(code_sha256=code_hash(),selective_sha256=SELECTIVE_SHA,reliability_sha256=RELIABILITY_SHA,
             commit=subprocess.check_output(["git","rev-parse","HEAD"],cwd=REPO,text=True).strip(),
             numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,sklearn=sklearn.__version__,pillow=pillow_version,python=sys.version.split()[0],batch=a.batch_size,
-            study="multidomain-v1",oasbud_md5=MD5,conversion=CONVERSION,
+            study="multidomain-v1.1",oasbud_md5=MD5,conversion=CONVERSION,oasbud_grouping=GROUPING,
+            previous_policy_seal_sha256=digest(a.previous_policy_seal) if a.previous_policy_seal else None,
             authorized_manifest_sha256=digest(a.authorized_manifest) if a.authorized_manifest else None,
             checkpoint_hashes=sm["plan"]["checkpoint_hashes"],runs=[list(r) for r in RUNS],
             independent_label_use="No independent labels for fitting, choice, prompting, calibration or threshold selection.")
@@ -102,7 +105,12 @@ def main():
             tmp=Path(temp)
             b=develop(q,prior,cal,tmp)
             lockfile=tmp/"locked_multidomain_policy.json"
-            stable(root/"policy_seal.json",dict(sha256=digest(lockfile),development_cross_screen=notes))
+            seal=dict(sha256=digest(lockfile),development_cross_screen=notes)
+            if a.previous_policy_seal:
+                require(json.loads(a.previous_policy_seal.read_text())==seal,
+                        "v1 sealed policy differs; stop before independent scoring")
+                print("Previous policy seal matches exactly",flush=True)
+            stable(root/"policy_seal.json",seal)
             import shutil
             for file in tmp.iterdir():
                 dest=out/file.name
@@ -114,6 +122,11 @@ def main():
         print("POLICIES LOCKED",digest(lockfile),flush=True)
         private=root/"private";private.mkdir(exist_ok=True,mode=0o700)
         samples,groups,meta_o=convert_oasbud(fetch(a.cache,a.download),private/"oasbud_release")
+        print("OASBUD identity audit:",json.dumps({k:meta_o[k] for k in
+            ("lesion_records","images","source_reported_patients","published_id_groups",
+             "lesion_records_per_id_histogram","grouping_status")}),flush=True)
+        if not meta_o["group_bootstrap_allowed"]:
+            print("WARNING: Published-ID count differs from source; OASBUD grouped estimates descriptive only; CIs withheld.",flush=True)
         cohorts=[(samples,groups,meta_o)]
         if a.authorized_manifest:
             v=load_authorized(a.authorized_manifest)
@@ -128,16 +141,17 @@ def main():
             name=d["dataset"]
             keep,cl,n,_=screen_independent(s,g,feats,{k:v for k,v in cf.items() if k!=name})
             screen[name]={"release":d,"screen":n}
-            prepared.append((name,keep,cl))
+            prepared.append((name,keep,cl,d.get("group_bootstrap_allowed",True)))
         stable(root/"cohort_seal.json",screen)
         # No model inference on overlap-flagged groups. Save all scores only after
         # every new cohort and both locked calibration arms have been evaluated.
         tables={};all_d=[];all_r=[]
-        for name,s,g in prepared:
+        for name,s,g,allow_bootstrap in prepared:
             dest=private/name;dest.mkdir(exist_ok=True)
             target,lookup,raw,ref=inference(name,s,g,dest,init,cfg,folders,a.batch_size)
             tbs,d,r=evaluate(target,lookup,raw,ref,
-                              {"multidomain":b["all_development"],"busi_only":b["busi_only"]},prior,cal,dest)
+                              {"multidomain":b["all_development"],"busi_only":b["busi_only"]},prior,cal,dest,
+                              allow_group_bootstrap=allow_bootstrap)
             for k,v in tbs.items():tables.setdefault(k,[]).append(v)
             all_d.append(d);all_r.append(r)
         for k,v in tables.items():csv_out(out/("independent_"+k+".csv"),pd.concat(v,ignore_index=True))
@@ -150,9 +164,9 @@ def main():
                 lesion_images=int(x.gt_area.gt(0).sum()),normal_images=int(x.gt_area.eq(0).sum()))
         dump(out/"manifest.json",dict(status="complete_locked_external",plan=plan,runtime=rt,scored_cohorts=scored_cohorts,
             policy_sha256=digest(lockfile),cohorts=screen,development_cross_screen=notes,
-            locked_action_sha256={name:json.loads((private/name/"locked_actions.json").read_text())["sha256"] for name,_,_ in prepared},
+            locked_action_sha256={name:json.loads((private/name/"locked_actions.json").read_text())["sha256"] for name,_,_,_ in prepared},
             elapsed_seconds=time.perf_counter()-t,dirty=bool(subprocess.check_output(["git","status","--porcelain"],cwd=REPO,text=True)),
-            interpretation="New lesion-only independent cohort (normal specificity not estimable unless authorized external cohort has normals); screen not proof of independence or pretraining non-exposure. Conditional group bootstrap, not clinical performance. No tuning after test.",
+            interpretation="New lesion-only independent cohort (normal specificity not estimable unless authorized external cohort has normals); screen not proof of independence or pretraining non-exposure. Conditional group bootstrap only where grouping is supported (otherwise descriptive and intervals withheld), not clinical performance. No tuning after test.",
             outputs="No scan images, masks, checkpoints, patient IDs or access token exported; per-image aliases are run-local."))
         archive(out,root,"full")
 if __name__=="__main__":main()

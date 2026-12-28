@@ -244,7 +244,7 @@ def inference(ds,samples,groups,root,init,cfg,folders,batch):
     csv_out(root/"label_free_features.csv",q)
     return q,lookup,rawpaths,refpaths
 
-def evaluate(q,lookup,rawpaths,refpaths,bundles,prior,cal,root):
+def evaluate(q,lookup,rawpaths,refpaths,bundles,prior,cal,root,allow_group_bootstrap=True):
     from sam_research.evaluation import image_record
     # All actions for both model families and both calibration arms are computed
     # and hashed BEFORE ground-truth masks are opened in this evaluation function.
@@ -293,11 +293,14 @@ def evaluate(q,lookup,rawpaths,refpaths,bundles,prior,cal,root):
     d=pd.concat(all_d,ignore_index=True);r=pd.concat(all_r,ignore_index=True)
     for arm in bundles:
         x=d[d.evaluation.eq(arm)];y=r[r.evaluation.eq(arm)]
-        su,se=summaries(x);co=contrasts(x);ca,rc,bi=calibration(y)
+        su,se=summaries(x);co=contrasts(x,allow_group_bootstrap=allow_group_bootstrap);ca,rc,bi=calibration(y)
         for k,v in {"comparison":su,"per_seed":se,"paired_contrasts":co,"calibration":ca,
                     "risk_coverage":rc,"reliability_bins":bi}.items():
             v["evaluation"]=arm;reports.setdefault(k,[]).append(v)
-    primary=paired_brier(r[r.evaluation.eq("multidomain")],r[r.evaluation.eq("busi_only")])
+    primary=paired_brier(r[r.evaluation.eq("multidomain")],r[r.evaluation.eq("busi_only")],
+                         allow_group_bootstrap=allow_group_bootstrap)
     primary["evaluation"]="multidomain_vs_busi_only"
     reports["paired_brier"]=[primary]
-    return {k:pd.concat(v,ignore_index=True) for k,v in reports.items()},d,r
+    tables={k:pd.concat(v,ignore_index=True) for k,v in reports.items()}
+    for frame in tables.values():frame["group_bootstrap_allowed"]=allow_group_bootstrap
+    return tables,d,r

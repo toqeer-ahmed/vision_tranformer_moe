@@ -65,7 +65,7 @@ def score(q, results, a, unc0, oldp):
 def summaries(d):
     return summarize(d,["dataset","generator","foundation","method"]),summarize(d,["dataset","generator","foundation","method","seed"])
 
-def contrasts(d):
+def contrasts(d,allow_group_bootstrap=True):
     rows=[];rng=np.random.default_rng(17012)
     for (ds,g),s in d.groupby(["dataset","generator"]):
         b=s[s.method.eq("consistency_only")].set_index(KEYS)
@@ -81,7 +81,7 @@ def contrasts(d):
                 v=x.groupby(["cluster","image"]).v.mean().groupby("cluster").mean().to_numpy()
                 lo=hi=est=np.nan
                 if len(v):est=float(v.mean()*100)
-                if len(v)>=10:
+                if allow_group_bootstrap and len(v)>=10:
                     boot=v[rng.integers(0,len(v),size=(2000,len(v)))].mean(1)*100
                     lo,hi=np.quantile(boot,[.025,.975])
                 rows.append(dict(dataset=ds,generator=g,method=m,reference="consistency_only",endpoint=e,
@@ -136,7 +136,7 @@ def _calibration(d):
                         all_failure=badmass))
     return pd.DataFrame(rows),pd.DataFrame(curves),pd.DataFrame(bins)
 
-def paired_brier(r_multi,r_source):
+def paired_brier(r_multi,r_source,allow_group_bootstrap=True):
     """Primary contrast on the IDENTICAL consistency-mask error event.
     Delta < 0 favors multi-domain; percentile group bootstrap conditional on fits.
     """
@@ -155,7 +155,7 @@ def paired_brier(r_multi,r_source):
             if not len(q):continue
             v=q.groupby(["cluster","image"]).delta.mean().groupby("cluster").mean().to_numpy()
             lo=hi=np.nan
-            if len(v)>=10:
+            if allow_group_bootstrap and len(v)>=10:
                 boot=v[rng.integers(0,len(v),size=(2000,len(v)))].mean(1)
                 lo,hi=np.quantile(boot,[.025,.975])
             rows.append(dict(dataset=ds,generator=g,population=pop,mask_scope="fixed_consistency",

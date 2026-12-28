@@ -25,3 +25,10 @@
 
 ### Important decision
 Current strongest baseline is simple automatic SAM refinement with consistency fallback. Stop repeated threshold exploration of already viewed external datasets. The new method is a calibration/failure-assessment hypothesis, not a proven accuracy gain. If independent evaluation fails, do not invent another purported confirmatory result on the same reserved dataset.
+
+## Remote loader correction — 2026-12-29
+- [x] Remote smoke passed; four development releases verified; development LODO policies locked (user console; independent inference did not begin).
+- [x] Root cause of v1 exception: 100 lesion records were incorrectly required to have 100 different patient IDs. Publication reports 78 women.
+- [x] Implemented v1.1 identity grouping, aggregate-only identity audit and conditional CI guard. All 10 CPU tests passed (including synthetic MAT repeated IDs).
+- [ ] Pull v1.1, use new output folder, run smoke and full on the original environment. Confirm previously locked policy seal matches and confirm actual published-ID group count from real MAT conversion.
+- [ ] Complete duplicate screen, inference, score and checksum-verified return ZIP. If the published-ID group count differs from 78, review with data authors before any patient-level inferential interpretation. No normal specificity conclusions from OASBUD.

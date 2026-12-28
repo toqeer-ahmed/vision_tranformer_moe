@@ -3,6 +3,8 @@ No mask pixels influence RF reconstruction, screening, prompts or inference.
 """
 import hashlib
 import json
+import unicodedata
+from collections import Counter
 from pathlib import Path
 from urllib.request import urlopen
 import numpy as np
@@ -14,6 +16,8 @@ URL="https://zenodo.org/records/545928/files/OASBUD.mat?download=1"
 MD5="e2b770a6ee2f06ebe480ed0962252100"
 DOI="10.5281/zenodo.545928"
 CONVERSION="hilbert_axis0_relative50dB_isotropic_lateral_v1"
+GROUPING="published_patient_id_nfkc_strip_casefold_v1"
+REPORTED_PATIENTS=78
 
 def require(x,msg):
     if not x:raise ValueError(msg)
@@ -59,19 +63,56 @@ def reconstruct(rf):
     h=max(2,round((img.shape[0]-1)*.01925/(38/(img.shape[1]-1)))+1)
     return Image.fromarray(img).resize((img.shape[1],h),Image.Resampling.BILINEAR)
 
+def published_patient_id(value):
+    """Decode the published MATLAB patient ID without guessing aliases."""
+    a=np.asarray(value).squeeze()
+    if a.ndim==0:
+        value=a.item()
+    elif a.ndim==1 and a.dtype.kind in ("U","S"):
+        chars=a.tolist()
+        if a.dtype.kind=="S":chars=[v.decode("utf-8",errors="strict") for v in chars]
+        require(all(len(v)==1 for v in chars),"Non-scalar OASBUD patient ID")
+        value="".join(chars)
+    else:
+        raise ValueError("Missing or malformed OASBUD patient ID")
+    if isinstance(value,bytes):value=value.decode("utf-8",errors="strict")
+    require(isinstance(value,(str,int,float)) and not isinstance(value,bool),
+            "Missing or malformed OASBUD patient ID")
+    if isinstance(value,float):
+        require(np.isfinite(value) and value.is_integer(),"Invalid numeric OASBUD patient ID")
+        value=int(value)
+    key=unicodedata.normalize("NFKC",str(value)).strip().casefold()
+    require(key and key not in ("nan","none","null","<missing>"),"Missing OASBUD patient ID")
+    return key
+
+def oasbud_groups(cases):
+    # The paper reports 100 lesions in 78 women, NOT 100 distinct patients.
+    # Keep every lesion record and both views; assign repeated IDs one group.
+    ids=[published_patient_id(getattr(r,"id",None)) for r in cases]
+    counts=Counter(ids)
+    aliases={v:f"patient{i:03d}" for i,v in enumerate(counts)}
+    n=len(counts)
+    return [aliases[v] for v in ids],dict(
+        grouping_rule=GROUPING,source_reported_patients=REPORTED_PATIENTS,
+        published_id_groups=n,patient_count_matches_source=n==REPORTED_PATIENTS,
+        group_bootstrap_allowed=n==REPORTED_PATIENTS,
+        grouping_status=("published_id_count_matches_source" if n==REPORTED_PATIENTS
+                         else "provisional_id_groups_count_mismatch"),
+        lesion_records_per_id_histogram={str(k):v for k,v in sorted(Counter(counts.values()).items())},
+        grouping_caveat="Published IDs grouped by normalized exact equality; no fuzzy aliases. Count match is not proof of identity. If count differs from the paper, ID-group metrics are descriptive and group bootstrap intervals are withheld.")
+
 def convert_oasbud(path,root):
     from protocol_v2.files import Sample
     root.mkdir(parents=True,exist_ok=True)
     data=loadmat(path,squeeze_me=True,struct_as_record=False)
     require("data" in data,"Unexpected MATLAB layout (expected data struct)")
     cases=np.asarray(data["data"],dtype=object).ravel()
-    require(len(cases)==100,"Expected 100 tumor cases")
-    samples=[];groups={};published=[]
+    require(len(cases)==100,"Expected 100 lesion records")
+    aliases,grouping=oasbud_groups(cases)
+    samples=[];groups={}
     for i,r in enumerate(cases):
-        # Each struct contains two orthogonal scans from one case.
-        pid=str(np.asarray(getattr(r,"id",i)).squeeze())
-        published.append(pid)
-        group=f"case{i:03d}"
+        # Unique lesion/view filenames, separate patient-group identifier.
+        group=aliases[i]
         for k in (1,2):
             rf=np.asarray(getattr(r,f"rf{k}"))
             roi=np.asarray(getattr(r,f"roi{k}"))
@@ -79,15 +120,15 @@ def convert_oasbud(path,root):
             im=reconstruct(rf)
             ma=Image.fromarray(roi.astype(np.uint8)*255).resize(im.size,Image.Resampling.NEAREST)
             require(np.asarray(ma).any(),"ROI vanished during physical aspect conversion")
-            name=f"{group}_view{k}"
+            name=f"case{i:03d}_view{k}"
             img=root/(name+".png"); mask=root/(name+"_mask.png")
             im.save(img);ma.save(mask)
             samples.append(Sample(name,str(img),[str(mask)],"lesion"))
             groups[name]=group
-    require(len(set(published))==100,"Repeated published case ID; inspect dataset")
     return samples,groups,dict(dataset="oasbud",source=URL,doi=DOI,license="CC BY-NC 4.0",
         archive_sha256=digest(path),archive_md5=MD5,conversion=CONVERSION,
-        images=200,cases=100,normal_images=0,independent_normal_endpoint=False)
+        images=200,cases=100,lesion_records=100,normal_images=0,independent_normal_endpoint=False,
+        **grouping)
 
 def load_authorized(manifest):
     """Strict explicit manifest; data not bundled/redistributed. No label guessing."""

@@ -6,8 +6,8 @@ import numpy as np
 import pandas as pd
 from multidomain_research.policy import (partition,weights,fit_bundle,actions,eligible,risk_event,
                                          domain_scores,admissible)
-from multidomain_research.datasets import reconstruct,MD5
-from multidomain_research.analysis import choices,score,calibration,contrasts
+from multidomain_research.datasets import reconstruct,MD5,convert_oasbud,oasbud_groups,published_patient_id
+from multidomain_research.analysis import choices,score,calibration,contrasts,paired_brier
 
 def fixture():
     rows=[]
@@ -113,6 +113,51 @@ class MultiTests(unittest.TestCase):
             result2,d2,r2=evaluate(q,lookup,raw,ref,bundles,prior,cal,root)
             pd.testing.assert_frame_equal(d,d2)
             self.assertEqual(set(result["calibration"].mask_scope),{"selected","fixed_consistency"})
+    def test_matlab_repeated_patient_ids(self):
+        from scipy.io import savemat
+        rf=np.sin(np.arange(128)[:,None]*.4)*np.linspace(.2,1,16)[None,:]
+        roi=np.ones(rf.shape,dtype=np.uint8)
+        records=np.empty((1,100),dtype=[(k,object) for k in ("id","rf1","roi1","rf2","roi2")])
+        for i in range(100):
+            pid=f"Subject_{i%78:03d}" if i<78 else f" subject_{i%78:03d} "
+            records[0,i]=(pid,rf,roi,rf,roi)
+        with TemporaryDirectory() as t:
+            path=Path(t)/"synthetic.mat";savemat(path,{"data":records})
+            samples,groups,meta=convert_oasbud(path,Path(t)/"converted")
+            self.assertEqual(len(samples),200)
+            self.assertEqual(len({s.sample_id for s in samples}),200)
+            self.assertEqual(len(set(groups.values())),78)
+            self.assertEqual(groups["case000_view1"],groups["case000_view2"])
+            self.assertEqual(groups["case000_view1"],groups["case078_view2"])
+            self.assertNotEqual(groups["case000_view1"],groups["case001_view1"])
+            self.assertEqual(meta["lesion_records_per_id_histogram"],{"1":56,"2":22})
+            self.assertTrue(meta["group_bootstrap_allowed"])
+            self.assertNotIn("Subject_",json.dumps(meta))
+    def test_id_count_mismatch_and_missing_id(self):
+        from types import SimpleNamespace
+        cases=[SimpleNamespace(id=f"Subject_{i%80}") for i in range(100)]
+        aliases,meta=oasbud_groups(cases)
+        self.assertEqual(len(set(aliases)),80)
+        self.assertFalse(meta["group_bootstrap_allowed"])
+        self.assertEqual(meta["source_reported_patients"],78)
+        for bad in (None," ",np.nan,np.array(["first","second"]),[]):
+            with self.assertRaises(ValueError):published_patient_id(bad)
+        self.assertEqual(published_patient_id(np.array(list(" ABC "))),"abc")
+        self.assertEqual(published_patient_id(b"ABC"),"abc")
+    def test_no_bootstrap_when_grouping_unverified(self):
+        q=fixture();q=q[q.dataset.eq("busi")].reset_index(drop=True)
+        b=fit_bundle(q)
+        prior={("swin_vanilla",42,f):dict(fallback=True,threshold=-1.) for f in range(2)}
+        cal={("swin_vanilla",42,f):dict(temperature=1.,presence_threshold=.2) for f in range(2)}
+        c,a,u,p=choices(q,b,prior,cal);d,r=score(q,c,a,u,p)
+        yes=contrasts(d);no=contrasts(d,allow_group_bootstrap=False)
+        self.assertTrue(yes.lo_pp.notna().any())
+        self.assertTrue(no[["lo_pp","hi_pp"]].isna().all().all())
+        np.testing.assert_allclose(yes.delta_pp,no.delta_pp,equal_nan=True)
+        yes=paired_brier(r,r);no=paired_brier(r,r,allow_group_bootstrap=False)
+        self.assertTrue(yes.lo.notna().any())
+        self.assertTrue(no[["lo","hi"]].isna().all().all())
+        np.testing.assert_allclose(yes.delta_brier,no.delta_brier)
     def test_rf_reconstruction(self):
         rf=np.sin(np.arange(128)[:,None]*.4)*np.linspace(.2,1,16)[None,:]
         img=reconstruct(rf)
