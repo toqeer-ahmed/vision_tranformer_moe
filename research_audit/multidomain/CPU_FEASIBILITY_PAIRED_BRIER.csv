@@ -1,0 +1,17 @@
+dataset,generator,population,mask_scope,contrast,delta_brier,lo,hi,n_groups,evaluation
+busbra,deeplabv3,all,fixed_consistency,multidomain_minus_busi_only,-0.05816967,-0.06260345,-0.05384220,1060,lodo_vs_busi_only
+busbra,deeplabv3,lesion,fixed_consistency,multidomain_minus_busi_only,-0.05816967,-0.06264294,-0.05352689,1060,lodo_vs_busi_only
+busbra,swin_vanilla,all,fixed_consistency,multidomain_minus_busi_only,-0.02024426,-0.02331066,-0.01724845,1060,lodo_vs_busi_only
+busbra,swin_vanilla,lesion,fixed_consistency,multidomain_minus_busi_only,-0.02024426,-0.02326440,-0.01724524,1060,lodo_vs_busi_only
+breast,deeplabv3,all,fixed_consistency,multidomain_minus_busi_only,-0.06561321,-0.07372670,-0.05786391,256,lodo_vs_busi_only
+breast,deeplabv3,lesion,fixed_consistency,multidomain_minus_busi_only,-0.06780272,-0.07577207,-0.05978838,252,lodo_vs_busi_only
+breast,deeplabv3,normal,fixed_consistency,multidomain_minus_busi_only,0.07232633,,,4,lodo_vs_busi_only
+breast,swin_vanilla,all,fixed_consistency,multidomain_minus_busi_only,-0.01925579,-0.02570348,-0.01240562,256,lodo_vs_busi_only
+breast,swin_vanilla,lesion,fixed_consistency,multidomain_minus_busi_only,-0.02048183,-0.02709611,-0.01396594,252,lodo_vs_busi_only
+breast,swin_vanilla,normal,fixed_consistency,multidomain_minus_busi_only,0.05798510,,,4,lodo_vs_busi_only
+bus_uclm,deeplabv3,all,fixed_consistency,multidomain_minus_busi_only,0.08454491,0.06036711,0.10852343,35,lodo_vs_busi_only
+bus_uclm,deeplabv3,lesion,fixed_consistency,multidomain_minus_busi_only,-0.04825890,-0.06161104,-0.03519087,33,lodo_vs_busi_only
+bus_uclm,deeplabv3,normal,fixed_consistency,multidomain_minus_busi_only,0.18110418,0.16065020,0.20207401,32,lodo_vs_busi_only
+bus_uclm,swin_vanilla,all,fixed_consistency,multidomain_minus_busi_only,0.05118125,0.03554850,0.06776971,35,lodo_vs_busi_only
+bus_uclm,swin_vanilla,lesion,fixed_consistency,multidomain_minus_busi_only,-0.03119111,-0.04171499,-0.02154881,33,lodo_vs_busi_only
+bus_uclm,swin_vanilla,normal,fixed_consistency,multidomain_minus_busi_only,0.10764246,0.08633025,0.12857130,32,lodo_vs_busi_only
