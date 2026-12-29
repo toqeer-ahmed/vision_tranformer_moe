@@ -1,0 +1,17 @@
+dataset,generator,population,mask_scope,contrast,delta_brier,lo,hi,n_groups,evaluation
+busbra,deeplabv3,all,fixed_consistency,multidomain_minus_busi_only,-0.05831870273288882,-0.06283651561609956,-0.05377286654119772,1056,lodo_vs_busi_only
+busbra,deeplabv3,lesion,fixed_consistency,multidomain_minus_busi_only,-0.05831870273288882,-0.06290398994420515,-0.05382420932773063,1056,lodo_vs_busi_only
+busbra,swin_vanilla,all,fixed_consistency,multidomain_minus_busi_only,-0.01927631356886326,-0.021688678378057224,-0.01701694254322572,1056,lodo_vs_busi_only
+busbra,swin_vanilla,lesion,fixed_consistency,multidomain_minus_busi_only,-0.01927631356886326,-0.021715532262628005,-0.01696118067962433,1056,lodo_vs_busi_only
+breast,deeplabv3,all,fixed_consistency,multidomain_minus_busi_only,-0.06867789781898799,-0.07848453916473021,-0.058956843421733754,255,lodo_vs_busi_only
+breast,deeplabv3,lesion,fixed_consistency,multidomain_minus_busi_only,-0.07100435818218861,-0.08105494174035012,-0.06123485345647572,251,lodo_vs_busi_only
+breast,deeplabv3,normal,fixed_consistency,multidomain_minus_busi_only,0.0773074899718507,,,4,lodo_vs_busi_only
+breast,swin_vanilla,all,fixed_consistency,multidomain_minus_busi_only,-0.01284496179402278,-0.018400673091202666,-0.006925191953864476,255,lodo_vs_busi_only
+breast,swin_vanilla,lesion,fixed_consistency,multidomain_minus_busi_only,-0.013656891173398912,-0.01948345611696059,-0.00788024804304078,251,lodo_vs_busi_only
+breast,swin_vanilla,normal,fixed_consistency,multidomain_minus_busi_only,0.03810360676182962,,,4,lodo_vs_busi_only
+bus_uclm,deeplabv3,all,fixed_consistency,multidomain_minus_busi_only,0.08573107635143432,0.06100120324985037,0.10978293395939365,32,lodo_vs_busi_only
+bus_uclm,deeplabv3,lesion,fixed_consistency,multidomain_minus_busi_only,-0.04502058192842046,-0.05767555099486075,-0.03226150017310558,30,lodo_vs_busi_only
+bus_uclm,deeplabv3,normal,fixed_consistency,multidomain_minus_busi_only,0.18973818385044083,0.17134782823402214,0.20977168287094905,29,lodo_vs_busi_only
+bus_uclm,swin_vanilla,all,fixed_consistency,multidomain_minus_busi_only,0.05576587243391311,0.040666651950085494,0.06994123308252753,32,lodo_vs_busi_only
+bus_uclm,swin_vanilla,lesion,fixed_consistency,multidomain_minus_busi_only,-0.02669964575128095,-0.03456926085227457,-0.01904880968194143,30,lodo_vs_busi_only
+bus_uclm,swin_vanilla,normal,fixed_consistency,multidomain_minus_busi_only,0.11864096336424718,0.09925290758374847,0.1379537065777423,29,lodo_vs_busi_only

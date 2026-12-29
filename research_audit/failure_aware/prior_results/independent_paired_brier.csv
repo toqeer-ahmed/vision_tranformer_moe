@@ -1,0 +1,5 @@
+dataset,generator,population,mask_scope,contrast,delta_brier,lo,hi,n_groups,evaluation,group_bootstrap_allowed
+oasbud,deeplabv3,all,fixed_consistency,multidomain_minus_busi_only,-0.3255938880077968,,,98,multidomain_vs_busi_only,False
+oasbud,deeplabv3,lesion,fixed_consistency,multidomain_minus_busi_only,-0.3255938880077968,,,98,multidomain_vs_busi_only,False
+oasbud,swin_vanilla,all,fixed_consistency,multidomain_minus_busi_only,-0.13953753967179805,,,98,multidomain_vs_busi_only,False
+oasbud,swin_vanilla,lesion,fixed_consistency,multidomain_minus_busi_only,-0.13953753967179805,,,98,multidomain_vs_busi_only,False
