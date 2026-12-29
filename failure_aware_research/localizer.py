@@ -4,6 +4,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from .policy import require, LOC_KEYS
+from .cache_reader import read_localizer
 
 def box_target(mask):
     yy,xx=np.where(mask); h,w=mask.shape
@@ -174,8 +175,10 @@ def candidates(ds,q,lookup,trunk,heads,sam_cfg,root,batch,scored):
                     out=d/f"{s}_{f}.png";mask_file(out,ma);files.append(out)
                 rs.append(row)
             csv_out(d/"localizer.csv",pd.DataFrame(rs));seal(d,[d/"localizer.csv",*files])
-        r=pd.read_csv(d/"localizer.csv")
-        require(len(r)==len(jobs[k]),"Incomplete localizer cache")
+        r=read_localizer(d/"localizer.csv",scored)
+        require(len(r)==len(jobs[k]) and r.dataset.eq(ds).all() and r.image.eq(k).all()
+                and set(zip(r.seed,r.fold))=={(s,f) for s,f,_ in jobs[k]},
+                "Incomplete or mismatched localizer cache")
         rows.append(r)
         if not scored:
             for z in r.itertuples():

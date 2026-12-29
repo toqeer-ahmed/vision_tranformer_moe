@@ -14,7 +14,8 @@ from multidomain_research.run import stable,code_hash as old_code_hash
 from multidomain_research.development import verify_archive,load_inputs,candidates,SELECTIVE_SHA,RELIABILITY_SHA,SEEDS
 from multidomain_research.policy import DOMAINS
 from .policy import GENERATORS,fit,enriched,require
-from . import localizer,analysis,datasets
+from . import localizer,analysis,datasets,migration
+from .cache_reader import READER_ID
 
 REPO=Path(__file__).resolve().parents[1]
 from .provenance import MULTI_SHA,load_multidomain
@@ -64,6 +65,7 @@ def main():
     for n in ("selective-archive","reliability-archive","prior","cache","weights","output"):
         p.add_argument("--"+n,type=Path,required=True)
     p.add_argument("--authorized-manifest",type=Path)
+    p.add_argument("--resume-parser-fix-from",type=Path,help="Import only sealed development caches from the original interrupted run")
     p.add_argument("--download",action="store_true")
     p.add_argument("--batch-size",type=int,default=8)
     p.add_argument("--epochs",type=int,default=40)
@@ -74,6 +76,13 @@ def main():
     require(not a.output.is_relative_to(REPO) and not a.output.is_relative_to(a.prior),"Output must be a separate location outside repo")
     root=a.output/a.stage;root.mkdir(parents=True,exist_ok=True,mode=0o700)
     lk=(root/".lock").open("a");fcntl.flock(lk,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    origin_lock=None
+    if a.resume_parser_fix_from:
+        origin=a.resume_parser_fix_from
+        require(not a.output.is_relative_to(origin) and not origin.is_relative_to(a.output),"Migration must use a separate output directory")
+        require((origin/"full/plan.json").is_file(),"Missing interrupted source plan")
+        origin_lock=(origin/"full/.lock").open("r+")
+        fcntl.flock(origin_lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
     t=time.perf_counter()
     mm,old_count,multi_evidence=load_multidomain(a.multidomain_archive)
     with verify_archive(a.selective_archive,SELECTIVE_SHA) as sel, verify_archive(a.reliability_archive,RELIABILITY_SHA) as rel:
@@ -84,10 +93,19 @@ def main():
             batch=a.batch_size,epochs=a.epochs,seeds=list(SEEDS),whu_revision=datasets.REVISION,
             authorized_manifest_sha256=digest(a.authorized_manifest) if a.authorized_manifest else None,
             endpoints="Primary: two_stage minus consistency lesion Dice and detection; split minus calibrated confidence Brier on identical masks. FP >1% separately. No threshold tuning on independent cohorts.")
+        plan["csv_reader"]=READER_ID
+        migration_data=None
+        if a.resume_parser_fix_from:
+            summary,old_runtime,bundles,items=migration.inspect(a.resume_parser_fix_from,plan)
+            migration_data=(summary,old_runtime,bundles,items)
+            plan["cache_migration"]=summary
+            print("Verified original cache migration:",json.dumps(summary,sort_keys=True),flush=True)
         stable(root/"plan.json",plan)
         from multidomain_research.independent import runtime,smoke,flags,screen_independent,inference
         import torch
         init,cfg,folders,rt=runtime(rm,a.weights,a.download,a.prior,meta)
+        if migration_data is not None:
+            require(migration_data[1]==rt,"Corrected runtime differs from original")
         stable(root/"runtime.json",rt)
         if a.stage=="smoke":
             smoke(init,cfg,folders,a.batch_size)
@@ -103,6 +121,11 @@ def main():
         require(json.loads(mf.read_text())==dict(status="smoke_passed",plan=plan,runtime=rt),"Smoke identity differs")
         private=root/"private";private.mkdir(exist_ok=True,mode=0o700)
         out=root/"return";out.mkdir(exist_ok=True,mode=0o700)
+        if migration_data is not None:
+            summary,_,bundles,items=migration_data
+            migration.transfer(a.resume_parser_fix_from,root,bundles,items)
+            stable(root/"head_seal.json",migration.read(a.resume_parser_fix_from/"full/head_seal.json"))
+            stable(out/"cache_migration.json",summary)
         with tempfile.TemporaryDirectory(dir=private,prefix="dev-") as tmp:
             samples,lookup,feats,exclude,notes=development_inputs(a,Path(tmp),root,rm,mm)
             q=candidates(sel,exclude,{ds:set(v) for ds,v in lookup.items()})
