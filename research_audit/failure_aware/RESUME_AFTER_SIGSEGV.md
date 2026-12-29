@@ -1,0 +1,7 @@
+# Interrupted execution — recovery procedure (29 December 2026)
+
+The supplied log shows that all 15 source-only localizer heads finished, all BUSI recovery candidates were processed, and BUS-BRA recovery reached at least 100 of 1,868 before the process exited with signal 11. This is a native fault, not a Python exception or proof of CUDA out-of-memory. No independent validation had been reached. Exact native cause remains unknown.
+
+Resume with `RESUME_Two_Stage_Failure_Aware_Validation.ipynb` (or the script command printed in it). The recovery tool uses a separate detached worktree at the original full-plan Git commit, so the new launcher commit cannot alter the frozen experiment identity. The original runner checks source/runtime/archives and per-cache hashes. The launcher adds the Python fault handler, appends logs, and retries only SIGSEGV with increasing completion marker counts, at most 3 total attempts. It never modifies experiment code, deletes caches or ignores a failed scan. Two launcher-only CPU tests pass; the original GPU smoke passed on the user's machine but the native failure has not been reproduced locally.
+
+If it fails again with no progress, send `tail -n 120 ~/breast_us/failure_aware_v1/full.log` and `cat ~/breast_us/failure_aware_v1/resume_attempts.jsonl`. The log will now contain the Python stack at the native fault, where available, and GPU/memory status. Check NVIDIA driver/kernel events if recurring. Do not tune independent outcomes, force cache reuse under changed scientific settings, or skip scans to finish a report.
