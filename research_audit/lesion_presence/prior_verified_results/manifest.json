@@ -1,0 +1,77 @@
+{
+  "candidate_records": 85794,
+  "caveats": "No masks generated or retrained; retrospective policy replay on exposed data. True normals and lesions from reference annotations only for fit/calibration/evaluation, never inference scoring. Prior grouping provisional; conditional group bootstrap is not a clinical inference. FP margin and target engineering only.",
+  "development_target_met_both": false,
+  "elapsed_seconds": 118.56095770299999,
+  "independent_status": "not_attempted_archive_only_experiment",
+  "locked_policy_sha256": {
+    "holdout_locked_policy.json": "d034dcee39c4a10e19e5815faa910bcb64e065c4a5a8beeb5a241fecea3d2140",
+    "lodo_breast_locked_policy.json": "78233961eca181400b98aeb5f5577b35ad22d8e2eaa2e0774e0047cf72c444ac",
+    "lodo_bus_uclm_locked_policy.json": "220672a77f5c5ae8e6d14dcdf4508e34df113d6f55e70cab74c2df197449eb27",
+    "lodo_busbra_locked_policy.json": "6feffc05abe463a482f235657d117efee6d083532755bfd5ceb52fa6d46d47ed",
+    "lodo_busi_locked_policy.json": "4afb0c8c6b0f6309c5c95c754afd34541067f357458670bde54b36aa88059c5f"
+  },
+  "plan": {
+    "git": {
+      "commit": null,
+      "dirty": null
+    },
+    "lesion_loss_pp": 1.0,
+    "normal_fp_increase_pp": 0.0,
+    "prior_fp_sha256": "f339425186ba4edb69b05873108a6ee40dedddb7bfd88c115982f8cdbde91771",
+    "prior_selective_sha256": "dedee87456cdc370546413d86d7addaba5d6fb130160e470b970ea21e1026a09",
+    "refinement_grid": [
+      -1000000.0,
+      -0.1,
+      -0.05,
+      -0.02,
+      0.0,
+      0.02,
+      0.05,
+      0.1,
+      1000000.0
+    ],
+    "role": "exploratory development only, already exposed domains; no independent data access",
+    "source_sha256": "d036885bbccb7d026d9f3da39a9778f8ee72eb33f34a51770ef35f4ebf9d1f1f",
+    "study": "fp-suppression-v1",
+    "suppression_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      0.99,
+      1.01
+    ],
+    "target_fp_reduction_pp": 10.0,
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "python": "3.12.16",
+      "sklearn": "1.8.0"
+    }
+  },
+  "prior_policy_sha256": "6eaa92a6a4a8224ba1a60adee304c013adc455f1839d19a5ad50718dbd168b48",
+  "screened_images": {
+    "breast": 255,
+    "bus_uclm": 581,
+    "busbra": 1868,
+    "busi": 779
+  },
+  "status": "complete_development_only"
+}

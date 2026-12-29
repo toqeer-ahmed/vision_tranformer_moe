@@ -1,0 +1,22 @@
+{
+  "dataset": "",
+  "source": "",
+  "license": "",
+  "cohort_provenance": "",
+  "approved_by": "",
+  "csv": "cohort.csv",
+  "reference_standard": "",
+  "sampling_design": "",
+  "power_rationale": "",
+  "pretraining_overlap_review": "",
+  "data_use_approved": false,
+  "research_only": false,
+  "untouched_attestation": false,
+  "patient_ids_confirmed": false,
+  "normal_reference_verified": false,
+  "oasbud_prior_research_license_accepted": false,
+  "minimum_normal_patients": null,
+  "minimum_lesion_patients": null,
+  "locked_policy_seal_sha256": "",
+  "allow_pseudonymous_export": false
+}
