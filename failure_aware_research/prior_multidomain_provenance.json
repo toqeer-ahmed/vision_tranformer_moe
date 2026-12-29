@@ -1,0 +1,25 @@
+{
+  "archive_sha256": "476e7170213ad1eb48b0bb5a0bec6c1d0931abeb6a3650b537a5cee50d8a5917",
+  "candidate_records": 85794,
+  "locked_policy_sha256": "e9ba428ad39be0a69ad963b9c3e0333eee6b11a520fb6d476a77d9529ec513f2",
+  "manifest": {
+    "cohorts": {
+      "oasbud": {
+        "release": {
+          "archive_sha256": "698eadeabe451d8af3b6c8e205d2a8cbc590ab1275d188614916bceb501bcd48"
+        }
+      }
+    },
+    "development_cross_screen": {
+      "breast__bus_uclm": 0,
+      "breast__busbra": 1,
+      "breast__busi": 0,
+      "bus_uclm__busbra": 3,
+      "bus_uclm__busi": 2,
+      "busbra__busi": 0
+    },
+    "policy_sha256": "e9ba428ad39be0a69ad963b9c3e0333eee6b11a520fb6d476a77d9529ec513f2",
+    "status": "complete_locked_external"
+  },
+  "manifest_sha256": "66db472dcf0717fd03f2b2fda39505ecc4c7ffcda083a68bc9079980e0ce2dc0"
+}

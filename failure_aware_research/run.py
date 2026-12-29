@@ -17,7 +17,7 @@ from .policy import GENERATORS,fit,enriched,require
 from . import localizer,analysis,datasets
 
 REPO=Path(__file__).resolve().parents[1]
-MULTI_SHA="476e7170213ad1eb48b0bb5a0bec6c1d0931abeb6a3650b537a5cee50d8a5917"
+from .provenance import MULTI_SHA,load_multidomain
 
 def code_hash():
     return hashlib.sha256((old_code_hash()+"".join(str(p.relative_to(REPO))+":"+digest(p)+"\n"
@@ -60,7 +60,8 @@ def models(q):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--stage",choices=("smoke","full"),required=True)
-    for n in ("multidomain-archive","selective-archive","reliability-archive","prior","cache","weights","output"):
+    p.add_argument("--multidomain-archive",type=Path,help="Optional exact audited ZIP; pinned aggregate provenance used if omitted")
+    for n in ("selective-archive","reliability-archive","prior","cache","weights","output"):
         p.add_argument("--"+n,type=Path,required=True)
     p.add_argument("--authorized-manifest",type=Path)
     p.add_argument("--download",action="store_true")
@@ -74,12 +75,11 @@ def main():
     root=a.output/a.stage;root.mkdir(parents=True,exist_ok=True,mode=0o700)
     lk=(root/".lock").open("a");fcntl.flock(lk,fcntl.LOCK_EX|fcntl.LOCK_NB)
     t=time.perf_counter()
-    with verify_archive(a.multidomain_archive,MULTI_SHA) as multi, verify_archive(a.selective_archive,SELECTIVE_SHA) as sel, verify_archive(a.reliability_archive,RELIABILITY_SHA) as rel:
-        mm=json.loads(multi.read("manifest.json"));oldp=json.loads(multi.read("locked_multidomain_policy.json"))
-        require(mm["status"]=="complete_locked_external" and hashlib.sha256(multi.read("locked_multidomain_policy.json")).hexdigest()==mm["policy_sha256"],"Multidomain policy archive mismatch")
+    mm,old_count,multi_evidence=load_multidomain(a.multidomain_archive)
+    with verify_archive(a.selective_archive,SELECTIVE_SHA) as sel, verify_archive(a.reliability_archive,RELIABILITY_SHA) as rel:
         sm,rm,_,_,meta=load_inputs(sel,rel)
         plan=dict(study="failure-aware-v1",code_sha256=code_hash(),commit=subprocess.check_output(["git","rev-parse","HEAD"],cwd=REPO,text=True).strip(),
-            archives=dict(multidomain=MULTI_SHA,selective=SELECTIVE_SHA,reliability=RELIABILITY_SHA),prior_policy_sha256=mm["policy_sha256"],
+            archives=dict(multidomain=MULTI_SHA,selective=SELECTIVE_SHA,reliability=RELIABILITY_SHA),prior_policy_sha256=mm["policy_sha256"],multidomain_evidence=multi_evidence,
             python=sys.version.split()[0],numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,sklearn=sklearn.__version__,pillow=pillow_version,
             batch=a.batch_size,epochs=a.epochs,seeds=list(SEEDS),whu_revision=datasets.REVISION,
             authorized_manifest_sha256=digest(a.authorized_manifest) if a.authorized_manifest else None,
@@ -106,7 +106,7 @@ def main():
         with tempfile.TemporaryDirectory(dir=private,prefix="dev-") as tmp:
             samples,lookup,feats,exclude,notes=development_inputs(a,Path(tmp),root,rm,mm)
             q=candidates(sel,exclude,{ds:set(v) for ds,v in lookup.items()})
-            require(len(q)==oldp["candidate_records"] and len(q)==85794,"Old roster mismatch")
+            require(len(q)==old_count and len(q)==85794,"Old roster mismatch")
             native={s.sample_id:s for s in samples["busi"]}
             folds=json.loads((a.prior/"screened_busi.json").read_text())["folds"]
             require(len(folds)==5 and sorted(k for f in folds for k in f["test"])==sorted(native),"Original source split changed")
