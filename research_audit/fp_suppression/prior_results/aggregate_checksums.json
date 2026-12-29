@@ -1,0 +1,23 @@
+{
+  "development_holdout_comparison.csv": "b974b754ab7269bb34bc7a0d4187ae32a707c9d702092f04b470247774cb5c7f",
+  "development_holdout_contrasts.csv": "6b31182681ed433699ee2c840e365b015ccbf3af60863330ad188290a2b946ba",
+  "development_holdout_initial_empty.csv": "d4338d238c9b09f68b82db994ec94985a769932ff7d5af88656526df36e97cc2",
+  "development_holdout_localization.csv": "7a2d449772847dc9a33c7431f61912d31df8d254eb80866d623562caf59716ed",
+  "development_holdout_per_seed.csv": "f6889311681236a3be21fdc72d4405435010f6b57b1c3c315756b742cd68f135",
+  "development_lodo_breast_comparison.csv": "99e5e207994bf0d9516b57cd10a89de32d0b368505f137227b6c2f38edf33042",
+  "development_lodo_breast_contrasts.csv": "ac23898f73ed7f50979390a13e343e5f64ada52aab31050aff27a550f2102070",
+  "development_lodo_breast_localization.csv": "236d64d30966cd0011dad685f6e6f67f09c5f2715024aea0c2c98ed3c327a249",
+  "development_lodo_bus_uclm_comparison.csv": "1b7a8674b87e542106897c9e4d681650f00a0ce4b1734eb1ed96cf76fad3ce56",
+  "development_lodo_bus_uclm_contrasts.csv": "c307574ef55f2dd8c64170e8d556f8aba4b0c0123e3f41ab30cd9dac0d0913b1",
+  "development_lodo_bus_uclm_localization.csv": "76dde4cb40c397bbddf1e32724c74a263d81bc7cef5840095459425af14af9bf",
+  "development_lodo_busbra_comparison.csv": "ea29fd6c291463f80de04a49aa36b50a433757451f902fd127d94e0bb4f1f62b",
+  "development_lodo_busbra_contrasts.csv": "71f52062f05e43358a1eb603d1e66e3f419970c2afea0932238edd4b417bc686",
+  "development_lodo_busbra_localization.csv": "7614a850a6b985476fd07b7104e36a0aeccb1667277f5cd1857048f0a49c5064",
+  "development_lodo_busi_comparison.csv": "1c9f89fe7c8f4de7e6afcb32a4b8fc69e1412e32fd4ad14d5255a88484c3388b",
+  "development_lodo_busi_contrasts.csv": "d07265334d7985cdba27346b5071729fe4f676378c2c7e2c7c765bc45f7d50fd",
+  "development_lodo_busi_localization.csv": "16b6ae607d373621de629573605e8eaa2a245c604f9295f1a87c3d0de82b8e51",
+  "development_readiness.json": "5acb7e7e82ae5962ba8fc4d65a1b177828afa0691e8723c75aa238b12bb169d8",
+  "localizer_training.json": "ad6d0900a48d45860f018e488aa4fe676ddacce6785c6b571c87fce1c43baaf0",
+  "locked_fp_policy.json": "6eaa92a6a4a8224ba1a60adee304c013adc455f1839d19a5ad50718dbd168b48",
+  "manifest.json": "af8c54a10b07ddf18010dbf0d38df035b592564242da34bc12090415f35b2faa"
+}

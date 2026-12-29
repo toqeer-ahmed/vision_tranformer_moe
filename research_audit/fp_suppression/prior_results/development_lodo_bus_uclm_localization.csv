@@ -1,0 +1,9 @@
+dataset,generator,population,localizer,lesion_groups,normal_groups,box_iou_pct,box_iou50_pct,normal_proposal_pct
+bus_uclm,deeplabv3,all,old_box,30,29,25.890247268516852,13.032235048901718,99.99999999999997
+bus_uclm,deeplabv3,all,dense_heatmap_box,30,29,27.901828526535095,24.18627705627706,67.9406481130619
+bus_uclm,deeplabv3,initial_empty,old_box,26,29,24.019403770926864,12.136752136752136,99.99999999999999
+bus_uclm,deeplabv3,initial_empty,dense_heatmap_box,26,29,15.564047662443484,10.074786324786324,64.2809438934921
+bus_uclm,swin_vanilla,all,old_box,30,29,25.890247268516852,13.032235048901718,99.99999999999997
+bus_uclm,swin_vanilla,all,dense_heatmap_box,30,29,27.901828526535095,24.18627705627706,67.9406481130619
+bus_uclm,swin_vanilla,initial_empty,old_box,19,29,15.309718086311563,5.263157894736841,100.0
+bus_uclm,swin_vanilla,initial_empty,dense_heatmap_box,19,29,17.405275960489977,13.96929824561403,68.99863389795775

@@ -1,0 +1,3782 @@
+{
+  "deeplabv3": {
+    "alternate_gated": 0.9,
+    "dense_joint": 0.8,
+    "dense_presence": 1.01,
+    "grid": {
+      "alternate_gated": [
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9171075837742515,
+              "detected_any_groups": 189,
+              "dice": 0.675698046999188,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9487457912457914,
+              "detected_any_groups": 24,
+              "dice": 0.6650889966624798,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7187767868202658,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.964478114478115,
+              "detected_any_groups": 792,
+              "dice": 0.7305927518710268,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9686528497409318,
+              "detected_any_groups": 386,
+              "dice": 0.7529176561472933,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5215179968701095,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.056859025841107136,
+          "mean_dice_gain": 0.03409935500664674,
+          "recover_records": 2701,
+          "threshold": 0.0
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9171075837742515,
+              "detected_any_groups": 189,
+              "dice": 0.675698046999188,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9487457912457914,
+              "detected_any_groups": 24,
+              "dice": 0.6650889966624798,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7187767868202658,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9644360269360276,
+              "detected_any_groups": 792,
+              "dice": 0.7305927259030848,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9686528497409318,
+              "detected_any_groups": 386,
+              "dice": 0.7529176561472933,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5215179968701095,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.05684850395558527,
+          "mean_dice_gain": 0.03409934851466123,
+          "recover_records": 2692,
+          "threshold": 0.1
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9171075837742515,
+              "detected_any_groups": 189,
+              "dice": 0.675698046999188,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9487457912457914,
+              "detected_any_groups": 24,
+              "dice": 0.6650889966624798,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7187767868202658,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9644360269360276,
+              "detected_any_groups": 792,
+              "dice": 0.7305927259030848,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9686528497409318,
+              "detected_any_groups": 386,
+              "dice": 0.7529176561472933,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5215179968701095,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.05684850395558527,
+          "mean_dice_gain": 0.03409934851466123,
+          "recover_records": 2692,
+          "threshold": 0.2
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9171075837742515,
+              "detected_any_groups": 189,
+              "dice": 0.675698046999188,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9487457912457914,
+              "detected_any_groups": 24,
+              "dice": 0.6650889966624798,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7187767868202658,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9644360269360276,
+              "detected_any_groups": 792,
+              "dice": 0.7305927259030848,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9686528497409318,
+              "detected_any_groups": 386,
+              "dice": 0.7529176561472933,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5215179968701095,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.05684850395558527,
+          "mean_dice_gain": 0.03409934851466123,
+          "recover_records": 2692,
+          "threshold": 0.3
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9171075837742515,
+              "detected_any_groups": 189,
+              "dice": 0.675698046999188,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9487457912457914,
+              "detected_any_groups": 24,
+              "dice": 0.6650889966624798,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7187767868202658,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9644360269360276,
+              "detected_any_groups": 792,
+              "dice": 0.7305927259030848,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9686528497409318,
+              "detected_any_groups": 386,
+              "dice": 0.7529176561472933,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5215179968701095,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.05684850395558527,
+          "mean_dice_gain": 0.03409934851466123,
+          "recover_records": 2692,
+          "threshold": 0.4
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9171075837742515,
+              "detected_any_groups": 189,
+              "dice": 0.675698046999188,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9487457912457914,
+              "detected_any_groups": 24,
+              "dice": 0.6650889966624798,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7187767868202658,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9644360269360276,
+              "detected_any_groups": 792,
+              "dice": 0.7305927259030848,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9686528497409318,
+              "detected_any_groups": 386,
+              "dice": 0.7529176561472933,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5215179968701095,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.05684850395558527,
+          "mean_dice_gain": 0.03409934851466123,
+          "recover_records": 2692,
+          "threshold": 0.5
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9051146384479728,
+              "detected_any_groups": 189,
+              "dice": 0.672829259951125,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6666666666666667,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9441348003848005,
+              "detected_any_groups": 24,
+              "dice": 0.66409845985569,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6951269744748012,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9604166666666671,
+              "detected_any_groups": 792,
+              "dice": 0.7296192984092722,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9671848013816917,
+              "detected_any_groups": 386,
+              "dice": 0.7525476981365136,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5144757433489827,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.05132566775161773,
+          "mean_dice_gain": 0.032798671174799954,
+          "recover_records": 2289,
+          "threshold": 0.6
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8920634920634931,
+              "detected_any_groups": 189,
+              "dice": 0.6658311936316668,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6666666666666667,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9350791646624982,
+              "detected_any_groups": 24,
+              "dice": 0.6599109488114167,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6506030201682381,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9502104377104381,
+              "detected_any_groups": 792,
+              "dice": 0.7248171206897894,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9663212435233153,
+              "detected_any_groups": 386,
+              "dice": 0.7523088902055202,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.48630672926447577,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.043031525521270875,
+          "mean_dice_gain": 0.02874203042124801,
+          "recover_records": 1758,
+          "threshold": 0.7
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8603174603174613,
+              "detected_any_groups": 189,
+              "dice": 0.6469296012947336,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6222222222222222,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9223801507134842,
+              "detected_any_groups": 24,
+              "dice": 0.6529267878690064,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6026982518286871,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9332702020202022,
+              "detected_any_groups": 792,
+              "dice": 0.7141957243586884,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9632987910189974,
+              "detected_any_groups": 386,
+              "dice": 0.7515526804603363,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4487480438184664,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.026929592048870965,
+          "mean_dice_gain": 0.019426190582340935,
+          "recover_records": 1013,
+          "threshold": 0.8
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8169312169312178,
+              "detected_any_groups": 189,
+              "dice": 0.6150332694765808,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5111111111111108,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.900669191919192,
+              "detected_any_groups": 24,
+              "dice": 0.6397091583341734,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5762072951203391,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9050294612794616,
+              "detected_any_groups": 792,
+              "dice": 0.6933415822970853,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9626943005181339,
+              "detected_any_groups": 386,
+              "dice": 0.751237068568051,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4158841940532082,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.003443983693336039,
+          "mean_dice_gain": 0.002855261755622368,
+          "recover_records": 122,
+          "threshold": 0.9
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8105820105820115,
+              "detected_any_groups": 189,
+              "dice": 0.6094893818460847,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.8982196969696971,
+              "detected_any_groups": 24,
+              "dice": 0.6380282525687848,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5755786484047358,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9004840067340071,
+              "detected_any_groups": 792,
+              "dice": 0.6893615036037801,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9622625215889455,
+              "detected_any_groups": 386,
+              "dice": 0.7510208936347513,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4158841940532082,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 0.95
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8105820105820115,
+              "detected_any_groups": 189,
+              "dice": 0.6094893818460847,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.8982196969696971,
+              "detected_any_groups": 24,
+              "dice": 0.6380282525687848,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5755786484047358,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9004840067340071,
+              "detected_any_groups": 792,
+              "dice": 0.6893615036037801,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9622625215889455,
+              "detected_any_groups": 386,
+              "dice": 0.7510208936347513,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4158841940532082,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 1.01
+        }
+      ],
+      "dense_joint": [
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8574955908289251,
+              "detected_any_groups": 189,
+              "dice": 0.6298539665337675,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9150462962962964,
+              "detected_any_groups": 24,
+              "dice": 0.6455924795707564,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6566572155702597,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9151094276094277,
+              "detected_any_groups": 792,
+              "dice": 0.6951702444727912,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.48787167449139285,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.020023179041421674,
+          "mean_dice_gain": 0.008513737073536365,
+          "recover_records": 1663,
+          "threshold": 0.0
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8507936507936519,
+              "detected_any_groups": 189,
+              "dice": 0.6282969810391053,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9147937710437711,
+              "detected_any_groups": 24,
+              "dice": 0.6455346329859882,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6556799319842804,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9147306397306398,
+              "detected_any_groups": 792,
+              "dice": 0.6951318931189099,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.48161189358372464,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.018189865749775075,
+          "mean_dice_gain": 0.008100441215208448,
+          "recover_records": 1584,
+          "threshold": 0.1
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8455026455026464,
+              "detected_any_groups": 189,
+              "dice": 0.6269579845440302,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9134842472342474,
+              "detected_any_groups": 24,
+              "dice": 0.6453521340127474,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6514988714988721,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9145622895622896,
+              "detected_any_groups": 792,
+              "dice": 0.6950936658949348,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47691705790297345,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.016497645932555205,
+          "mean_dice_gain": 0.007710510542135701,
+          "recover_records": 1509,
+          "threshold": 0.2
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8423280423280431,
+              "detected_any_groups": 189,
+              "dice": 0.6254493669884301,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9130212842712844,
+              "detected_any_groups": 24,
+              "dice": 0.6451363031376245,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6502693763563334,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.914351851851852,
+              "detected_any_groups": 792,
+              "dice": 0.6950433073506924,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47222222222222227,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.015535644970554235,
+          "mean_dice_gain": 0.007266808798394364,
+          "recover_records": 1436,
+          "threshold": 0.3
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8402116402116412,
+              "detected_any_groups": 189,
+              "dice": 0.624241297786509,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9123268398268399,
+              "detected_any_groups": 24,
+              "dice": 0.6451015913527945,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6458860543643159,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9142676767676768,
+              "detected_any_groups": 792,
+              "dice": 0.6950066407547302,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4675273865414711,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.014811889559298852,
+          "mean_dice_gain": 0.00694694690271605,
+          "recover_records": 1366,
+          "threshold": 0.4
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8391534391534401,
+              "detected_any_groups": 189,
+              "dice": 0.6240170573290333,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9117316017316018,
+              "detected_any_groups": 24,
+              "dice": 0.6449891051818668,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6443708545882465,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9140993265993266,
+              "detected_any_groups": 792,
+              "dice": 0.6949821802587572,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4628325508607199,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01435644222885149,
+          "mean_dice_gain": 0.006856650121621954,
+          "recover_records": 1303,
+          "threshold": 0.5
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8356261022927699,
+              "detected_any_groups": 189,
+              "dice": 0.6224990970502261,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9098432740099408,
+              "detected_any_groups": 24,
+              "dice": 0.6443954222472642,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6391444787096967,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9127314814814815,
+              "detected_any_groups": 792,
+              "dice": 0.6946652953412873,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4628325508607199,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.012660564803807423,
+          "mean_dice_gain": 0.006249518088902006,
+          "recover_records": 1079,
+          "threshold": 0.6
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8310405643738986,
+              "detected_any_groups": 189,
+              "dice": 0.620398216869569,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9049280503447171,
+              "detected_any_groups": 24,
+              "dice": 0.6418113907682892,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6254664256838176,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9094907407407411,
+              "detected_any_groups": 792,
+              "dice": 0.6936351959404545,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.46048513302034433,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.009475189222598573,
+          "mean_dice_gain": 0.004820765323785781,
+          "recover_records": 742,
+          "threshold": 0.7
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8250440917107592,
+              "detected_any_groups": 189,
+              "dice": 0.6180542201365243,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9032094757094759,
+              "detected_any_groups": 24,
+              "dice": 0.6409576202395337,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6037095674052202,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9040614478114479,
+              "detected_any_groups": 792,
+              "dice": 0.6912584091551023,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9626943005181339,
+              "detected_any_groups": 386,
+              "dice": 0.7512067827484641,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4440532081377152,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0058652699687889165,
+          "mean_dice_gain": 0.003394250156555867,
+          "recover_records": 320,
+          "threshold": 0.8
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8119929453262795,
+              "detected_any_groups": 189,
+              "dice": 0.610703794853281,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.8984722222222223,
+              "detected_any_groups": 24,
+              "dice": 0.638261612166164,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5775593247332382,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9008627946127948,
+              "detected_any_groups": 792,
+              "dice": 0.6896141005553307,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9622625215889455,
+              "detected_any_groups": 386,
+              "dice": 0.7510208936347513,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4158841940532082,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0005105619688952623,
+          "mean_dice_gain": 0.0004250923890314895,
+          "recover_records": 21,
+          "threshold": 0.9
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8105820105820115,
+              "detected_any_groups": 189,
+              "dice": 0.6094893818460847,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.8982196969696971,
+              "detected_any_groups": 24,
+              "dice": 0.6380282525687848,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5755786484047358,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9004840067340071,
+              "detected_any_groups": 792,
+              "dice": 0.6893615036037801,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9622625215889455,
+              "detected_any_groups": 386,
+              "dice": 0.7510208936347513,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4158841940532082,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 0.95
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8105820105820115,
+              "detected_any_groups": 189,
+              "dice": 0.6094893818460847,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.8982196969696971,
+              "detected_any_groups": 24,
+              "dice": 0.6380282525687848,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5755786484047358,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9004840067340071,
+              "detected_any_groups": 792,
+              "dice": 0.6893615036037801,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9622625215889455,
+              "detected_any_groups": 386,
+              "dice": 0.7510208936347513,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4158841940532082,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 1.01
+        }
+      ],
+      "dense_presence": [
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8592592592592602,
+              "detected_any_groups": 189,
+              "dice": 0.6299776053575352,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9204199735449736,
+              "detected_any_groups": 24,
+              "dice": 0.6458153316138993,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6620987707944236,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9162457912457914,
+              "detected_any_groups": 792,
+              "dice": 0.6953399181780604,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9650259067357505,
+              "detected_any_groups": 386,
+              "dice": 0.751446167919473,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4902190923317684,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.02235067372777863,
+          "mean_dice_gain": 0.00866974785389174,
+          "recover_records": 1934,
+          "threshold": 0.0
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8525573192239869,
+              "detected_any_groups": 189,
+              "dice": 0.6284206198628729,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9201674482924483,
+              "detected_any_groups": 24,
+              "dice": 0.6457574850291311,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6611214872084443,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9157828282828284,
+              "detected_any_groups": 792,
+              "dice": 0.6953009169318336,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9650259067357505,
+              "detected_any_groups": 386,
+              "dice": 0.751446167919473,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4839593114241002,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.02049631666508825,
+          "mean_dice_gain": 0.008256289522477422,
+          "recover_records": 1846,
+          "threshold": 0.1
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8472663139329816,
+              "detected_any_groups": 189,
+              "dice": 0.6270816233677978,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9188579244829246,
+              "detected_any_groups": 24,
+              "dice": 0.6455749860558903,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6568289440028577,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9156144781144783,
+              "detected_any_groups": 792,
+              "dice": 0.6952626897078584,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9650259067357505,
+              "detected_any_groups": 386,
+              "dice": 0.751446167919473,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.479264475743349,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.018804096847868434,
+          "mean_dice_gain": 0.007866358849404648,
+          "recover_records": 1764,
+          "threshold": 0.2
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8440917107583783,
+              "detected_any_groups": 189,
+              "dice": 0.6255730058121978,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9183949615199617,
+              "detected_any_groups": 24,
+              "dice": 0.6453591551807674,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.655599448860319,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.915361952861953,
+              "detected_any_groups": 792,
+              "dice": 0.6952062129277206,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9650259067357505,
+              "detected_any_groups": 386,
+              "dice": 0.751446167919473,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47456964006259783,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.017831574000345574,
+          "mean_dice_gain": 0.007421127546689443,
+          "recover_records": 1680,
+          "threshold": 0.3
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8416225749559093,
+              "detected_any_groups": 189,
+              "dice": 0.6243507349975796,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9177005170755171,
+              "detected_any_groups": 24,
+              "dice": 0.6453244433959374,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6512161268683013,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9152777777777779,
+              "detected_any_groups": 792,
+              "dice": 0.6951695463317584,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9641623488773738,
+              "detected_any_groups": 386,
+              "dice": 0.7513940535644534,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.46987480438184664,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01680374570297924,
+          "mean_dice_gain": 0.00708468665908199,
+          "recover_records": 1594,
+          "threshold": 0.4
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8402116402116412,
+              "detected_any_groups": 189,
+              "dice": 0.6240832229248907,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9159478715728716,
+              "detected_any_groups": 24,
+              "dice": 0.6451982258656611,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.649700927092232,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9151094276094277,
+              "detected_any_groups": 792,
+              "dice": 0.6951450858357855,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9641623488773738,
+              "detected_any_groups": 386,
+              "dice": 0.7513940535644534,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.46517996870109546,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.015970763099163288,
+          "mean_dice_gain": 0.006980139134347446,
+          "recover_records": 1507,
+          "threshold": 0.5
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8373897707231049,
+              "detected_any_groups": 189,
+              "dice": 0.622675396973192,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9139052228635564,
+              "detected_any_groups": 24,
+              "dice": 0.6446134023405627,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6435169419952034,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9145622895622898,
+              "detected_any_groups": 792,
+              "dice": 0.6950178364259162,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.46517996870109546,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.014574671144997137,
+          "mean_dice_gain": 0.006436223364125332,
+          "recover_records": 1392,
+          "threshold": 0.6
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8338624338624349,
+              "detected_any_groups": 189,
+              "dice": 0.6210231172334919,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9121415544332212,
+              "detected_any_groups": 24,
+              "dice": 0.6443722840450443,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6351545314588798,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9142255892255895,
+              "detected_any_groups": 792,
+              "dice": 0.6949336719265624,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9639896373056986,
+              "detected_any_groups": 386,
+              "dice": 0.7513382893702314,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.46517996870109546,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.013167744738070752,
+          "mean_dice_gain": 0.005941832730482266,
+          "recover_records": 1254,
+          "threshold": 0.7
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8320987654320997,
+              "detected_any_groups": 189,
+              "dice": 0.6200881643202767,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9102786796536798,
+              "detected_any_groups": 24,
+              "dice": 0.6439504000054876,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6240961695309526,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9140361952861955,
+              "detected_any_groups": 792,
+              "dice": 0.6948585703399025,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9635578583765103,
+              "detected_any_groups": 386,
+              "dice": 0.7512440507536916,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.46283255086071984,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.012105815718456037,
+          "mean_dice_gain": 0.005560288441489369,
+          "recover_records": 1111,
+          "threshold": 0.8
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8306878306878316,
+              "detected_any_groups": 189,
+              "dice": 0.6194484046446096,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9096789321789324,
+              "detected_any_groups": 24,
+              "dice": 0.6437412643405138,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6140312505529902,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9133627946127948,
+              "detected_any_groups": 792,
+              "dice": 0.6947187291667755,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9635578583765103,
+              "detected_any_groups": 386,
+              "dice": 0.7512440507536916,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4604851330203443,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.011434794995351966,
+          "mean_dice_gain": 0.005313104313047379,
+          "recover_records": 950,
+          "threshold": 0.9
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8282186948853625,
+              "detected_any_groups": 189,
+              "dice": 0.6178591589504668,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9090295815295817,
+              "detected_any_groups": 24,
+              "dice": 0.6435016814929138,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6113851124720695,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9127735690235692,
+              "detected_any_groups": 792,
+              "dice": 0.6945610637170747,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9635578583765103,
+              "detected_any_groups": 386,
+              "dice": 0.7512440507536916,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4440532081377152,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.010507866985090625,
+          "mean_dice_gain": 0.004816480815186486,
+          "recover_records": 809,
+          "threshold": 0.95
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8105820105820115,
+              "detected_any_groups": 189,
+              "dice": 0.6094893818460847,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.8982196969696971,
+              "detected_any_groups": 24,
+              "dice": 0.6380282525687848,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5755786484047358,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9004840067340071,
+              "detected_any_groups": 792,
+              "dice": 0.6893615036037801,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9622625215889455,
+              "detected_any_groups": 386,
+              "dice": 0.7510208936347513,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4158841940532082,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 1.01
+        }
+      ],
+      "old_gated": [
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9569664902998247,
+              "detected_any_groups": 189,
+              "dice": 0.657650824983157,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.9111111111111113,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9556860269360271,
+              "detected_any_groups": 24,
+              "dice": 0.6539603451618757,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.8773856658639279,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9674031986531991,
+              "detected_any_groups": 792,
+              "dice": 0.7109521920704063,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9746977547495673,
+              "detected_any_groups": 386,
+              "dice": 0.7540757982398114,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.8955399061032864,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.07080130869098927,
+          "mean_dice_gain": 0.022184782200462355,
+          "recover_records": 3805,
+          "threshold": 0.0
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9372134038800717,
+              "detected_any_groups": 189,
+              "dice": 0.6523161393129677,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.9111111111111113,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9535684223184224,
+              "detected_any_groups": 24,
+              "dice": 0.6532696004467593,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.8115694450477068,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9626052188552193,
+              "detected_any_groups": 792,
+              "dice": 0.709836440443364,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9734024179620027,
+              "detected_any_groups": 386,
+              "dice": 0.7540072114348395,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.7636932707355243,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.06381030678526373,
+          "mean_dice_gain": 0.020382339996132398,
+          "recover_records": 3233,
+          "threshold": 0.1
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.925925925925927,
+              "detected_any_groups": 189,
+              "dice": 0.6477781648769596,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.8888888888888891,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9507718053551387,
+              "detected_any_groups": 24,
+              "dice": 0.6520841369069249,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7628483111091815,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9599957912457918,
+              "detected_any_groups": 792,
+              "dice": 0.7090670743793545,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9734024179620027,
+              "detected_any_groups": 386,
+              "dice": 0.7540072114348395,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.7194835680751174,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.05963692615354976,
+          "mean_dice_gain": 0.018759138986169377,
+          "recover_records": 2889,
+          "threshold": 0.2
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.910052910052911,
+              "detected_any_groups": 189,
+              "dice": 0.6409391505027441,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.7333333333333335,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.94763778659612,
+              "detected_any_groups": 24,
+              "dice": 0.6512263909916873,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7259864612038532,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.955934343434344,
+              "detected_any_groups": 792,
+              "dice": 0.7076286520392348,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9734024179620027,
+              "detected_any_groups": 386,
+              "dice": 0.7540072114348395,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.6541471048513303,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.05386980554267912,
+          "mean_dice_gain": 0.016475343328776176,
+          "recover_records": 2541,
+          "threshold": 0.3
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.889947089947091,
+              "detected_any_groups": 189,
+              "dice": 0.6340953425447653,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6666666666666667,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9455730920314255,
+              "detected_any_groups": 24,
+              "dice": 0.6504982644368413,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7004768902594997,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9508417508417516,
+              "detected_any_groups": 792,
+              "dice": 0.7055808308125346,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9734024179620027,
+              "detected_any_groups": 386,
+              "dice": 0.7540072114348395,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.6130672926447575,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.0470540287269024,
+          "mean_dice_gain": 0.014070404393894953,
+          "recover_records": 2212,
+          "threshold": 0.4
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8779541446208122,
+              "detected_any_groups": 189,
+              "dice": 0.6310040485697002,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6222222222222222,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9434322390572393,
+              "detected_any_groups": 24,
+              "dice": 0.6499351568597015,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6790271081575436,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9458754208754214,
+              "detected_any_groups": 792,
+              "dice": 0.703806732049548,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.972538860103626,
+              "detected_any_groups": 386,
+              "dice": 0.7537848466029937,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5692488262910799,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.042063107195609434,
+          "mean_dice_gain": 0.012657688107135606,
+          "recover_records": 1928,
+          "threshold": 0.5
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8680776014109358,
+              "detected_any_groups": 189,
+              "dice": 0.6285124356685625,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5333333333333331,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9418118686868688,
+              "detected_any_groups": 24,
+              "dice": 0.649622092107965,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6652077230338107,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9397095959595964,
+              "detected_any_groups": 792,
+              "dice": 0.7018494359949058,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9706390328151978,
+              "detected_any_groups": 386,
+              "dice": 0.7534700536080654,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5285602503912363,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.03717246574948441,
+          "mean_dice_gain": 0.011388496431524425,
+          "recover_records": 1658,
+          "threshold": 0.6
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8620811287477964,
+              "detected_any_groups": 189,
+              "dice": 0.6263292013428541,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5111111111111108,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9399454866121534,
+              "detected_any_groups": 24,
+              "dice": 0.6489619189663894,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.654316400185966,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9338594276094283,
+              "detected_any_groups": 792,
+              "dice": 0.6997648691463395,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9706390328151978,
+              "detected_any_groups": 386,
+              "dice": 0.7534700536080654,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.49804381846635376,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.03374420997747868,
+          "mean_dice_gain": 0.010156502852561866,
+          "recover_records": 1425,
+          "threshold": 0.7
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.856084656084657,
+              "detected_any_groups": 189,
+              "dice": 0.6244821453040372,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9350124258457593,
+              "detected_any_groups": 24,
+              "dice": 0.647613562698514,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6358385495342023,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9260521885521891,
+              "detected_any_groups": 792,
+              "dice": 0.6969929644722248,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.969602763385146,
+              "detected_any_groups": 386,
+              "dice": 0.753255180799525,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4839593114241002,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.028800949498272527,
+          "mean_dice_gain": 0.008610955405225024,
+          "recover_records": 1114,
+          "threshold": 0.8
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8469135802469145,
+              "detected_any_groups": 189,
+              "dice": 0.621185496027057,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9313339746673082,
+              "detected_any_groups": 24,
+              "dice": 0.6466220202712488,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.619671882063187,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.918497474747475,
+              "detected_any_groups": 792,
+              "dice": 0.6944221168442459,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9674438687392046,
+              "detected_any_groups": 386,
+              "dice": 0.7527934165745821,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4534428794992176,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.023160165631560287,
+          "mean_dice_gain": 0.006780754515933213,
+          "recover_records": 813,
+          "threshold": 0.9
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8398589065255742,
+              "detected_any_groups": 189,
+              "dice": 0.6188111467392153,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9268165784832453,
+              "detected_any_groups": 24,
+              "dice": 0.6454050853173041,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6057787059960978,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9132154882154886,
+              "detected_any_groups": 792,
+              "dice": 0.6930124315771515,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9670120898100164,
+              "detected_any_groups": 386,
+              "dice": 0.7527854886774079,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4440532081377152,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01883870678991581,
+          "mean_dice_gain": 0.005528530164419482,
+          "recover_records": 600,
+          "threshold": 0.95
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.8105820105820115,
+              "detected_any_groups": 189,
+              "dice": 0.6094893818460847,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.48888888888888865,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.8982196969696971,
+              "detected_any_groups": 24,
+              "dice": 0.6380282525687848,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5755786484047358,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9004840067340071,
+              "detected_any_groups": 792,
+              "dice": 0.6893615036037801,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9622625215889455,
+              "detected_any_groups": 386,
+              "dice": 0.7510208936347513,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4158841940532082,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 1.01
+        }
+      ]
+    },
+    "normal_support": true,
+    "old_frozen": 1.01,
+    "old_gated": 1.01
+  },
+  "swin_vanilla": {
+    "alternate_gated": 0.9,
+    "dense_joint": 0.9,
+    "dense_presence": 1.01,
+    "grid": {
+      "alternate_gated": [
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9231040564373908,
+              "detected_any_groups": 189,
+              "dice": 0.7023845505705469,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9598451779701781,
+              "detected_any_groups": 24,
+              "dice": 0.6853065866489186,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7255404016273589,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9744107744107751,
+              "detected_any_groups": 792,
+              "dice": 0.764666668210895,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9691709844559577,
+              "detected_any_groups": 386,
+              "dice": 0.7540142877655485,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47535211267605637,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01243999085455269,
+          "mean_dice_gain": 0.007172157693382669,
+          "recover_records": 1182,
+          "threshold": 0.0
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9231040564373908,
+              "detected_any_groups": 189,
+              "dice": 0.7023845505705469,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9595926527176528,
+              "detected_any_groups": 24,
+              "dice": 0.6853059177078524,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7255404016273589,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9744107744107751,
+              "detected_any_groups": 792,
+              "dice": 0.764666668210895,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9691709844559577,
+              "detected_any_groups": 386,
+              "dice": 0.7540142877655485,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47535211267605637,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01237685954142137,
+          "mean_dice_gain": 0.007171990458116118,
+          "recover_records": 1174,
+          "threshold": 0.1
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9231040564373908,
+              "detected_any_groups": 189,
+              "dice": 0.7023845505705469,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9595926527176528,
+              "detected_any_groups": 24,
+              "dice": 0.6853059177078524,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7255404016273589,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9744107744107751,
+              "detected_any_groups": 792,
+              "dice": 0.764666668210895,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9691709844559577,
+              "detected_any_groups": 386,
+              "dice": 0.7540142877655485,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47535211267605637,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01237685954142137,
+          "mean_dice_gain": 0.007171990458116118,
+          "recover_records": 1174,
+          "threshold": 0.2
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9231040564373908,
+              "detected_any_groups": 189,
+              "dice": 0.7023845505705469,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9595926527176528,
+              "detected_any_groups": 24,
+              "dice": 0.6853059177078524,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7255404016273589,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9744107744107751,
+              "detected_any_groups": 792,
+              "dice": 0.764666668210895,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9691709844559577,
+              "detected_any_groups": 386,
+              "dice": 0.7540142877655485,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47535211267605637,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01237685954142137,
+          "mean_dice_gain": 0.007171990458116118,
+          "recover_records": 1174,
+          "threshold": 0.3
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9231040564373908,
+              "detected_any_groups": 189,
+              "dice": 0.7023845505705469,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9595926527176528,
+              "detected_any_groups": 24,
+              "dice": 0.6853059177078524,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7255404016273589,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9744107744107751,
+              "detected_any_groups": 792,
+              "dice": 0.764666668210895,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9691709844559577,
+              "detected_any_groups": 386,
+              "dice": 0.7540142877655485,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47535211267605637,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01237685954142137,
+          "mean_dice_gain": 0.007171990458116118,
+          "recover_records": 1174,
+          "threshold": 0.4
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9231040564373908,
+              "detected_any_groups": 189,
+              "dice": 0.7023845505705469,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9595926527176528,
+              "detected_any_groups": 24,
+              "dice": 0.6853059177078524,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7255404016273589,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9744107744107751,
+              "detected_any_groups": 792,
+              "dice": 0.764666668210895,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9691709844559577,
+              "detected_any_groups": 386,
+              "dice": 0.7540142877655485,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.47535211267605637,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.01237685954142137,
+          "mean_dice_gain": 0.007171990458116118,
+          "recover_records": 1174,
+          "threshold": 0.5
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9202821869488547,
+              "detected_any_groups": 189,
+              "dice": 0.7017983710243815,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9577913059163061,
+              "detected_any_groups": 24,
+              "dice": 0.684694397684556,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7124320204754995,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9737794612794617,
+              "detected_any_groups": 792,
+              "dice": 0.7645546963333938,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9678756476683928,
+              "detected_any_groups": 386,
+              "dice": 0.7539672203032564,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.465962441314554,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.0107393929892311,
+          "mean_dice_gain": 0.006832805730802305,
+          "recover_records": 921,
+          "threshold": 0.6
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9174603174603185,
+              "detected_any_groups": 189,
+              "dice": 0.7006242386368249,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.955612774571108,
+              "detected_any_groups": 24,
+              "dice": 0.6836159953187936,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6675742775742782,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9720749158249163,
+              "detected_any_groups": 792,
+              "dice": 0.7636609384560714,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9678756476683928,
+              "detected_any_groups": 386,
+              "dice": 0.7539672203032564,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4284037558685446,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.009063156417161211,
+          "mean_dice_gain": 0.006046232573141963,
+          "recover_records": 597,
+          "threshold": 0.7
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9121693121693132,
+              "detected_any_groups": 189,
+              "dice": 0.6975493700024192,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6444444444444445,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9499068061568063,
+              "detected_any_groups": 24,
+              "dice": 0.6801402522937318,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6230914013522715,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9701599326599332,
+              "detected_any_groups": 792,
+              "dice": 0.7624417713215887,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9662924582613693,
+              "detected_any_groups": 386,
+              "dice": 0.7530514868903715,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.38928012519561817,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.005439369847832776,
+          "mean_dice_gain": 0.003874854521433213,
+          "recover_records": 280,
+          "threshold": 0.8
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.907936507936509,
+              "detected_any_groups": 189,
+              "dice": 0.6949020546933752,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9434456669873337,
+              "detected_any_groups": 24,
+              "dice": 0.6754354019439679,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.595227027400941,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9684132996633,
+              "detected_any_groups": 792,
+              "dice": 0.7611442895138152,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.961686816350028,
+              "detected_any_groups": 386,
+              "dice": 0.7500905135228828,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3658059467918623,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.001177815270269944,
+          "mean_dice_gain": 0.0009721993129156725,
+          "recover_records": 47,
+          "threshold": 0.9
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9061728395061739,
+              "detected_any_groups": 189,
+              "dice": 0.6934181444894495,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.941698332531666,
+              "detected_any_groups": 24,
+              "dice": 0.6739828301610586,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5902377171942395,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9683291245791249,
+              "detected_any_groups": 792,
+              "dice": 0.7610760478609462,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9608232584916514,
+              "detected_any_groups": 386,
+              "dice": 0.7493260317599161,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3658059467918623,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 6.313131313132048e-05,
+          "mean_dice_gain": 2.989796224800445e-05,
+          "recover_records": 4,
+          "threshold": 0.95
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9061728395061739,
+              "detected_any_groups": 189,
+              "dice": 0.6934181444894495,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9414458072791407,
+              "detected_any_groups": 24,
+              "dice": 0.6738632383120666,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5893622963188185,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9683291245791249,
+              "detected_any_groups": 792,
+              "dice": 0.7610760478609462,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9608232584916514,
+              "detected_any_groups": 386,
+              "dice": 0.7493260317599161,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3658059467918623,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 1.01
+        }
+      ],
+      "dense_joint": [
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9216931216931228,
+              "detected_any_groups": 189,
+              "dice": 0.7002581627280732,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9524187309603978,
+              "detected_any_groups": 24,
+              "dice": 0.6801049186645118,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6735830674961116,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9697180134680139,
+              "detected_any_groups": 792,
+              "dice": 0.7613639668380044,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9700345423143342,
+              "detected_any_groups": 386,
+              "dice": 0.7535066264169346,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4350547730829421,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.00927334464494442,
+          "mean_dice_gain": 0.0043875530562864085,
+          "recover_records": 976,
+          "threshold": 0.0
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9185185185185196,
+              "detected_any_groups": 189,
+              "dice": 0.6992959430898392,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9521662057078725,
+              "detected_any_groups": 24,
+              "dice": 0.6799151868836277,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6714676466850387,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9695917508417513,
+              "detected_any_groups": 792,
+              "dice": 0.7613409279969772,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9697466896948753,
+              "detected_any_groups": 386,
+              "dice": 0.7534243828113749,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4280125195618153,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.00831303372673195,
+          "mean_dice_gain": 0.004073244589860164,
+          "recover_records": 873,
+          "threshold": 0.1
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9171075837742515,
+              "detected_any_groups": 189,
+              "dice": 0.6989581472035494,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9513581248997918,
+              "detected_any_groups": 24,
+              "dice": 0.6798928165718374,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6670790883834368,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9695496632996637,
+              "detected_any_groups": 792,
+              "dice": 0.7613399104574019,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9694588370754165,
+              "detected_any_groups": 386,
+              "dice": 0.7533058958227321,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.42331768388106417,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.00767579479825814,
+          "mean_dice_gain": 0.00395332690828562,
+          "recover_records": 797,
+          "threshold": 0.2
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9160493827160504,
+              "detected_any_groups": 189,
+              "dice": 0.6983647742456677,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9513581248997918,
+              "detected_any_groups": 24,
+              "dice": 0.6798928165718374,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6644550779333394,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9695075757575762,
+              "detected_any_groups": 792,
+              "dice": 0.7613394311514866,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9694588370754165,
+              "detected_any_groups": 386,
+              "dice": 0.7533058958227321,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.418622848200313,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.007400722648185976,
+          "mean_dice_gain": 0.003804863842336359,
+          "recover_records": 752,
+          "threshold": 0.3
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9153439153439165,
+              "detected_any_groups": 189,
+              "dice": 0.6980590240622276,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9504939273689275,
+              "detected_any_groups": 24,
+              "dice": 0.6794046303424945,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6593831772092648,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.969255050505051,
+              "detected_any_groups": 792,
+              "dice": 0.7612776340351839,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9690270581462282,
+              "detected_any_groups": 386,
+              "dice": 0.7533011279301478,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.418622848200313,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.006837230377008063,
+          "mean_dice_gain": 0.0035897384869188753,
+          "recover_records": 700,
+          "threshold": 0.4
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9146384479717824,
+              "detected_any_groups": 189,
+              "dice": 0.6979032484163284,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9504939273689275,
+              "detected_any_groups": 24,
+              "dice": 0.6794046303424945,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6570407611711966,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.969255050505051,
+              "detected_any_groups": 792,
+              "dice": 0.7612776340351839,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9690270581462282,
+              "detected_any_groups": 386,
+              "dice": 0.7533011279301478,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.40923317683881066,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.006660863533974548,
+          "mean_dice_gain": 0.0035507945754440773,
+          "recover_records": 659,
+          "threshold": 0.5
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9142857142857154,
+              "detected_any_groups": 189,
+              "dice": 0.6977114234396259,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9488865840949176,
+              "detected_any_groups": 24,
+              "dice": 0.678520181945997,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6496844862062259,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9690446127946134,
+              "detected_any_groups": 792,
+              "dice": 0.7612276675688917,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.96859527921704,
+              "detected_any_groups": 386,
+              "dice": 0.7532976926587698,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.40923317683881066,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.006010290134048857,
+          "mean_dice_gain": 0.003268375797726486,
+          "recover_records": 539,
+          "threshold": 0.6
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9135802469135813,
+              "detected_any_groups": 189,
+              "dice": 0.6974464760420981,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9476695526695529,
+              "detected_any_groups": 24,
+              "dice": 0.6779093162269189,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.635394790394791,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9687500000000006,
+              "detected_any_groups": 792,
+              "dice": 0.7611966318300778,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9675877950489341,
+              "detected_any_groups": 386,
+              "dice": 0.7530251609991969,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4057120500782473,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.005204141193994483,
+          "mean_dice_gain": 0.002973530668978319,
+          "recover_records": 394,
+          "threshold": 0.7
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9111111111111122,
+              "detected_any_groups": 189,
+              "dice": 0.6966646146008318,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9454389129389131,
+              "detected_any_groups": 24,
+              "dice": 0.6765699908372566,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6161196452500806,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9684553872053876,
+              "detected_any_groups": 792,
+              "dice": 0.7611163144893436,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.966868163500287,
+              "detected_any_groups": 386,
+              "dice": 0.7527033764500912,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3963223787167449,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.0037756362249022624,
+          "mean_dice_gain": 0.002342708488786205,
+          "recover_records": 205,
+          "threshold": 0.8
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.907231040564375,
+              "detected_any_groups": 189,
+              "dice": 0.694206604340869,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9424270482603818,
+              "detected_any_groups": 24,
+              "dice": 0.6745990842839551,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5927630018934371,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9683291245791249,
+              "detected_any_groups": 792,
+              "dice": 0.7610760478609462,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.961686816350028,
+              "detected_any_groups": 386,
+              "dice": 0.7500985734402392,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3658059467918623,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0007257499744546814,
+          "mean_dice_gain": 0.0005742118759077819,
+          "recover_records": 23,
+          "threshold": 0.9
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9061728395061739,
+              "detected_any_groups": 189,
+              "dice": 0.6934181444894495,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9414458072791407,
+              "detected_any_groups": 24,
+              "dice": 0.6738632383120666,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5893622963188185,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9683291245791249,
+              "detected_any_groups": 792,
+              "dice": 0.7610760478609462,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9608232584916514,
+              "detected_any_groups": 386,
+              "dice": 0.7493260317599161,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3658059467918623,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 0.95
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9061728395061739,
+              "detected_any_groups": 189,
+              "dice": 0.6934181444894495,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9414458072791407,
+              "detected_any_groups": 24,
+              "dice": 0.6738632383120666,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5893622963188185,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9683291245791249,
+              "detected_any_groups": 792,
+              "dice": 0.7610760478609462,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9608232584916514,
+              "detected_any_groups": 386,
+              "dice": 0.7493260317599161,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3658059467918623,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 1.01
+        }
+      ],
+      "dense_presence": [
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9216931216931228,
+              "detected_any_groups": 189,
+              "dice": 0.7002581627280732,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9538497073913741,
+              "detected_any_groups": 24,
+              "dice": 0.6806532383586823,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6780878863487565,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9697180134680139,
+              "detected_any_groups": 792,
+              "dice": 0.7613639668380044,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9700345423143342,
+              "detected_any_groups": 386,
+              "dice": 0.7535066264169346,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4350547730829421,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.009631088752688505,
+          "mean_dice_gain": 0.004524632979829024,
+          "recover_records": 1142,
+          "threshold": 0.0
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9185185185185196,
+              "detected_any_groups": 189,
+              "dice": 0.6992959430898392,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9535971821388489,
+              "detected_any_groups": 24,
+              "dice": 0.6804635065777982,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6759724655376835,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9695917508417513,
+              "detected_any_groups": 792,
+              "dice": 0.7613409279969772,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9697466896948753,
+              "detected_any_groups": 386,
+              "dice": 0.7534243828113749,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4280125195618153,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.008670777834476062,
+          "mean_dice_gain": 0.00421032451340278,
+          "recover_records": 1033,
+          "threshold": 0.1
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9171075837742515,
+              "detected_any_groups": 189,
+              "dice": 0.6989581472035494,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9527891013307681,
+              "detected_any_groups": 24,
+              "dice": 0.6804411362660079,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6715839072360819,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9695496632996637,
+              "detected_any_groups": 792,
+              "dice": 0.7613399104574019,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9694588370754165,
+              "detected_any_groups": 386,
+              "dice": 0.7533058958227321,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.42331768388106417,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.008033538906002224,
+          "mean_dice_gain": 0.004090406831828236,
+          "recover_records": 952,
+          "threshold": 0.2
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9160493827160504,
+              "detected_any_groups": 189,
+              "dice": 0.6983647742456677,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9527891013307681,
+              "detected_any_groups": 24,
+              "dice": 0.6804411362660079,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6689598967859843,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9695075757575762,
+              "detected_any_groups": 792,
+              "dice": 0.7613394311514866,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9694588370754165,
+              "detected_any_groups": 386,
+              "dice": 0.7533058958227321,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.418622848200313,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.00775846675593006,
+          "mean_dice_gain": 0.003941943765878975,
+          "recover_records": 901,
+          "threshold": 0.3
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9153439153439165,
+              "detected_any_groups": 189,
+              "dice": 0.6980590240622276,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.951924903799904,
+              "detected_any_groups": 24,
+              "dice": 0.679952950036665,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6638879960619097,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.969255050505051,
+              "detected_any_groups": 792,
+              "dice": 0.7612776340351839,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9690270581462282,
+              "detected_any_groups": 386,
+              "dice": 0.7533011279301478,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.418622848200313,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.0071949744847522035,
+          "mean_dice_gain": 0.003726818410461491,
+          "recover_records": 841,
+          "threshold": 0.4
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9146384479717824,
+              "detected_any_groups": 189,
+              "dice": 0.6979032484163284,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.951924903799904,
+              "detected_any_groups": 24,
+              "dice": 0.679952950036665,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6615455800238415,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.969255050505051,
+              "detected_any_groups": 792,
+              "dice": 0.7612776340351839,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9690270581462282,
+              "detected_any_groups": 386,
+              "dice": 0.7533011279301478,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.40923317683881066,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.007018607641718688,
+          "mean_dice_gain": 0.003687874498986693,
+          "recover_records": 774,
+          "threshold": 0.5
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9142857142857154,
+              "detected_any_groups": 189,
+              "dice": 0.6977114234396259,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.950317560525894,
+              "detected_any_groups": 24,
+              "dice": 0.6790685016401674,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6538638816899692,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9691287878787884,
+              "detected_any_groups": 792,
+              "dice": 0.7612546412632035,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.96859527921704,
+              "detected_any_groups": 386,
+              "dice": 0.7532976926587698,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.40923317683881066,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.006389078012836724,
+          "mean_dice_gain": 0.0034121991448470557,
+          "recover_records": 671,
+          "threshold": 0.6
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9135802469135813,
+              "detected_any_groups": 189,
+              "dice": 0.6974464760420981,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9494091710758379,
+              "detected_any_groups": 24,
+              "dice": 0.6785541113187219,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6432596308683272,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9691287878787884,
+              "detected_any_groups": 792,
+              "dice": 0.7612546412632035,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9675877950489341,
+              "detected_any_groups": 386,
+              "dice": 0.7530251609991969,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.40805946791862285,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.0057337427652627004,
+          "mean_dice_gain": 0.0031492318002105113,
+          "recover_records": 569,
+          "threshold": 0.7
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9128747795414472,
+              "detected_any_groups": 189,
+              "dice": 0.6971237660161708,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9479361071027739,
+              "detected_any_groups": 24,
+              "dice": 0.6776813291265043,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6331357611792401,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9690446127946133,
+              "detected_any_groups": 792,
+              "dice": 0.7612257080637033,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9671560161197458,
+              "detected_any_groups": 386,
+              "dice": 0.7529309223826571,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4057120500782473,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.005060121425622316,
+          "mean_dice_gain": 0.002819565791664258,
+          "recover_records": 486,
+          "threshold": 0.8
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9125220458553802,
+              "detected_any_groups": 189,
+              "dice": 0.6969241874918451,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.947473144139811,
+              "detected_any_groups": 24,
+              "dice": 0.6772704617132397,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6248953301127219,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9689604377104382,
+              "detected_any_groups": 792,
+              "dice": 0.7612036381235772,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.966868163500287,
+              "detected_any_groups": 386,
+              "dice": 0.7527033764500912,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4033646322378717,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.004763190337456369,
+          "mean_dice_gain": 0.0026045503390937086,
+          "recover_records": 405,
+          "threshold": 0.9
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9111111111111122,
+              "detected_any_groups": 189,
+              "dice": 0.6962658086365461,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9472206188872856,
+              "detected_any_groups": 24,
+              "dice": 0.6770371021158603,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.621065874544136,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9688762626262631,
+              "detected_any_groups": 792,
+              "dice": 0.7611623344335275,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.966868163500287,
+              "detected_any_groups": 386,
+              "dice": 0.7527033764500912,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.39162754303599373,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.004326281567214263,
+          "mean_dice_gain": 0.002371289803411697,
+          "recover_records": 320,
+          "threshold": 0.95
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9061728395061739,
+              "detected_any_groups": 189,
+              "dice": 0.6934181444894495,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9414458072791407,
+              "detected_any_groups": 24,
+              "dice": 0.6738632383120666,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5893622963188185,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9683291245791249,
+              "detected_any_groups": 792,
+              "dice": 0.7610760478609462,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9608232584916514,
+              "detected_any_groups": 386,
+              "dice": 0.7493260317599161,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3658059467918623,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 1.01
+        }
+      ],
+      "old_gated": [
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9622574955908301,
+              "detected_any_groups": 189,
+              "dice": 0.7094263786521537,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.9555555555555557,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.967181838223505,
+              "detected_any_groups": 24,
+              "dice": 0.6798200248853985,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.8966140944401825,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9832912457912464,
+              "detected_any_groups": 792,
+              "dice": 0.7661290669058585,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9775474956822098,
+              "detected_any_groups": 386,
+              "dice": 0.7544985532792866,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.8470266040688575,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.02837676135792508,
+          "mean_dice_gain": 0.008047640325079736,
+          "recover_records": 2286,
+          "threshold": 0.0
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9541446208112886,
+              "detected_any_groups": 189,
+              "dice": 0.7077020855324005,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.9333333333333336,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9642581569664904,
+              "detected_any_groups": 24,
+              "dice": 0.6795489480415018,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.8240828977785509,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9804082491582498,
+              "detected_any_groups": 792,
+              "dice": 0.7653692975647054,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9749568221070802,
+              "detected_any_groups": 386,
+              "dice": 0.7539665246760036,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.7069640062597808,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.02424920479675452,
+          "mean_dice_gain": 0.007225848348058228,
+          "recover_records": 1762,
+          "threshold": 0.1
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9492063492063504,
+              "detected_any_groups": 189,
+              "dice": 0.7059163393808578,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.8444444444444447,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9627345879429214,
+              "detected_any_groups": 24,
+              "dice": 0.6789580201841829,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7841336119596998,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9792508417508421,
+              "detected_any_groups": 792,
+              "dice": 0.764947046734664,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9746689694876214,
+              "detected_any_groups": 386,
+              "dice": 0.75385100380384,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.6764475743348982,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.022272429632911095,
+          "mean_dice_gain": 0.0064972369202915825,
+          "recover_records": 1512,
+          "threshold": 0.2
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9442680776014121,
+              "detected_any_groups": 189,
+              "dice": 0.7041507765142964,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.7777777777777779,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.961617865159532,
+              "detected_any_groups": 24,
+              "dice": 0.6786597875058257,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.7388936908502134,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.978619528619529,
+              "detected_any_groups": 792,
+              "dice": 0.7647574735264137,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9738054116292449,
+              "detected_any_groups": 386,
+              "dice": 0.7538251833346333,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.6251956181533646,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.020384963288406777,
+          "mean_dice_gain": 0.0059274396146976605,
+          "recover_records": 1240,
+          "threshold": 0.3
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9389770723104068,
+              "detected_any_groups": 189,
+              "dice": 0.7027833083468562,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.7555555555555558,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9605011423761425,
+              "detected_any_groups": 24,
+              "dice": 0.6783063431400105,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.705201384766603,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9777777777777782,
+              "detected_any_groups": 792,
+              "dice": 0.7644453104245276,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9732297063903272,
+              "detected_any_groups": 386,
+              "dice": 0.7537069104733477,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5794209702660407,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.018428667249640956,
+          "mean_dice_gain": 0.005389602490590895,
+          "recover_records": 1025,
+          "threshold": 0.4
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9354497354497365,
+              "detected_any_groups": 189,
+              "dice": 0.7021256531408065,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.7333333333333335,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9576932018598687,
+              "detected_any_groups": 24,
+              "dice": 0.6778686729504289,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6824940840158238,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9769781144781151,
+              "detected_any_groups": 792,
+              "dice": 0.7641123338616632,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9732297063903272,
+              "detected_any_groups": 386,
+              "dice": 0.7537069104733477,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5461658841940532,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.016644932080489172,
+          "mean_dice_gain": 0.005032527000966985,
+          "recover_records": 861,
+          "threshold": 0.5
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9315696649029993,
+              "detected_any_groups": 189,
+              "dice": 0.7009166730847988,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.688888888888889,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9554620610870612,
+              "detected_any_groups": 24,
+              "dice": 0.6772365700385148,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6621098225446058,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9759259259259265,
+              "detected_any_groups": 792,
+              "dice": 0.7637797041819149,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9717616580310872,
+              "detected_any_groups": 386,
+              "dice": 0.7530477632221927,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.5054773082942097,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.014487070022745824,
+          "mean_dice_gain": 0.004324312026260685,
+          "recover_records": 705,
+          "threshold": 0.6
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9294532627865972,
+              "detected_any_groups": 189,
+              "dice": 0.7002638080876493,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6444444444444445,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.953942901234568,
+              "detected_any_groups": 24,
+              "dice": 0.6768506667891361,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6459896625114023,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9748316498316504,
+              "detected_any_groups": 792,
+              "dice": 0.7634055311689414,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9713298791018989,
+              "detected_any_groups": 386,
+              "dice": 0.7530129277605063,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.4737871674491393,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.013196665774655919,
+          "mean_dice_gain": 0.003962367845963682,
+          "recover_records": 580,
+          "threshold": 0.7
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9259259259259269,
+              "detected_any_groups": 189,
+              "dice": 0.6985715739064744,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6222222222222222,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9512917869167871,
+              "detected_any_groups": 24,
+              "dice": 0.6759263851758317,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6280843472147826,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9732744107744115,
+              "detected_any_groups": 792,
+              "dice": 0.7627422255202039,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9698906160046048,
+              "detected_any_groups": 386,
+              "dice": 0.7525667326364257,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.45383411580594674,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.010902927441409832,
+          "mean_dice_gain": 0.003030863704139325,
+          "recover_records": 442,
+          "threshold": 0.8
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9209876543209887,
+              "detected_any_groups": 189,
+              "dice": 0.6967388169833878,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9491719777136445,
+              "detected_any_groups": 24,
+              "dice": 0.6756341480717267,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6117727361205627,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9718855218855224,
+              "detected_any_groups": 792,
+              "dice": 0.7622993788745211,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9672999424294753,
+              "detected_any_groups": 386,
+              "dice": 0.7518773331236042,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.40805946791862285,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": false,
+          "mean_detection_gain": 0.008143516623384972,
+          "mean_dice_gain": 0.0022165536577153644,
+          "recover_records": 294,
+          "threshold": 0.9
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9174603174603184,
+              "detected_any_groups": 189,
+              "dice": 0.6959627563024787,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.6,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9466995350328685,
+              "detected_any_groups": 24,
+              "dice": 0.6747373174400446,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.6052242121807345,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9707702020202025,
+              "detected_any_groups": 792,
+              "dice": 0.7619976016498182,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9672999424294753,
+              "detected_any_groups": 386,
+              "dice": 0.7518773331236042,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.39397496087636935,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0063647417716934385,
+          "mean_dice_gain": 0.0017228865233918367,
+          "recover_records": 209,
+          "threshold": 0.95
+        },
+        {
+          "domains": {
+            "breast": {
+              "detected_any": 0.9061728395061739,
+              "detected_any_groups": 189,
+              "dice": 0.6934181444894495,
+              "dice_groups": 189,
+              "fp_gt1pct": 0.5777777777777777,
+              "fp_gt1pct_groups": 3
+            },
+            "bus_uclm": {
+              "detected_any": 0.9414458072791407,
+              "detected_any_groups": 24,
+              "dice": 0.6738632383120666,
+              "dice_groups": 24,
+              "fp_gt1pct": 0.5893622963188185,
+              "fp_gt1pct_groups": 23
+            },
+            "busbra": {
+              "detected_any": 0.9683291245791249,
+              "detected_any_groups": 792,
+              "dice": 0.7610760478609462,
+              "dice_groups": 792
+            },
+            "busi": {
+              "detected_any": 0.9608232584916514,
+              "detected_any_groups": 386,
+              "dice": 0.7493260317599161,
+              "dice_groups": 386,
+              "fp_gt1pct": 0.3658059467918623,
+              "fp_gt1pct_groups": 71
+            }
+          },
+          "eligible": true,
+          "mean_detection_gain": 0.0,
+          "mean_dice_gain": 0.0,
+          "recover_records": 0,
+          "threshold": 1.01
+        }
+      ]
+    },
+    "normal_support": true,
+    "old_frozen": 1.01,
+    "old_gated": 0.95
+  }
+}

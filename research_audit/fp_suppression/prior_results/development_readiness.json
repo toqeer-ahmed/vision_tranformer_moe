@@ -1,0 +1,14 @@
+{
+  "deeplabv3": {
+    "criterion": ">=1 pp equal-domain detection gain; each domain <=3 pp FP increase, <=1 pp Dice/detection loss; >=2 domains with >=5 normal groups; descriptive",
+    "development_target_met": false,
+    "equal_domain_detection_gain_pp": 0.37724150103182363,
+    "worst_normal_fp_change_pp": 2.3412698412698414
+  },
+  "swin_vanilla": {
+    "criterion": ">=1 pp equal-domain detection gain; each domain <=3 pp FP increase, <=1 pp Dice/detection loss; >=2 domains with >=5 normal groups; descriptive",
+    "development_target_met": false,
+    "equal_domain_detection_gain_pp": 0.06656426011264721,
+    "worst_normal_fp_change_pp": 1.4492753623188404
+  }
+}
