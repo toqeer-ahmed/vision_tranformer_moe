@@ -1,0 +1,13 @@
+dataset,generator,population,contrast,groups,brier_delta,ci95_low,ci95_high,conditional_patient_ci
+busi_whu,deeplabv3,all,split_minus_confidence_calibrated,920,-0.01223051119552933,,,False
+busi_whu,deeplabv3,all,split_minus_pooled,920,-0.008019576764374842,,,False
+busi_whu,deeplabv3,initial_empty,split_minus_confidence_calibrated,306,0.03445253725521272,,,False
+busi_whu,deeplabv3,initial_empty,split_minus_pooled,306,-0.07737093541106622,,,False
+busi_whu,deeplabv3,initial_nonempty,split_minus_confidence_calibrated,919,-0.029064108930574373,,,False
+busi_whu,deeplabv3,initial_nonempty,split_minus_pooled,919,-0.00882474901731301,,,False
+busi_whu,swin_vanilla,all,split_minus_confidence_calibrated,920,-0.024215005479938007,,,False
+busi_whu,swin_vanilla,all,split_minus_pooled,920,-0.011156266324445958,,,False
+busi_whu,swin_vanilla,initial_empty,split_minus_confidence_calibrated,184,-0.02771924628742238,,,False
+busi_whu,swin_vanilla,initial_empty,split_minus_pooled,184,-0.19736898666070135,,,False
+busi_whu,swin_vanilla,initial_nonempty,split_minus_confidence_calibrated,920,-0.02721410576360202,,,False
+busi_whu,swin_vanilla,initial_nonempty,split_minus_pooled,920,-0.004568454650710816,,,False

@@ -1,0 +1,17 @@
+dataset,generator,contrast,endpoint,groups,delta_pp,ci95_low_pp,ci95_high_pp,conditional_patient_ci
+busi_whu,deeplabv3,two_stage_minus_raw,dice,920,3.615491229319233,,,False
+busi_whu,deeplabv3,two_stage_minus_raw,detected_any,920,-0.12318840579710144,,,False
+busi_whu,deeplabv3,two_stage_minus_consistency,dice,920,0.0,,,False
+busi_whu,deeplabv3,two_stage_minus_consistency,detected_any,920,0.0,,,False
+busi_whu,deeplabv3,two_stage_minus_alternate_gated,dice,920,0.0,,,False
+busi_whu,deeplabv3,two_stage_minus_alternate_gated,detected_any,920,0.0,,,False
+busi_whu,deeplabv3,two_stage_minus_localizer_unconditional,dice,920,-2.8517175128154233,,,False
+busi_whu,deeplabv3,two_stage_minus_localizer_unconditional,detected_any,920,-10.898550724637682,,,False
+busi_whu,swin_vanilla,two_stage_minus_raw,dice,920,6.828063470156849,,,False
+busi_whu,swin_vanilla,two_stage_minus_raw,detected_any,920,-0.13768115942028988,,,False
+busi_whu,swin_vanilla,two_stage_minus_consistency,dice,920,0.0,,,False
+busi_whu,swin_vanilla,two_stage_minus_consistency,detected_any,920,0.0,,,False
+busi_whu,swin_vanilla,two_stage_minus_alternate_gated,dice,920,-0.10781795248914203,,,False
+busi_whu,swin_vanilla,two_stage_minus_alternate_gated,detected_any,920,-0.13768115942028983,,,False
+busi_whu,swin_vanilla,two_stage_minus_localizer_unconditional,dice,920,-1.2065097089053063,,,False
+busi_whu,swin_vanilla,two_stage_minus_localizer_unconditional,detected_any,920,-4.333333333333334,,,False

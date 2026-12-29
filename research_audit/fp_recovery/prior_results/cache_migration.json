@@ -1,0 +1,17 @@
+{
+  "cache_payload_inventory_sha256": "d697d3978c448afb3470a07d1b65707b5698acc9cc51d6c999c0850f60208148",
+  "development_recovery": {
+    "breast": 0,
+    "bus_uclm": 0,
+    "busbra": 114,
+    "busi": 779
+  },
+  "heads": 15,
+  "origin_code_sha256": "c699fb991039af32b66f9e8b490a90c018e592e2f93652ab9f605e4b3de34afe",
+  "origin_commit": "3cb05f6d0db7edf1458e5f5d4d9fe71071f11548",
+  "origin_head_seal_sha256": "25094e787d506de24c3af7f0ffb7e8ec6cc5f39a0caa8b08becf52d9923d4107",
+  "origin_plan_sha256": "04c9419a782c1a65a65d1fda91f01e9dc55ba952e26d11345c28bcdb4b10bad2",
+  "origin_runtime_sha256": "e670ee5403b7bebc05873ade4a6ea8d32a9415a7fe6f3baaa1cb93ebaaf24249",
+  "reader": "stdlib_csv_typed_localizer_v1",
+  "reason": "Repeated SIGSEGV in pandas C CSV parser during development cache replay"
+}
